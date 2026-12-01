@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "aci/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/infinitiv-praesens",
+        "latein/infinitiv-perfekt",
+        "latein/objekte",
+        "latein/reflexivpronomen"
+      ]
+    },
+    {
+      "path": "aci/satz-im-satz/",
+      "title": "Ein Satz im Satz",
+      "competencies": [
+        "aci-gleichzeitig"
+      ]
+    },
+    {
+      "path": "aci/wer-tut-was/",
+      "title": "Wer tut was im AcI?",
+      "competencies": [
+        "aci-gleichzeitig"
+      ]
+    },
+    {
+      "path": "aci/vorher-geschehen/",
+      "title": "Schon vorher geschehen",
+      "competencies": [
+        "aci-vorzeitig"
+      ]
+    },
+    {
+      "path": "aci/gestern-gemeldet/",
+      "title": "Gestern gemeldet",
+      "competencies": [
+        "aci-vorzeitig"
+      ]
+    },
+    {
+      "path": "aci/sich-im-aci/",
+      "title": "Er selbst oder ein anderer?",
+      "competencies": [
+        "reflexiv-im-aci"
+      ]
+    }
+  ]
+}

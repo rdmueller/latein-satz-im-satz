@@ -249,7 +249,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - [x] Seite aci/wer-tut-was: zwei Akkusative, Stolperstein-Kasten, Übersetzungsfächer mit/ohne dass
 - [x] Seite aci/vorher-geschehen: Infinitiv Perfekt = vorzeitig, ZeitLeiste, SatzRollen mit Zeitverhältnis
 - [x] Seite aci/gestern-gemeldet: Kern in der Vergangenheit, zwei ZeitLeisten, Tempus der Übersetzung
-- [ ] Seite aci/sich-im-aci: sē/suus und eum/eius im AcI mit Zeiger im SatzBild, Rückblick auf das Kapitel
+- [x] Seite aci/sich-im-aci: sē/suus und eum/eius im AcI mit Zeiger im SatzBild, Rückblick auf das Kapitel
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

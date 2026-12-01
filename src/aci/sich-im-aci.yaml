@@ -1,0 +1,219 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Er selbst oder ein anderer?
+description: "sē und suus im AcI: erklären, auf wen sie zeigen, und sie von eum und eius unterscheiden."
+competencies: [reflexiv-im-aci]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hat ihn gerufen?
+    blocks:
+      - type: text
+        text: |
+          Aulus ist ganz aufgeregt. Er will gestern den Elefanten gerufen haben. Flavia schreibt für ihre Freundinnen
+          auf, was er sagt: „Aulus dīcit sē elephantum vocāvisse.“ Dabei heißt *vocāvisse* „gerufen haben“.
+
+          Nach dieser Seite kannst du erklären, auf wen *sē* und *suus* in einem AcI zeigen. Du brauchst dafür sē und
+          eum aus der Wiederholung und den AcI von den Seiten davor.
+      - type: single-choice
+        id: refl-einstieg
+        text: "„Aulus dīcit sē elephantum vocāvisse.“ Wer hat den Elefanten gerufen?"
+        options:
+          - text: der Elefant
+            correct: false
+            info: "elephantum ist das Akkusativobjekt im AcI: Er wurde gerufen. Wer hat gerufen?"
+          - text: Aulus selbst
+            correct: true
+            info: "sē zeigt zurück auf das Subjekt des ganzen Satzes, auf Aulus."
+          - text: ein anderer Junge
+            correct: false
+            info: "Für einen anderen stünde eum. Auf wen zeigt sē?"
+        explanation: "Aulus sagt, dass er selbst den Elefanten gerufen hat."
+  - type: section
+    id: erklaerung
+    title: Der Zeiger springt aus dem AcI
+    blocks:
+      - type: text
+        text: |
+          Du kennst *sē* als Zeiger aufs Subjekt. Im AcI steht *sē* als Subjektsakkusativ. Dann zeigt es aus dem AcI
+          hinaus auf das Subjekt des ganzen Satzes. Im Deutschen heißt es dann **er** oder **sie**, nicht „sich“.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Aulus, rolle: subjekt }
+            - { text: dīcit, rolle: praedikat }
+            - { text: sē, rolle: subjektsakkusativ, imAci: true }
+            - { text: elephantum, rolle: akkobjekt, imAci: true }
+            - { text: vocāvisse, rolle: praedikatsinfinitiv, imAci: true }
+          aciFrage: Wen oder was sagt Aulus?
+          deutsch: Aulus sagt, dass er (selbst) den Elefanten gerufen hat.
+          zeiger: "sē zeigt aus dem AcI hinaus auf das Subjekt des ganzen Satzes: auf Aulus."
+          schritte:
+            - "Der Satz: Aulus dīcit sē elephantum vocāvisse."
+            - "Der Kern ist dīcit (er sagt)."
+            - "Am Kern docken an: Aulus (Wer sagt?) und der AcI sē elephantum vocāvisse (Wen oder was sagt er?)."
+            - "Im AcI ist vocāvisse der Kern (vorzeitig). sē ist der Subjektsakkusativ, elephantum das Akkusativobjekt."
+            - "Übersetzung: sē wird zu „er“. Der Zeiger zeigt auf Aulus."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
+            aciKern: Kern des AcI
+            deutsch: "Deutsch:"
+            faecher: "So kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Aulus dīcit sē elephantum vocāvisse.“ (Aulus sagt, dass er selbst den Elefanten gerufen hat.) Kern
+          ist dīcit. Am Kern docken an: Aulus (Subjekt) und der AcI. Im AcI ist vocāvisse der Kern (vorzeitig), sē der
+          Subjektsakkusativ und elephantum das Akkusativobjekt. sē zeigt aus dem AcI hinaus auf das Subjekt des
+          ganzen Satzes, auf Aulus; übersetzt wird es mit „er“.
+      - type: table
+        caption: Wohin zeigt das Pronomen im AcI?
+        header: [Pronomen, zeigt meist auf …]
+        rows:
+          - ["sē – er, sie (selbst)", das Subjekt des ganzen Satzes]
+          - ["suus, sua, suum – sein, ihr (eigener)", den Besitz des Subjekts des ganzen Satzes]
+          - ["eum, eam – ihn, sie", eine andere Person]
+          - ["eius – sein, ihr (von einem anderen)", den Besitz einer anderen Person]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              sē und suus im AcI zeigen meist auf das Subjekt des Hauptsatzes. Frag darum zuerst: Wer sagt, glaubt
+              oder hört? *Iūlia dīcit amīcōs suōs venīre.* – Julia sagt, dass ihre (eigenen) Freunde kommen.
+              *Iūlia dīcit amīcōs eius venīre.* – Julia sagt, dass seine oder ihre Freunde kommen, die eines anderen.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: In *suus* und *suōs* sprichst du u und u getrennt: su-us. *eius* sprichst du „ejus“."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: der Freund
+          - target: dormīvisse
+            source: geschlafen haben
+          - target: pōmum
+            forms: [pōmī]
+            gender: n
+            source: die Frucht, das Obst
+          - target: cibus
+            forms: [cibī]
+            gender: m
+            source: das Essen
+          - target: parāre
+            forms: [parō, parāvī]
+            source: vorbereiten, zubereiten
+          - target: portāre
+            forms: [portō]
+            source: tragen
+          - target: venīre
+            forms: [veniō]
+            source: kommen
+          - target: clāmāre
+            forms: [clāmō]
+            source: rufen, schreien
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: refl-wahr
+        text: "sē als Subjektsakkusativ im AcI übersetzt du mit „sich“."
+        answer: false
+        hint: Setz „sich“ in einen dass-Satz ein und lies ihn laut.
+        explanation: "sē wird im dass-Satz zum Subjekt, also zu „er“ oder „sie“: „Aulus sagt, dass er …“."
+      - type: matching
+        id: refl-zuordnen
+        text: Ordne jedem lateinischen Satz seine Übersetzung zu.
+        pairs:
+          - { left: Aulus dīcit sē clāmāre., right: "Aulus sagt, dass er selbst ruft." }
+          - { left: Aulus dīcit eum clāmāre., right: "Aulus sagt, dass ein anderer ruft." }
+          - { left: Flāvia dīcit sē dormīvisse., right: "Flavia sagt, dass sie selbst geschlafen hat." }
+          - { left: Flāvia dīcit eam dormīvisse., right: "Flavia sagt, dass eine andere geschlafen hat." }
+        explanation: "sē zeigt auf das Subjekt des ganzen Satzes, eum und eam zeigen auf eine andere Person."
+      - type: language-task
+        id: refl-luecke
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle das passende lateinische Pronomen.
+        items:
+          - source: "Flavia glaubt, dass sie (Flavia selbst) Obst trägt."
+            target: "Flāvia putat [sē] pōma portāre."
+            distractors: [[eam, suam]]
+            mistakes:
+              - answer: eam
+                message: "eam zeigt auf eine andere Person. Auf wen zeigt das Pronomen hier?"
+          - source: "Der Junge weiß, dass seine (eigenen) Freunde kommen."
+            target: "Puer scit amīcōs [suōs] venīre."
+            distractors: [[eius, sē]]
+            mistakes:
+              - answer: eius
+                message: "eius zeigt auf den Besitz einer anderen Person. Wessen Freunde sind gemeint?"
+          - source: "Aulus glaubt, dass er (der Wächter) schläft."
+            target: "Aulus putat [eum] dormīre."
+            distractors: [[sē, suum]]
+            mistakes:
+              - answer: sē
+                message: "sē zeigt auf das Subjekt des ganzen Satzes, auf Aulus. Wer schläft hier?"
+      - type: single-choice
+        id: refl-zeiger
+        text: "„Puella putat sē cibum parāvisse.“ Auf wen zeigt sē?"
+        options:
+          - text: auf das Essen
+            correct: false
+            info: "cibum ist das Akkusativobjekt im AcI: Es wurde zubereitet. Wer glaubt etwas?"
+          - text: auf eine andere Person
+            correct: false
+            info: "Für eine andere Person stünde eum oder eam. Wohin zeigt sē?"
+          - text: auf das Mädchen
+            correct: true
+            info: "puella ist das Subjekt des ganzen Satzes; sē zeigt auf sie."
+        explanation: "Das Mädchen glaubt, dass es selbst das Essen zubereitet hat."
+      - type: language-task
+        id: refl-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Vir dīcit sē cibum parāvisse.
+            source: "(Der|Ein) Mann sagt, dass er (selbst |)(das |)Essen (zubereitet hat|zubereitete|zubereitet habe|vorbereitet hat)."
+            accepted:
+              - "Der Mann sagt, er habe das Essen zubereitet."
+              - "Der Mann sagt, er hat das Essen zubereitet."
+              - "Der Mann sagt, er selbst habe das Essen zubereitet."
+              - "Der Mann sagt, er habe Essen zubereitet."
+              - "Der Mann sagt, er hat Essen zubereitet."
+            examples:
+              accepted:
+                [
+                  "Der Mann sagt, dass er selbst das Essen zubereitet hat",
+                  "Der Mann sagt, er habe das Essen zubereitet.",
+                ]
+            mistakes:
+              - answer: "Der Mann sagt, dass sich das Essen zubereitet hat."
+                message: "sē ist hier der Subjektsakkusativ und wird im dass-Satz zum Subjekt. Wie heißt es, wenn es auf „der Mann“ zeigt?"
+              - answer: "Der Mann sagt, dass er das Essen zubereitet."
+                message: "parāvisse ist ein Infinitiv Perfekt: vorzeitig. Welches Tempus passt nach „sagt“?"
+  - type: section
+    id: weiter
+    title: Am Brunnen
+    blocks:
+      - type: text
+        text: |
+          Da ruft Flavia: „Videō elephantum aquam bibere!“ – Ich sehe den Elefanten Wasser trinken! Er steht am
+          Brunnen, wo alles anfing, und trinkt in Ruhe.
+
+          Damit kennst du den AcI: Er ist ein Satz im Satz, der als Akkusativobjekt am Kern andockt, mit
+          Subjektsakkusativ und Prädikatsinfinitiv. Die Zeitleiste zeigt dir, ob er gleichzeitig oder vorzeitig ist,
+          und der Übersetzungsfächer, wie du ihn übersetzt. sē im AcI zeigt meist auf das Subjekt des ganzen Satzes.

@@ -1,0 +1,30 @@
+{{also|-eum}}
+==Latin==
+
+===Alternative forms===
+* {{alt|la|im|em||Old Latin}}
+
+===Etymology===
+From {{inh|la|ine-pro|*ís|*ím}}. The medial -u- is by analogy with {{l|la|eam}}.
+
+===Pronunciation===
+* {{la-IPA}}
+
+===Pronoun===
+{{head|la|pronoun form}}
+
+# {{inflection of|la|is||acc|m|s}}
+
+===References===
+* {{R:la:Gaffiot}}
+* {{R:la:M&A}}
+
+==Old English==
+
+===Pronunciation===
+* {{ang-IPA|ēum}}
+
+===Noun===
+{{head|ang|noun form|head=ēum}} {{tlb|ang|West Saxon}}
+
+# {{infl of|ang|ēa||dat|p}}

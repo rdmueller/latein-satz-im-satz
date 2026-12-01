@@ -1,0 +1,30 @@
+{{also|-eius}}
+==Latin==
+
+===Alternative forms===
+* {{alt|la|ejus|eiius|eijus|ejjus}}
+
+===Pronunciation===
+* {{la-IPA|eius}}
+* The first syllable scans as heavy in Classical Latin verse. In accordance with this, some dictionaries and other linguistic resources mark the "E" in the first syllable with a length marker (''ēius/ējus''): however, there is no consensus that the vowel itself was long. Historically, some scholars have thought that the first syllable contained a long vowel /eː/ derived by monophthongization of an earlier diphthong [ei̯].<ref>{{cite-book|title=Ausführliche Grammatik der lateinischen Sprache|page=591|pageurl=https://archive.org/details/ausfhrlichegra01khuoft/page/590/mode/2up|author=Raphael Kühner|authorlink=Raphael Kühner|author2=Friedrich Holzweissig|author3=Carl Stegmann|year=1912|edition=2|location=Hanover|publisher=Hahnsche Buchhandlung|passage=Die Länge des Stammvokals ''ē'' im Gen. Sing. — stets ēius — erklärt sich aus der Bildung aus ei̯-i̯o-s; ebenso die fast stets beibehaltene Länge e im Dat. S. aus der Bildung aus ei̯-i-ei. s. § 131 d.}}</ref> But the geminate consonant /jj/, which was regularly written with single "i" in Latin,<ref>{{cite-book|title=Aspects of the Phonology and Morphology of Classical Latin|genre=PhD thesis|author=András Cser|year=2016|location=Budapest|page=13|passage=Gemination is marked in spelling for all consonants except [j], which is rendered invariably with a single ⟨i⟩ or sometimes ⟨j⟩ in modern editorial practice, as in ⟨eius/ejus⟩ [ejjus] ‘his/her’.}}</ref> would have rendered the preceding syllable heavy even if the vowel itself was short /e/. Compare {{m|la|peior}}<ref>{{cite-journal|title=Notes on Glide Treatment in Latin Orthography and Phonology: ''-iciō, servus, aiō''|author=Nishimura, Kanehiro|journal=Historische Sprachforschung / Historical Linguistics|volume=124|year=2011|page=193|passage=the provision of a macron (i.e., ''māior,'' as if the vowel were long) in order to display the syllable weight — the way common in a number of grammar books and dictionaries — is utterly misleading in that it disguises the phonological reality. The same is true of another comparative adjective ''peior'' 'worse' (< ''*ped-i̯os-,'' via ''*-di̯-'' > ''-i̯i̯-''), the verb ''aiō'' 'say' (< ''*ag-i̯ō''; see §3), and pronouns like ''eius'' (< ''*esi̯o-s'', cf. Ved. ''asyá'').}}</ref> and {{m|la|ieiūnus}}, and see the discussion of intervocalic -i- in Allen 1978:38-40.<ref>{{cite-book|year=1978|title=Vox Latina|author=W. Sidney Allen|edition=2nd|page=38-39|passage=With a few exceptions noted below, wherever a single, intervocalic i-consonant is written, it stands for a double consonant, i.e. [yy] [...] the consonant must be double in order to account for the fact that the preceding syllable is always metrically heavy; for the actual vowel is ''short''}}</ref> An alternative interpretation treats the first syllable as containing a diphthong /ei̯/;<ref>{{cite-journal|title=Le vocatif en -ī de la deuxième déclinaison latine|author=Pedro Manuel Suárez-Martínez|journal=Pallas|url=http://journals.openedition.org/pallas/4388|volume=103|year=2017|passage=Comme Moralejo le montre, ces graphies avec un double -ii- reflèteraient la prononciation [ei-yus], due à la distribution syllabique des -i (-ii-) qui existaient, de manière sous-jacente, dans le -ī à l’origine de la forme eius.|archiveurl=https://web.archive.org/web/20240603150023/https://journals.openedition.org/pallas/4388|archivedate=3 June 2024}}</ref> this is essentially equivalent to /ej/, as there is no contrast in Latin between vowel-consonant sequences ending in /j/ and diphthongs ending in i̯. (Cser 2016:31-37 discusses the question of the best phonemic analysis of so-called 'diphthongs' in Latin and concludes that it is preferable to analyze them all as vowel-consonant sequences such as /ej/.) 
+*An iambic pronunciation, /e.jus/ (with a light first syllable) may occur in Plautus.
+
+===Pronoun===
+{{head|la|pronoun form}}
+
+# {{inflection of|la|is,ea,id||gen|s}}: [[his]], of him, [[her]], of her, [[its]], of it; of [[this]]/of [[that]]
+#* {{RQ|la|Vulgate|DAN|1:2|passage=Et tradidit Dominus in manu '''eius''' Ioachim regem Iudae.|t=And the Lord gave Jehoiakim king of Judah into '''his''' hand.}}
+
+====Descendants====
+* {{desc|sc|eju}}
+
+====See also====
+* {{l|la|suus|suus, sua, suum}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:la:Elementary Lewis}}
+* {{R:la:Gaffiot}}
+* {{R:la:M&A}}

@@ -242,21 +242,31 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Aulus videt mercātōrem pōma portāre.
-            source: "Aulus sieht, dass (der|ein) Händler (Obst|Früchte) trägt."
+            source: "Aulus sieht, (dass|wie) (der|ein) Händler (Obst|Früchte|das Obst|die Früchte) trägt."
             accepted:
               - "Aulus sieht, der Händler trägt Obst."
               - "Aulus sieht, der Händler trägt Früchte."
-              - "Aulus sieht, wie der Händler Obst trägt."
-              - "Aulus sieht, wie der Händler Früchte trägt."
+              - "Aulus sieht, der Händler trägt das Obst."
+              - "Aulus sieht, der Händler trägt die Früchte."
+              - "Aulus sieht, ein Händler trägt Obst."
+              - "Aulus sieht, ein Händler trägt Früchte."
+              - "Aulus sieht, ein Händler trägt das Obst."
+              - "Aulus sieht, ein Händler trägt die Früchte."
               - "Aulus sieht den Händler Obst tragen."
               - "Aulus sieht den Händler Früchte tragen."
-              - "Aulus sieht, dass der Händler die Früchte trägt."
-              - "Aulus sieht, wie ein Händler Obst trägt."
-              - "Aulus sieht, wie ein Händler Früchte trägt."
+              - "Aulus sieht den Händler das Obst tragen."
+              - "Aulus sieht den Händler die Früchte tragen."
               - "Aulus sieht einen Händler Obst tragen."
-              - "Aulus sieht, ein Händler trägt Obst."
+              - "Aulus sieht einen Händler Früchte tragen."
+              - "Aulus sieht einen Händler das Obst tragen."
+              - "Aulus sieht einen Händler die Früchte tragen."
             examples:
-              accepted: ["Aulus sieht den Händler Obst tragen.", "Aulus sieht, wie ein Händler Früchte trägt"]
+              accepted:
+                [
+                  "Aulus sieht den Händler Obst tragen.",
+                  "Aulus sieht, wie ein Händler die Früchte trägt",
+                  "Aulus sieht, ein Händler trägt Früchte.",
+                ]
             mistakes:
               - answer: "Aulus sieht, dass das Obst den Händler trägt."
                 message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"

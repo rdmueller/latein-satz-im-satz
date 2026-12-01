@@ -28,7 +28,7 @@
 - id: adverbiale
   name: adverbiale Bestimmung
   kurz: Adverbiale
-  frage: Wo, wann, wie, warum?
+  frage: Wo, wohin, wann, wie, warum?
   farbe: orange
   linie: strichpunktiert
 - id: subjektsakkusativ

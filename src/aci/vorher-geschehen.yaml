@@ -86,7 +86,7 @@ blocks:
             - "Der Satz: Custōs nūntiat elephantum per forum ambulāvisse. Dabei heißt per forum „über das Forum“."
             - "Der Kern ist nūntiat (er meldet), im Präsens."
             - "Am Kern docken an: Custōs (Wer meldet?) und der AcI (Wen oder was meldet er?)."
-            - "Im AcI ist ambulāvisse der Kern, ein Infinitiv Perfekt: vorzeitig. elephantum ist der Subjektsakkusativ, per forum eine adverbiale Bestimmung (Wo?)."
+            - "Im AcI ist ambulāvisse der Kern, ein Infinitiv Perfekt: vorzeitig. elephantum ist der Subjektsakkusativ, per forum eine adverbiale Bestimmung (Wo entlang?)."
             - "Kern im Präsens, AcI vorzeitig: Du übersetzt mit dem Perfekt (gegangen ist) oder dem Präteritum (ging)."
           texte:
             weiter: Nächster Schritt ▶
@@ -109,7 +109,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Schau auf die Endung des Infinitivs: -re heißt gleichzeitig, -isse heißt vorzeitig. Ein Infinitiv
+              Schau auf den Infinitiv: Infinitiv Präsens (meist auf -re, auch esse, posse, adesse) heißt gleichzeitig,
+              -isse heißt vorzeitig. Ein Infinitiv
               Perfekt hat immer den Perfektstamm und -isse: *monu-isse*, *fu-isse*.
   - type: section
     id: woerter
@@ -207,7 +208,7 @@ blocks:
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
             infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
-            zeit: "Die Rollen stimmen. -re heißt gleichzeitig, -isse vorzeitig. Welche Endung hat der Infinitiv?"
+            zeit: "Die Rollen stimmen. Infinitiv Präsens heißt gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
             sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = AcI. Welche Regel passt zu {w}?"
         examples:
           accepted:
@@ -291,26 +292,34 @@ blocks:
         task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
         form: { punctuation: ok, case: hint, accents: ok }
         items:
-          - target: Flāvia putat virum elephantum vocāvisse.
-            source: "Flavia (glaubt|meint|denkt), dass (der|ein) Mann (den|einen) Elefanten (gerufen hat|rief|gerufen habe)."
+          - target: Flāvia putat virum pōma portāvisse.
+            source: "Flavia (glaubt|meint|denkt), dass (der|ein) Mann (Obst|Früchte) (getragen hat|trug|getragen habe)."
             accepted:
-              - "Flavia glaubt, der Mann hat den Elefanten gerufen."
-              - "Flavia meint, der Mann hat den Elefanten gerufen."
-              - "Flavia denkt, der Mann hat den Elefanten gerufen."
-              - "Flavia glaubt, der Mann rief den Elefanten."
-              - "Flavia glaubt, der Mann habe den Elefanten gerufen."
-              - "Flavia meint, der Mann habe den Elefanten gerufen."
+              - "Flavia glaubt, der Mann hat Obst getragen."
+              - "Flavia glaubt, der Mann trug Obst."
+              - "Flavia glaubt, der Mann habe Obst getragen."
+              - "Flavia glaubt, der Mann hat Früchte getragen."
+              - "Flavia glaubt, der Mann trug Früchte."
+              - "Flavia glaubt, der Mann habe Früchte getragen."
+              - "Flavia meint, der Mann hat Obst getragen."
+              - "Flavia meint, der Mann trug Obst."
+              - "Flavia meint, der Mann habe Obst getragen."
+              - "Flavia meint, der Mann hat Früchte getragen."
+              - "Flavia meint, der Mann trug Früchte."
+              - "Flavia meint, der Mann habe Früchte getragen."
+              - "Flavia denkt, der Mann hat Obst getragen."
+              - "Flavia denkt, der Mann trug Obst."
+              - "Flavia denkt, der Mann habe Obst getragen."
+              - "Flavia denkt, der Mann hat Früchte getragen."
+              - "Flavia denkt, der Mann trug Früchte."
+              - "Flavia denkt, der Mann habe Früchte getragen."
             examples:
-              accepted:
-                [
-                  "Flavia glaubt, dass der Mann den Elefanten rief",
-                  "Flāvia meint, der Mann habe den Elefanten gerufen.",
-                ]
+              accepted: ["Flavia glaubt, dass der Mann Obst trug", "Flāvia meint, der Mann habe Früchte getragen."]
             mistakes:
-              - answer: "Flavia glaubt, dass der Mann den Elefanten ruft."
-                message: "vocāvisse ist ein Infinitiv Perfekt: Das Rufen liegt vorher. Welches Tempus passt?"
-              - answer: "Flavia glaubt, dass der Elefant den Mann gerufen hat."
-                message: "virum ist der Subjektsakkusativ: Er tut im AcI etwas. Wer hat gerufen?"
+              - answer: "Flavia glaubt, dass der Mann Obst trägt."
+                message: "portāvisse ist ein Infinitiv Perfekt: Das Tragen liegt vorher. Welches Tempus passt?"
+              - answer: "Flavia glaubt, dass das Obst den Mann getragen hat."
+                message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"
   - type: section
     id: weiter
     title: Wie es weitergeht

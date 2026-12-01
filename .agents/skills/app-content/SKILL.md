@@ -46,7 +46,7 @@ So gebaut (Übungen je Seite, leicht → schwer):
 | `wer-tut-was` | SatzBild „Puella dīcit elephantum aquam bibere“, Stolperstein „Aulus dīcit Flāviam amīcam vidēre“ mit beiden Lesarten, Merke | `wtw-einstieg`, `wtw-wahr` (true-false), `wtw-rollen`, `wtw-wer` (single), `wtw-ordnen` (ordering), `wtw-uebersetzen` |
 | `vorher-geschehen` | ZeitLeiste (dormīre/dormīvisse), Definitionen gleichzeitig/vorzeitig, SatzBild „Custōs nūntiat elephantum per forum ambulāvisse“ | `vg-einstieg`, `vg-zuordnen` (matching), `vg-rollen` (mit Zeit), `vg-luecke` (choice, lateinischer Infinitiv), `vg-vorzeitig` (multiple), `vg-uebersetzen` |
 | `gestern-gemeldet` | zwei ZeitLeisten (heute/gestern), Tabelle Tempus nach Kern in der Vergangenheit, Merke | `gg-einstieg`, `gg-zuordnen`, `gg-luecke`, `gg-tempus` (single), `gg-rollen` (mit Zeit), `gg-uebersetzen` |
-| `sich-im-aci` | SatzBild mit Zeiger „Aulus dīcit sē elephantum vocāvisse“, Tabelle sē/suus/eum/eius, Merke | `refl-einstieg`, `refl-wahr`, `refl-zuordnen`, `refl-luecke` (choice, lateinisches Pronomen), `refl-zeiger` (single), `refl-uebersetzen` |
+| `sich-im-aci` | SatzBild mit Zeiger „Aulus dīcit sē elephantō cibum portāvisse“, Tabelle sē/suus/eum/eius, Merke | `refl-einstieg`, `refl-wahr`, `refl-zuordnen`, `refl-luecke` (choice, lateinisches Pronomen), `refl-zeiger` (single), `refl-uebersetzen` |
 
 Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `partizip-uebersetzen`; Kap. 3
 `partizip-praesens`, `pc-gleichzeitig`; Kap. 4 `ablativus-absolutus`, `nominaler-ablativus-absolutus`; Kap. 5
@@ -189,6 +189,11 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
 - Schreibaufgaben immer mit `accents: ok`: Lernende kopieren Namen mit Makron (Flāvia) aus dem Satz.
 - sē als Subjektsakkusativ plus ein zweiter Akkusativ ist doppeldeutig (sē könnte Objekt sein): nur Sätze, in denen
   der zweite Akkusativ eine Sache ist, die nicht handeln kann (cibum, pōma), oder nur ein Akkusativ.
+- Auch zwei belebte Akkusative (virum elephantum) sind doppeldeutig; ein Satz mit Subjektsakkusativ und zweitem
+  Akkusativ braucht als zweiten Akkusativ eine Sache (Fachprüfung, vg-uebersetzen, sich-im-aci).
+- Varianten mit und ohne „dass“ möglichst in `source` mit `(dass |)` fassen (Verb am Ende in beiden Fassungen);
+  nur Fassungen mit anderer Wortstellung in `accepted` ausschreiben (höchstens 64 Fassungen je Item).
+- „-re heißt gleichzeitig“ stimmt nicht für esse, posse, adesse: immer „Infinitiv Präsens“ sagen.
 - Ablenker in deutschen Lücken (choice) müssen ungrammatisch sein; Tempus darum über den lateinischen Infinitiv
   wählen lassen (`vg-luecke`, `gg-luecke`), nicht über deutsche Tempusformen.
 - Meldungen ab Seite 2: ein Satz zur Regel + eine Frage (Creator), sonst schlägt `explainer-text-load` an.

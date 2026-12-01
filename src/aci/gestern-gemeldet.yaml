@@ -69,13 +69,15 @@ blocks:
         rows:
           - [gleichzeitig (dormīre), "Präteritum: schlief, oder Konjunktiv: schlafe"]
           - [vorzeitig (dormīvisse), "Plusquamperfekt: geschlafen hatte, oder Konjunktiv: geschlafen habe"]
+          - [Konjunktiv im Plural, "Klingt er wie das Präsens (sie haben), nimm hätten: sie hätten geschlafen"]
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Das deutsche Tempus richtet sich nach dem Kern. „Der Wächter meldete, dass der Elefant schläft“ hört man
-              im Alltag oft. In der Übersetzung soll das Tempus aber zeigen, dass beides damals zur selben Zeit war.
+              Das deutsche Tempus richtet sich nach dem Kern und dem Zeitverhältnis. „Der Wächter meldete, dass der
+              Elefant schläft“ hört man im Alltag oft. In der Übersetzung soll das Tempus aber zeigen, dass beides damals
+              zur selben Zeit war, oder mit dem Plusquamperfekt, dass es vorher geschah.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -86,6 +88,9 @@ blocks:
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: narrāre
+            forms: [narrō, narrāvī]
+            source: erzählen
           - target: putāvit
             source: er/sie glaubte
           - target: audīvit
@@ -129,12 +134,16 @@ blocks:
             mistakes:
               - answer: timēre
                 message: "„Angst gehabt hatte“ liegt vor dem Glauben. Welche Infinitiv-Endung zeigt vorzeitig?"
+              - answer: timuit
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
           - source: "Flavia hörte, dass die Jungen riefen."
             target: "Flāvia audīvit puerōs [clāmāre]."
             distractors: [[clāmāvisse, clāmābant]]
             mistakes:
               - answer: clāmāvisse
                 message: "Das Rufen geschah, während Flavia hörte. Welche Infinitiv-Endung zeigt gleichzeitig?"
+              - answer: clāmābant
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
           - source: "Der Mann erzählte, dass der Wächter den Stall betreten hatte."
             target: "Vir narrāvit custōdem stabulum [intrāvisse]."
             distractors: [[intrāre, intrāverat]]
@@ -209,7 +218,7 @@ blocks:
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
             infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
-            zeit: "Die Rollen stimmen. Das Zeitverhältnis zeigt nur der Infinitiv, nicht der Kern: -re gleichzeitig, -isse vorzeitig. Welche Endung hat er?"
+            zeit: "Die Rollen stimmen. Das Zeitverhältnis zeigt nur der Infinitiv, nicht der Kern: Infinitiv Präsens gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
             sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = AcI. Welche Regel passt zu {w}?"
         examples:
           accepted:
@@ -243,20 +252,33 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Herī vir nūntiāvit puerōs timuisse.
-            source: "Gestern meldete (der|ein) Mann, dass die Jungen (Angst gehabt hatten|sich gefürchtet hatten|Angst gehabt hätten|sich gefürchtet hätten)."
+            source: "Gestern meldete (der|ein) Mann, dass (die Jungen Angst gehabt|sich die Jungen gefürchtet|die Jungen sich gefürchtet) (hatten|hätten)."
             accepted:
               - "Der Mann meldete gestern, dass die Jungen Angst gehabt hatten."
-              - "Der Mann meldete gestern, dass die Jungen sich gefürchtet hatten."
               - "Der Mann meldete gestern, dass die Jungen Angst gehabt hätten."
+              - "Der Mann meldete gestern, dass die Jungen sich gefürchtet hatten."
+              - "Der Mann meldete gestern, dass die Jungen sich gefürchtet hätten."
+              - "Der Mann meldete gestern, dass sich die Jungen gefürchtet hatten."
+              - "Der Mann meldete gestern, dass sich die Jungen gefürchtet hätten."
               - "Gestern meldete der Mann, die Jungen hätten Angst gehabt."
+              - "Gestern meldete der Mann, die Jungen hätten sich gefürchtet."
               - "Gestern meldete der Mann, die Jungen hatten Angst gehabt."
+              - "Gestern meldete der Mann, die Jungen hatten sich gefürchtet."
+              - "Gestern meldete ein Mann, die Jungen hätten Angst gehabt."
+              - "Gestern meldete ein Mann, die Jungen hätten sich gefürchtet."
+              - "Gestern meldete ein Mann, die Jungen hatten Angst gehabt."
+              - "Gestern meldete ein Mann, die Jungen hatten sich gefürchtet."
               - "Der Mann meldete gestern, die Jungen hätten Angst gehabt."
-              - "Gestern meldete der Mann, dass sich die Jungen gefürchtet hatten."
+              - "Der Mann meldete gestern, die Jungen hätten sich gefürchtet."
+              - "Der Mann meldete gestern, die Jungen hatten Angst gehabt."
+              - "Der Mann meldete gestern, die Jungen hatten sich gefürchtet."
+              - "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt hatten."
+              - "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt hätten."
             examples:
               accepted:
                 [
                   "gestern meldete ein Mann dass die Jungen sich gefürchtet hatten",
-                  "Der Mann meldete gestern, die Jungen hätten Angst gehabt.",
+                  "Der Mann meldete gestern, die Jungen hätten sich gefürchtet.",
                 ]
             mistakes:
               - answer: "Gestern meldete der Mann, dass die Jungen Angst gehabt haben."
@@ -270,5 +292,5 @@ blocks:
       - type: text
         text: |
           Jetzt passt du das deutsche Tempus an den Kern an. Auf der Tafel steht noch eine letzte Meldung, und Aulus
-          ruft: Er selbst will den Elefanten gerufen haben! Auf der nächsten Seite klärst du, auf wen
+          ruft: Er selbst will dem Elefanten Futter gebracht haben! Auf der nächsten Seite klärst du, auf wen
           sē in seinem Satz zeigt.

@@ -280,7 +280,7 @@ blocks:
               - answer: dem Mann
                 message: "Im dass-Satz steht das Subjekt im Nominativ, nicht im Dativ, zum Vergleich: aus puerum wird „der Junge“. Wer oder was ist da?"
               - answer: sein
-                message: "Der Prädikatsinfinitiv wird zum Prädikat mit Personalendung, zum Vergleich: aus adesse wird bei „der Junge“ „ist da“. Wie heißt „sein“ bei „er“?"
+                message: "Der Prädikatsinfinitiv wird zum Prädikat mit Personalendung, zum Vergleich: aus clāmāre wird „ruft“. Welche Form von „sein“ passt zu „er“?"
               - answer: bist
                 message: "„bist“ passt zu „du“. Das Prädikat richtet sich nach dem Subjekt „der Mann“. Welche Form von „sein“ passt?"
       - type: matching
@@ -300,49 +300,36 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Flāvia audit puerum clāmāre.
-            source: "Flavia hört, dass (der|ein) (Junge|Knabe) (schreit|ruft|schreie|rufe)."
+            source: "Flavia hört, (dass |wie |)(der|ein) (Junge|Knabe) (schreit|ruft|schreie|rufe)."
             accepted:
-              - "Flavia hört, der Junge schreit."
-              - "Flavia hört, ein Junge schreit."
-              - "Flavia hört, der Junge schreie."
-              - "Flavia hört, der Junge ruft."
-              - "Flavia hört, der Knabe schreit."
-              - "Flavia hört, wie der Junge schreit."
-              - "Flavia hört, wie ein Junge schreit."
-              - "Flavia hört, wie der Junge ruft."
-              - "Flavia hört, wie der Knabe schreit."
               - "Flavia hört den Jungen schreien."
-              - "Flavia hört einen Jungen schreien."
               - "Flavia hört den Jungen rufen."
               - "Flavia hört den Knaben schreien."
+              - "Flavia hört den Knaben rufen."
+              - "Flavia hört einen Jungen schreien."
+              - "Flavia hört einen Jungen rufen."
+              - "Flavia hört einen Knaben schreien."
+              - "Flavia hört einen Knaben rufen."
             examples:
               accepted:
                 [
                   "Flavia hört, wie der Junge schreit.",
                   "flavia hört den jungen schreien",
-                  "Flāvia hört, dass ein Junge ruft",
+                  "Flāvia hört, ein Knabe ruft",
                 ]
             mistakes:
               - answer: "Flavia hört, dass den Jungen schreit."
-                message: "Im dass-Satz wird der Akkusativ zum Subjekt, also zum Nominativ, zum Vergleich: aus elephantum wird „der Elefant“. Wer schreit?"
+                message: "Im dass-Satz wird der Akkusativ zum Subjekt, also zum Nominativ: aus elephantum wird „der Elefant“. Wer schreit?"
               - answer: "Flavia hört, dass der Junge schreien."
-                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung, zum Vergleich: aus venīre wird „kommt“. Wie heißt „schreien“ bei „er“?"
+                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung: aus venīre wird „kommt“. Wie heißt „schreien“ bei „er“?"
               - answer: "Der Junge hört, dass Flavia schreit."
                 message: "Das Wort im Nominativ ist das Subjekt des ganzen Satzes, so wie mercātor in „Mercātor dīcit elephantum venīre“. Wer steht hier im Nominativ, und wer im Akkusativ?"
               - answer: "Flavia hört, dass der Junge schrie."
                 message: "Der Infinitiv Präsens zeigt: Beides geschieht zur selben Zeit, so wie in „Der Händler sagt, dass der Elefant kommt“. In welchem Tempus steht hört?"
           - target: Vir putat custōdem dormīre.
-            source: "(Der|Ein) Mann (glaubt|meint|denkt), dass (der|ein) Wächter (schläft|schlafe)."
-            accepted:
-              - "Der Mann glaubt, der Wächter schläft."
-              - "Der Mann meint, der Wächter schläft."
-              - "Der Mann denkt, der Wächter schläft."
-              - "Der Mann glaubt, der Wächter schlafe."
-              - "Der Mann meint, der Wächter schlafe."
-              - "Ein Mann glaubt, ein Wächter schläft."
-              - "Der Mann glaubt, ein Wächter schläft."
+            source: "(Der|Ein) Mann (glaubt|meint|denkt), (dass |)(der|ein) Wächter (schläft|schlafe)."
             examples:
-              accepted: ["Der Mann glaubt, der Wächter schläft.", "Ein Mann denkt, dass ein Wächter schläft"]
+              accepted: ["Der Mann denkt, der Wächter schlafe.", "Ein Mann meint, dass ein Wächter schläft"]
             mistakes:
               - answer: "Der Mann glaubt den Wächter schlafen."
                 message: "Wörtlich mit Akkusativ und Infinitiv geht es im Deutschen nur nach hören oder sehen: „Ich höre den Hund bellen“ geht, „Ich glaube den Hund bellen“ nicht. Mit welchem Wort beginnt der Nebensatz nach „glauben“?"

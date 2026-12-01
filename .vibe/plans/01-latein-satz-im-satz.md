@@ -25,15 +25,76 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende (Latein als 2. Fremdsprache, 1.–2. Lernjahr) erkennen den AcI als „Satz im Satz“: eine Klammer mit eigenem „Subjekt“ (Akkusativ) und eigenem „Prädikat“ (Infinitiv). Sie bestimmen das Zeitverhältnis (gleichzeitig, vorzeitig), übersetzen mit dass-Satz im richtigen deutschen Tempus und erklären, auf wen sē und suus im AcI zeigen.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer` (vom Orchestrator vor dem Start gesetzt): Lernende brauchen erst Erklärung und Satzbild, dann Übungen; kein Spiel, kein Modell, das sie frei bedienen.
+- Einheiten-App `subject: latein` (Karte `explainerFocus: competency`), kein `strand`.
+- Erste Version = nur Kapitel 1 „Der AcI“ (Richtstufe 5-6) mit `aci-gleichzeitig`, `aci-vorzeitig`, `reflexiv-im-aci`; Kapitel 2–4 später als `increment/7-8`, Kapitel 5–6 als `increment/9-10` (Auftrag des Creators).
+- Kapitel 1 = 6 Seiten: Wiederholungsseite + 5 Lernseiten. `aci-gleichzeitig` und `aci-vorzeitig` bekommen je 2 Seiten (guess, Begründung unter Notes → Seitenplan).
+- Zwei Vue-Komponenten, weil kein Block ein Satzbild mit Klammer zeichnen oder Satzglied-Rollen prüfen kann (`prefer-built-in-block`): `SatzBild` (Anzeige, Schritt für Schritt) und `SatzRollen` (Übung: jedem Wort seine Rolle geben). Beide so angelegt, dass Kapitel 2–6 neue Rollen (Partizip, Bezugswort, Ablativus absolutus, nd-Form) und Fächer-Plätze anbauen (guess).
+- Bildsprache von #532 (latein-saetze) übernommen: Kern = Prädikat doppelt rot unterstrichen, Subjekt blau, Akkusativobjekt grün gestrichelt; der AcI ist ein eingerahmter Baustein, der wie der Nebensatz in #532 an den Kern andockt, aber ohne Subjunktion (guess).
+- Geschichte: erfunden, Rom im 1. Jh. n. Chr.: Flavia (11) und ihr Cousin Aulus (12) verfolgen ein Gerücht – ein Elefant soll aus den Ställen am Circus Maximus entlaufen sein. Alle Nachrichten kommen als „X sagt/glaubt/hört …“ – also als AcI (guess).
+- Nur Deutsch (wie die Schwester-Apps, guess). Keine Audios: Für Latein gibt es keine Stimme; Aussprache als Texthinweis.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach und Kompetenzen (Karte `map/latein.yaml`, lernapps/apps, gelesen am 2026-12-01, unverändert)
+
+- Fach `latein`, `explainerFocus: competency` → Einheiten-App `subject: latein`. Alle drei Kompetenzen im Strang `satzlehre`, Richtstufe 5-6.
+- Kapitel 1 „Der AcI“ (diese Version):
+  - `aci-gleichzeitig` – „Ich kann einen AcI nach Verben des Sagens, Denkens und Wahrnehmens erkennen und mit einem dass-Satz übersetzen.“ requires `infinitiv-praesens`, `objekte`.
+  - `aci-vorzeitig` – „Ich kann einen AcI mit Infinitiv Perfekt erkennen und die Vorzeitigkeit richtig übersetzen.“ requires `aci-gleichzeitig`, `infinitiv-perfekt`.
+  - `reflexiv-im-aci` – „Ich kann erklären, auf wen sich se oder suus in einem AcI bezieht (indirekt reflexiv).“ requires `reflexivpronomen`, `aci-gleichzeitig`.
+- Später (nicht in dieser Version): Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `partizip-uebersetzen`; Kap. 3 `partizip-praesens`, `pc-gleichzeitig`; Kap. 4 `ablativus-absolutus`, `nominaler-ablativus-absolutus`; Kap. 5 `partizip-futur`, `pc-nachzeitig`, `aci-nachzeitig`; Kap. 6 `nd-formen`, `gerundium`, `gerundivum-attributiv`, `gerundivum-praedikativ`.
+- Unpersönliche Ausdrücke (constat, necesse est …) verlangt die Karte für den AcI nicht → nicht drin.
+
+### Voraussetzungen, die die App nicht übt (Wiederholungsseite „Das brauchst du hier“)
+
+`recap: [latein/infinitiv-praesens, latein/infinitiv-perfekt, latein/objekte, latein/reflexivpronomen]` – alle vier stehen in den `requires` der drei Kompetenzen, keine übt die App selbst. Live geübt in #531 (latein-konjugation: `praesens/infinitiv`, `vergangenheit/infinitiv-perfekt`), #532 (latein-saetze: `praedikat/objekte`), #530 (latein-pronomen: `ich-du-er/reflexivpronomen`). Ohne Setting, Figuren und Bild (`recap-no-setting`); höchstens 1–2 Kontrollaufgaben.
+
+### Seitenplan Kapitel 1 (Kapitel-Id `aci`)
+
+| Nr. | Datei | Kompetenz | Schritt (eine neue Idee) |
+|---|---|---|---|
+| 0 | `aci/das-brauchst-du` | recap (4) | Infinitiv Präsens/Perfekt, Akkusativobjekt, sē/suus – eius/eum |
+| 1 | `aci/satz-im-satz` | `aci-gleichzeitig` | Kopfverb + Akkusativ + Infinitiv = Klammer; Akkusativ wird „Subjekt“, Infinitiv „Prädikat“; Übersetzung mit dass-Satz (alles im Präsens) |
+| 2 | `aci/wer-tut-was` | `aci-gleichzeitig` | Zwei Akkusative im AcI: Subjekts- und Objektsakkusativ unterscheiden; Übersetzung ohne „dass“ als Variante (erster Platz im Übersetzungsfächer) |
+| 3 | `aci/vorher-geschehen` | `aci-vorzeitig` | Infinitiv Perfekt = vorzeitig; Zeitleiste (gleichzeitig / vorzeitig; nachzeitig grau „kommt später“); Kopfverb im Präsens |
+| 4 | `aci/gestern-gemeldet` | `aci-vorzeitig` | Kopfverb in der Vergangenheit: Die Zeitleiste rutscht; deutsches Tempus hängt vom Kopfverb ab (kam/komme; gekommen war/sei) |
+| 5 | `aci/sich-im-aci` | `reflexiv-im-aci` | sē/suus im AcI zeigen auf das Subjekt des Hauptsatzes, eum/eius auf einen anderen (Zeiger aus #530) |
+
+Warum je zwei Seiten für `aci-gleichzeitig` und `aci-vorzeitig` (guess): (1) Erkennen + dass-Satz und (2) zwei Akkusative sind zwei getrennte Prüfaussagen; beides auf einer Seite sprengt `explainer-one-step` und die 350-Wörter-Grenze. Ebenso (3) Vorzeitigkeit selbst und (4) das Tempus der deutschen Übersetzung nach einem Kopfverb in der Vergangenheit – der klassische Stolperstein, der eine eigene Zeitleisten-Seite braucht.
+
+Was die Seiten außer der Wiederholungsseite voraussetzen: Formen aus #529 (Deklinationen bis Kap. 3), #530 Kap. 1 (Personal-, Possessiv-, Reflexivpronomen, is/ea/id), #531 bis Kap. 4 (Präsens, Imperfekt, Perfekt, Infinitive, Stammformen), #532 (Satzglieder, Hauptsatz/Nebensatz, Satzbild), #533 (Kasusfunktionen). Perfektformen außer v-/u-Perfekt (z. B. vēnisse, dīxit) nur mit Glosse in „Wörter für die Übungen“.
+
+### Wie Lernende hinkommen und welcher Fehler abgefangen wird
+
+- `aci-gleichzeitig` (S. 1): Sie suchen im Satz erst das Kopfverb, dann Akkusativ + Infinitiv, setzen die Klammer und bauen den dass-Satz Schritt für Schritt (SatzBild). Fehler: den Akkusativ als Objekt des Kopfverbs übersetzen („Marcus sagt den Elefanten …“); den Infinitiv als Infinitiv stehen lassen („… dass der Elefant kommen“); Akkusativ im Deutschen behalten („dass den Elefanten kommt“).
+- `aci-gleichzeitig` (S. 2): Sie prüfen beide Akkusative mit der Frage „Wer tut es?“ und dem Sinn; Wortstellung ist nur ein Hinweis. Fehler: den ersten Akkusativ blind zum Subjekt machen; das Objekt des AcI zum Objekt des Kopfverbs machen.
+- `aci-vorzeitig` (S. 3): Sie leiten das Zeitverhältnis aus dem Infinitiv ab (-isse → vorher) und tragen es auf der Zeitleiste ein. Fehler: Infinitiv Perfekt im Präsens übersetzen; „vorzeitig“ mit „Vergangenheit des Kopfverbs“ verwechseln.
+- `aci-vorzeitig` (S. 4): Sie verschieben den Jetzt-Punkt auf das Kopfverb und lesen das deutsche Tempus an der Zeitleiste ab. Fehler: nach einem Kopfverb in der Vergangenheit das Tempus nicht anpassen („Marcus meldete, dass der Freund kommt“ für gleichzeitig; „… gekommen ist“ für vorzeitig). Akzeptiert werden Präteritum oder Konjunktiv I (kam / komme) und Plusquamperfekt oder Konjunktiv (gekommen war / gekommen sei) (guess, Fachfrage im Checkpoint).
+- `reflexiv-im-aci` (S. 5): Sie fragen „Wer spricht/denkt?“ und ziehen den Zeiger von sē/suus auf das Subjekt des Hauptsatzes, von eum/eius auf eine andere Person. Fehler: sē auf den Akkusativ/die nächste Person beziehen; „sich“ übersetzen („dass sich kommt“) statt „er/sie (selbst)“.
+
+### Wie geübt wird (Muster aus `foreign-languages.md`)
+
+Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter für die Übungen“ → mind. 4 Übungen leicht → schwer: erkennen (single/multiple choice, true-false mit hint), Rollen geben (`SatzRollen`), Form wählen (`language-task` choice: deutsches Wort/Tempus in der Lücke), zuordnen (matching Satz ↔ Übersetzung / Zeitverhältnis), ordnen (ordering: deutsche Übersetzung bauen), übersetzen (`language-task` write, Latein → Deutsch, alle gleichwertigen Fassungen). Mischung wechselt von Seite zu Seite.
+
+### Umfang
+
+- Drin (diese Version): AcI gleichzeitig und vorzeitig mit Infinitiv Präsens und Perfekt **Aktiv**, nach Verben des Sagens, Denkens/Wissens und Wahrnehmens (dīcere, putāre, scīre, audīre, vidēre, sentīre, nūntiāre, nārrāre); Kopfverb im Präsens und in der Vergangenheit (Perfekt, Imperfekt); sē/suus vs. eum/eius im AcI.
+- Nicht drin: AcI mit Infinitiv Passiv (#535), oratio obliqua (#536), Nebensätze im Indikativ (#532), Kasusfunktionen (#533), unpersönliche Ausdrücke, NcI, AcI nach iubēre/vetāre, Partizipien und nd-Formen (Kap. 2–6, spätere Inkremente), Infinitiv Futur/nachzeitig (Kap. 5).
+- Datenumfang: alle Beispielsätze selbst gebildet, nur aus Formen der Schwester-Apps (s. o.); jede Vokabel mit Bedeutung auf der Seite. Sprache der Seiten: Deutsch, lateinische Beispiele mit Makrons; Schreibaufgaben ohne Makronpflicht (`accents: ok`).
+- Was die App nicht kann: keine Stimme für Latein (Aussprache nur als Text); kein freies Schreiben, nur geprüfte Übungen.
+
+### Quellen
+
+- Lernlandkarte `map/latein.yaml` in lernapps/apps (Kompetenzen, requires, Quellenangaben HE/BY/NW/KC dort) – geöffnet.
+- Schwester-Apps live geöffnet (Bildsprache, bekannte Wörter, Begriffe): https://rdmueller.github.io/latein-saetze/ (Satzbild, Seite `satz-im-satz/hauptsatz-und-nebensatz`, `praedikat/objekte`), https://rdmueller.github.io/latein-pronomen/ (`ich-du-er/reflexivpronomen`: „Zeiger aufs Subjekt“), https://rdmueller.github.io/latein-konjugation/ (`vergangenheit/infinitiv-perfekt`).
+- Grundwortschatz Latein: gibt es auf lernapps.net nicht (https://lernapps.net/apps/map/latein/grundwortschatz/ → 404). Wörter daher aus den Schwester-Apps, jedes auf der Seite mit Bedeutung.
+- Längen: jedes Lemma in Wiktionary (de/en) prüfen, beim Schreiben der Seiten, Liste im Content-Guide – noch offen (unchecked).
+- Zweitquelle Grammatik: Wikipedia „Accusativus cum infinitivo“ (de) zur Kontrolle der Regeln – beim Schreiben öffnen, noch unchecked.
 
 ## Explore
 
@@ -44,35 +105,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -82,17 +143,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass AcI, Partizipien und nd-Formen einen ganzen Satz in wenige Wörter packen, und kann sie abgrenzen, ihr Zeitverhältnis bestimmen und übersetzen.“ Erste Version: „nur Kapitel 1 (5-6)“: „Der AcI: aci-gleichzeitig, aci-vorzeitig, reflexiv-im-aci“.
+- Learners: „Fach latein … Stufen 5-6, 7-8, 9-10 … Latein ist die 2. Fremdsprache; 5-6 = 1. und 2. Lernjahr. Reflexionssprache.“
+- Model and focus: „Die ‚Satz im Satz‘-Klammer trägt den Explainer … Anschluss an das Satzbild von #532 … Eine Zeitleiste … und ein Übersetzungsfächer … wachsen mit.“ Vorbild: https://rdmueller.github.io/latein-saetze/.
+- Hurdles: „Der Akkusativ ist ‚Subjekt‘ des AcI – Übersetzung mit dass-Satz (Akk. → Nominativ im Deutschen) … Tempus im Deutschen hängt vom übergeordneten Verb ab … Reflexiv im AcI: sē/suus … eum/eius auf eine andere Person … Zwei Akkusative im AcI … eindeutig machen … als Stolperstein zeigen.“
+- Content: aus dem Issue #534 und der Karte, geschrieben von mir; kein eigenes Material des Creators.
+- Amount: „Erste Version = nur Kapitel 1 (5-6). Kapitel 2–4 später als increment/7-8, 5–6 als increment/9-10“; „Die erste Version hat nur 3 Bausteine; mehrere Seiten je Baustein sind erlaubt, wenn die Didaktik es braucht (begründen).“
+- Languages: nicht genannt → Deutsch wie die Schwester-Apps (guess).
+- Look and feel: fixed by the archetype.
+- Terms: „Satz im Satz“-Klammer, Zeitleiste (gleichzeitig / vorzeitig / nachzeitig), Übersetzungsfächer, „Subjekt“ und „Prädikat“ des AcI, „Doppelwesen“ (Partizip, später). Für das Verb, das den AcI auslöst: „Kopfverb“ (guess, Frage im Checkpoint).
+- Finding the app: nicht genannt → „AcI Latein“, „Akkusativ mit Infinitiv“, „AcI übersetzen“, „Zeitverhältnis gleichzeitig vorzeitig“, „Reflexivpronomen im AcI“, „Latein 2. Lernjahr“ (guess).
 
 ## Plan
 
@@ -120,11 +180,37 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Aufbau jeder Lernseite** (Section-Ids fest): `einstieg` (Szene + Einstiegsaufgabe) → `erklaerung` (SatzBild/ZeitLeiste + kurzer Text + Merke) → `woerter` („Wörter für die Übungen“, `vocabulary`, Aussprache als Text davor) → `uebung` (mind. 4 Übungen, leicht → schwer) → Abschluss (wie es weitergeht). Titel je Seite passend, verraten keine Antwort.
+
+**Muster** (in Code in den Content-Guide):
+- *AcI erkennen* – single/multiple choice, Optionen = Sätze gleicher Bauart (mit/ohne Akkusativ, mit/ohne Infinitiv, Infinitiv bei posse). Bsp.: „In welchem Satz steckt ein AcI?“
+- *Rollen geben* – Komponente `SatzRollen`: Satz in Wortgruppen, je Gruppe eine Rolle wählen (Subjekt, Kopfverb, AcI: Subjekt, AcI: Prädikat, AcI: Objekt, Rest), auf S. 3–4 dazu das Zeitverhältnis. Aufgabennummern = verschiedene Sätze.
+- *Form wählen* – `language-task` mode `choice`: deutscher Satz mit Lücke (Kasus des AcI-Subjekts, Verbform, Tempus, Pronomen), Ablenker im Deutschen falsch.
+- *Zuordnen* – matching: lateinischer AcI ↔ deutsche Übersetzung, wobei sich die Paare nur durch Kasus/Infinitiv/Tempus des Kopfverbs unterscheiden (nicht per Wortvergleich lösbar).
+- *Ordnen* – ordering: Bausteine der deutschen Übersetzung in Reihenfolge (S. 2).
+- *Übersetzen* – `language-task` write, Latein → Deutsch, `form: { punctuation: ok, case: hint }`, alle gleichwertigen Fassungen als Varianten (mit/ohne „dass“, Konjunktiv der indirekten Rede, bei hören/sehen „den Elefanten kommen hören“). Lateinisch schreiben: nur S. 5 (Pronomen wählen) – `accents: ok`, Aufgabentext sagt „Längenstriche musst du nicht schreiben“.
+- *Wahr/falsch* – true-false mit `hint`, prüft eine Regel mit fremdem Beispiel.
+
+**Figuren und Komponenten** (`explainer-representation-explained`):
+- `SatzBild` (Anzeige, kein Übungsteil): Der lateinische Satz in großer Schrift; Schritte per Knopf „Nächster Schritt ▶“ / „Von vorn“: (1) Satz, (2) Kopfverb finden (doppelt rot = Prädikat des Hauptsatzes), (3) Klammer um Akkusativ + Infinitiv ziehen – sie dockt als ein Baustein „Was sagt/hört …?“ an das Kopfverb an, (4) in der Klammer: Akkusativ = „Subjekt“ (blau), Infinitiv = „Prädikat“ (rot), weitere Akkusative = Objekt (grün gestrichelt), (5) Übersetzung/Übersetzungsfächer (die Plätze des AcI: mit „dass“, ohne „dass“, bei hören/sehen wie im Deutschen), optional (6) Zeiger von sē/eum auf die Person. Legende nennt jede Markierung. Lernhandlung: Lernende sagen sich vor jedem Klick, was als Nächstes markiert wird, und vergleichen. Kann nicht: prüfen – das tut `SatzRollen`. `aria-live` meldet jeden Schritt als Satz; nojs-Text beschreibt alle Schritte.
+- `ZeitLeiste` (Anzeige): ein Pfeil „früher → später“, Punkt „Kopfverb“ (Sprechen/Hören), darauf oder davor die Handlung des AcI; Abschnitt „nachher“ leer und grau („dafür lernst du später eine eigene Form“). Auf S. 4 zwei Leisten untereinander (Kopfverb heute / Kopfverb gestern) mit dem deutschen Tempus an jeder Handlung. Kann nicht: Tempus prüfen.
+- `SatzRollen` (Übungskomponente, `generate/check/solution/wrong/reason/describe/about` + Tutor-Tabelle): prüft, ob jede Gruppe die richtige Rolle (und ggf. das Zeitverhältnis) hat; `reason` erkennt: Subjekts- und Objektsakkusativ vertauscht, Nominativ als AcI-Subjekt, Infinitiv als Kopfverb, Akkusativ als Objekt des Kopfverbs, Zeitverhältnis falsch. Kann nicht: die deutsche Übersetzung prüfen.
+- Erweiterbar für Kap. 2–6: Rollenliste und Fächer-Plätze sind Props, nicht fest im Code (Partizip, Bezugswort, Ablativ, nd-Form kommen als neue Rollen; ZeitLeiste bekommt „nachher“).
+- Szenenbilder: keine Pflicht; je Seite höchstens eine kleine SVG-Szene (eigene Zeichnung), Figuren wie im Content-Guide festgelegt (guess).
+
+**Seiten (Engagement: Einstieg · Wechsel · Belohnung · Geschichte)**:
+- 0 `das-brauchst-du` – Wiederholung: Selbstcheck als Text, 1 Kontrollaufgabe (Infinitiv Perfekt erkennen) + 1 (sē oder eum?) · Tabelle Infinitive, Satzbild-Kurzform Akkusativobjekt · keine Geschichte, kein Bild.
+- 1 `satz-im-satz` – Einstieg: „Mercātor dīcit elephantum venīre.“ Wer kommt? (Falle: der Nominativ) · SatzBild Schritt für Schritt → Kopfverb-Tabelle (2 Spalten) → Merke → erkennen, Rollen, Lücke, zuordnen, übersetzen · Belohnung: „Du kannst jetzt jedes Gerücht am Brunnen weitersagen.“ · Flavia und Aulus hören am Brunnen vom Elefanten; nächste Frage: Was tut der Elefant gerade?
+- 2 `wer-tut-was` – Einstieg: „Puella dīcit elephantum aquam bibere.“ Wer trinkt was? · SatzBild mit drei Bausteinen in der Klammer + Stolperstein-Kasten (zwei Akkusative, Sinn entscheidet, Wortstellung nur Hinweis, ein wirklich doppeldeutiger Satz) → Fächer mit/ohne „dass“ → wahr/falsch, Rollen, ordnen, single choice, übersetzen · Geschichte: Leute erzählen, was der Elefant tut (Obst suchen, Wasser trinken); nächste Frage: Ist er schon weitergezogen?
+- 3 `vorher-geschehen` – Einstieg: zwei Sätze mit dormīre/dormīvisse – welcher sagt, dass es schon vorbei ist? · ZeitLeiste + SatzBild → zuordnen (Satz → vorher/gleichzeitig), Rollen + Zeit, Lücke (Tempus), multiple choice, übersetzen · Geschichte: Der Wächter meldet, wo der Elefant schon war; nächster Tag.
+- 4 `gestern-gemeldet` – Einstieg: „Heri custōs nūntiāvit elephantum dormīvisse.“ Wann hat er geschlafen – vor, während oder nach der Meldung? · zwei ZeitLeisten (heute/gestern) → zuordnen (4 Kombinationen meldet/meldete × schläft/geschlafen), Lücke (Tempus), wahr/falsch, Rollen + Zeit, übersetzen mit Konjunktiv-Varianten · Geschichte: Flavia liest die Meldungen von gestern an der Tafel am Forum; nächste Frage: Wer hat ihn wirklich gesehen?
+- 5 `sich-im-aci` – Einstieg: „Aulus dīcit sē elephantum vīdisse.“ Wer hat ihn gesehen? · SatzBild mit Zeiger (sē → Aulus; eum → ein anderer; suōs/eius) → Merke → single choice, Lücke (sē/eum/suōs/eius), zuordnen, wahr/falsch, übersetzen · Belohnung + Rückblick auf das Kapitel (Klammer, Zeitleiste, Fächer, Zeiger) · Geschichte: Der Elefant steht am Brunnen und trinkt – Ende.
+
+**Wörter**: kein Grundwortschatz Latein auf lernapps.net → Wörter aus den Schwester-Apps #529–#533, jedes mit Bedeutung auf der Seite; Erklärwörter ≠ Übungswörter. Kopfverben: dīcere, putāre, scīre, audīre, vidēre, sentīre, nūntiāre, nārrāre. Längen in Code per Wiktionary prüfen und im Content-Guide auflisten.
+
+**Voraussetzungen je Seite**: S. 1–2 brauchen `infinitiv-praesens`, `objekte` (Wiederholungsseite); S. 3–4 `infinitiv-perfekt` (Wiederholungsseite); S. 5 `reflexivpronomen` (Wiederholungsseite). Kein Link nötig, weil alle auf der Wiederholungsseite stehen.
+
+**Ein späteres Inkrement** (Kap. 2–6): neues Kapitel-Verzeichnis, neue Rollen in `SatzRollen`/`SatzBild`, ZeitLeiste „nachher“ aktivieren (Kap. 5), Übersetzungsfächer um Relativsatz, Adverbialsatz, Beiordnung, Präpositionalausdruck erweitern; Figuren und Ort bleiben.
 
 ## Code
 

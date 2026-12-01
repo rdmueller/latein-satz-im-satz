@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="sans-serif" font-size="15">
+  <rect width="360" height="300" fill="#fff"/>
+  <text x="16" y="24" font-size="13" fill="#555">Skizze ZeitLeiste · Seite 4 (zwei Leisten)</text>
+  <text x="16" y="56" font-weight="bold">Kopfverb heute: nūntiat (meldet)</text>
+  <line x1="20" y1="90" x2="340" y2="90" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <circle cx="110" cy="90" r="7" fill="#2a7d2a"/><text x="70" y="118" font-size="13">vorzeitig</text><text x="56" y="134" font-size="13">„geschlafen hat“</text>
+  <rect x="196" y="78" width="14" height="24" fill="#c0182b"/><text x="176" y="72" font-size="13">jetzt</text>
+  <circle cx="203" cy="90" r="5" fill="#1f5fbf"/><text x="170" y="118" font-size="13">gleichzeitig</text><text x="174" y="134" font-size="13">„schläft“</text>
+  <rect x="260" y="80" width="70" height="20" fill="#eee"/><text x="268" y="118" font-size="12" fill="#888">nachher: später</text>
+  <text x="16" y="176" font-weight="bold">Kopfverb gestern: nūntiāvit (meldete)</text>
+  <line x1="20" y1="210" x2="340" y2="210" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="60" cy="210" r="7" fill="#2a7d2a"/><text x="22" y="238" font-size="13">vorzeitig</text><text x="16" y="254" font-size="13">„geschlafen hatte“</text>
+  <rect x="133" y="198" width="14" height="24" fill="#c0182b"/><text x="112" y="192" font-size="13">Meldung</text>
+  <circle cx="140" cy="210" r="5" fill="#1f5fbf"/><text x="118" y="238" font-size="13">gleichzeitig</text><text x="124" y="254" font-size="13">„schlief“</text>
+  <text x="250" y="192" font-size="13">heute</text><line x1="262" y1="198" x2="262" y2="222" stroke="#333"/>
+  <text x="16" y="286" font-size="12" fill="#555">Legende: rot = Zeit des Kopfverbs · Punkt = Handlung im AcI</text>
+</svg>

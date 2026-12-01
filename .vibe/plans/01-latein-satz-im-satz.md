@@ -298,7 +298,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 
 ```yaml
 # yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
-title: "Satz im Satz: AcI, Partizipien und nd-Formen"
+title: "Satz im Satz: der AcI"
 subject: latein
 grades: [6, 7, 8]
 summary: >-

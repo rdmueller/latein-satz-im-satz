@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-„Satz im Satz: AcI, Partizipien und nd-Formen“ (lernapps/apps#534). Einheiten-App `subject: latein`
+„Satz im Satz: der AcI“ (lernapps/apps#534; der Titel wächst mit den Inkrementen zu „Satz im Satz: AcI, Partizipien und nd-Formen“). Einheiten-App `subject: latein`
 (Karte `explainerFocus: competency`), kein `strand`. Erste Version: nur Kapitel 1 „Der AcI“ (Richtstufe 5-6).
 Kapitel 2–4 (7-8) und 5–6 (9-10) folgen als Inkremente `increment/7-8` und `increment/9-10`.
 

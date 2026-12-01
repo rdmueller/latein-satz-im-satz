@@ -291,6 +291,26 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Satz im Satz: AcI, Partizipien und nd-Formen"
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Du erkennst den AcI als Satz im Satz: Im Satzbild dockt er als ein Baustein mit eigenem Kern an das Prädikat an.
+  Mit einer Zeitleiste bestimmst du, ob etwas gleichzeitig oder vorher geschieht, und übersetzt mit dass-Satz im
+  passenden Tempus. Zum Schluss klärst du, auf wen sē im AcI zeigt.
+url: https://rdmueller.github.io/latein-satz-im-satz/
+keywords:
+  - AcI
+  - Akkusativ mit Infinitiv
+  - AcI übersetzen
+  - Zeitverhältnis
+  - gleichzeitig vorzeitig
+  - Reflexivpronomen im AcI
+  - Latein 2. Lernjahr
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-satz-im-satz
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
 ## Retrospective

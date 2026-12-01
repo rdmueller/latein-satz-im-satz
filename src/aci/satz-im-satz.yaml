@@ -28,7 +28,7 @@ blocks:
           - text: der Händler und der Elefant
             correct: false
             info: "mercātor gehört zu dīcit, elephantum zu venīre. Jeder der beiden tut etwas anderes."
-        explanation: "Der Händler sagt etwas, nämlich: Der Elefant kommt. elephantum (Akkusativ) und venīre (Infinitiv) bilden zusammen einen Satz im Satz."
+        explanation: "Der Händler sagt: Der Elefant kommt. elephantum und venīre bilden zusammen einen Satz im Satz."
   - type: section
     id: erklaerung
     title: Ein Satz steckt im Satz
@@ -165,17 +165,17 @@ blocks:
         options:
           - text: Custōs puerum videt.
             correct: false
-            info: "puerum ist ein Akkusativ, aber kein Infinitiv gehört dazu: Der Wächter sieht den Jungen. puerum ist hier ein Akkusativobjekt."
+            info: "puerum ist ein Akkusativ, aber kein Infinitiv gehört dazu: Der Wächter sieht den Jungen."
           - text: Puer clāmāre potest.
             correct: false
-            info: "clāmāre ist ein Infinitiv, aber er hängt an potest (er kann), und kein Akkusativ gehört dazu: Der Junge kann schreien."
+            info: "clāmāre hängt an potest (er kann), und kein Akkusativ gehört dazu: Der Junge kann schreien."
           - text: Puella audit custōdem clāmāre.
             correct: true
             info: "audit ist ein Verb des Wahrnehmens. custōdem (Akkusativ) und clāmāre (Infinitiv) bilden den AcI: Das Mädchen hört, dass der Wächter schreit."
           - text: Custōs clāmat.
             correct: false
             info: "Hier gibt es weder einen Akkusativ noch einen Infinitiv: Der Wächter schreit."
-        explanation: "Ein AcI braucht einen Akkusativ, der etwas tut, und einen Infinitiv als Prädikat. Dazu kommt ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens als Kern."
+        explanation: "Ein AcI braucht einen Akkusativ, der etwas tut, einen Infinitiv und einen passenden Kern."
       - type: vue-component
         component: SatzRollen
         id: sis-rollen
@@ -262,7 +262,7 @@ blocks:
               - answer: den Mann
                 message: "Im dass-Satz wird der Subjektsakkusativ zum Subjekt im Nominativ. Wer oder was ist da?"
               - answer: sein
-                message: "„sein“ ist der Infinitiv. Im dass-Satz braucht das Verb eine Personalendung. Wie heißt „sein“ bei „er“?"
+                message: "Im dass-Satz braucht das Verb eine Personalendung. Wie heißt „sein“ bei „er“?"
       - type: matching
         id: sis-zuordnen
         text: Ordne jedem lateinischen Satz seine Übersetzung zu.
@@ -271,7 +271,7 @@ blocks:
           - { left: Puellam clāmāre vir audit., right: "Der Mann hört, dass das Mädchen schreit." }
           - { left: Vir videt puellam dormīre., right: "Der Mann sieht, dass das Mädchen schläft." }
           - { left: Virum dormīre puella videt., right: "Das Mädchen sieht, dass der Mann schläft." }
-        explanation: "Es kommt auf die Endung an, nicht auf die Stellung: puella und vir sind Nominativ, also das Subjekt des ganzen Satzes. puellam und virum sind Akkusativ, also der Subjektsakkusativ im AcI."
+        explanation: "Die Endung entscheidet, nicht die Stellung: puella und vir sind Subjekt (Nominativ), puellam und virum Subjektsakkusativ."
       - type: language-task
         id: sis-uebersetzen
         languages: { source: de, target: la }
@@ -297,8 +297,6 @@ blocks:
             mistakes:
               - answer: "Aulus glaubt den Wächter schlafen."
                 message: "Wörtlich mit Akkusativ und Infinitiv geht es im Deutschen nur nach Verben wie hören oder sehen. Nach „glauben“ brauchst du einen Nebensatz. Mit welchem Wort beginnt er?"
-              - answer: "Aulus glaubt, dass der Wächter schlafen."
-                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung. Wie heißt „schlafen“ bei „er“?"
   - type: section
     id: weiter
     title: Wie es weitergeht

@@ -1,0 +1,139 @@
+{{also|laudó|laudò|laŭdo}}
+==Italian==
+
+===Verb===
+{{head|it|verb form}}
+
+# {{inflection of|it|laudare||1|s|pres|indc}}
+
+===Anagrams===
+* {{anagrams|it|a=adlou|adulo|adulò}}
+
+==Latin==
+
+===Etymology===
+{{ety|la|title=laudō|:af|laus<t:praise, commendation>|-ō<id:denominative>|text=+|tree=1}}
+
+===Pronunciation===
+* {{la-IPA|laudō}}
+
+===Verb===
+{{la-verb|1+.p3inf.poet-sync-perf|laudō}}
+
+# to [[praise]], [[laud]], [[extol]]
+#: {{syn|la|admīror|collaudō|mīrō|amplificō|suspiciō|augeō|praedicō|intueor}}
+# to [[commend]], [[honor]]
+# to [[eulogize]]
+# to [[compliment]], [[praise]]
+# to [[quote]], [[cite]] {{gloss|implying doing so with approbation}}
+
+====Conjugation====
+{{la-conj|1+.p3inf.poet-sync-perf|laudō}}
+
+====Derived terms====
+{{col3|la
+|dīlaudō
+|laudābilē
+|laudābilis
+|laudābilitās
+|laudābiliter
+|laudātē
+|laudātiō
+|laudātīvus
+|laudātor
+|laudātōrius
+|laudātrix
+|laudātus
+|laus}}
+
+====Related terms====
+* {{l|la|laudātīva}}
+* {{l|la|laudātīvē}}
+
+====Descendants====
+{{top2}}
+* {{desc|rup|alavdu|alt=alavdu, alãvdari}}
+* {{desc|ast|lloar}}; {{desc|ast|llaudar|bor=1|nolang=1}}
+* {{desc|ca|lloar}}
+* {{desc|eo|laŭdi|bor=1}}
+* {{desc|fr|louer}}
+* {{desc|fur|laudâ}}
+* {{desc|it|lodare}}; {{desc|it|laudare|bor=1|nolang=1}}
+* {{desc|oc|lausar}}
+* {{desc|fro|lauder|bor=1}}
+** {{desc|en|laud|bor=1}}
+* {{desc|fro|loer}}
+** {{desc|fr|louer}}
+** {{desc|nrf|louer}}
+* {{desctree|roa-opt|loar}}
+* {{desc|pms|laudé|lodé}}
+* {{desc|ro|lăuda|alt=lăuda, lăudare}}
+* {{desc|rm|ludar|luder|lodar}}
+* {{desc|es|loar}}; {{desc|es|laudar|bor=1|nolang=1}}
+* {{desc|sq|lëvdoj|bor=1}}
+* {{desc|lad|loar|tr=לואר|bor=1}}
+{{bottom}}
+
+===References===
+* {{R:la:L&S}}
+* {{R:la:Elementary Lewis}}
+* {{R:la:Gaffiot}}
+* {{R:la:M&A}}
+
+==Portuguese==
+
+===Pronunciation===
+{{pt-IPA}}
+* {{rhyme|pt|awdu|s=2}}
+* {{hyph|pt|lau|do}}
+
+===Etymology 1===
+{{lbor|pt|la|laudō}}, first-person present indicative. {{doublet|pt|louvo}}.
+
+====Noun====
+{{pt-noun|m}}
+
+# [[report]]; [[report]] [[containing]] a [[technical]] [[opinion]] [[resulting]] from an [[examination]] or [[assessment]]
+# [[report]]; [[opinion]] of the [[commended]] [[person]] or the [[arbitrator]]
+
+=====Derived terms=====
+{{col|pt|laudar}}
+
+===Etymology 2===
+{{ety|pt|nl=1}}
+
+====Verb====
+{{head|pt|verb form}}
+
+# {{pt-verb form of|laudar}}
+
+===Further reading===
+* {{R:pt:Michaelis}}
+* {{R:pt:Infopédia}}
+* {{R:pt:Priberam}}
+* {{R:pt:Aulete}}
+
+==Spanish==
+
+===Pronunciation===
+{{es-pr}}
+
+===Etymology 1===
+{{ety|es|:deverbal|laudar|text=+|tree=1}}
+
+====Noun====
+{{es-noun|m}}
+
+# {{lb|es|legal}} [[ruling]], [[decision]]
+# {{lb|es|legal}} [[arbitration]] [[award]]
+
+===Etymology 2===
+{{ety|es|nl=1}}
+
+====Verb====
+{{head|es|verb form}}
+
+# {{es-verb form of|laudar}}
+
+===Further reading===
+* {{R:es:DRAE}}

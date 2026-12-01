@@ -11,7 +11,7 @@
   <text x="288" y="62" font-size="20">venīre</text>
   <line x1="288" y1="68" x2="340" y2="68" stroke="#c0182b" stroke-width="2"/>
   <rect x="16" y="98" width="150" height="40" rx="6" fill="none" stroke="#333" stroke-width="2"/>
-  <text x="26" y="124" font-size="14">Kopfverb:</text><text x="96" y="124" font-weight="bold">dīcit</text>
+  <text x="26" y="124" font-size="14">Kern:</text><text x="96" y="124" font-weight="bold">dīcit</text>
   <line x1="30" y1="138" x2="30" y2="350" stroke="#333" stroke-width="2"/>
   <rect x="44" y="150" width="200" height="50" rx="6" fill="none" stroke="#1f5fbf" stroke-width="2"/>
   <text x="54" y="170" font-size="13" fill="#555">Wer oder was?</text><text x="54" y="190">mercātor</text>
@@ -21,7 +21,7 @@
   <text x="70" y="262" font-size="13" fill="#555">„Subjekt“ (Akkusativ): Wer tut es?</text><text x="70" y="280">elephantum</text>
   <rect x="60" y="296" width="270" height="44" rx="6" fill="#fff" stroke="#c0182b"/>
   <text x="70" y="314" font-size="13" fill="#555">„Prädikat“ (Infinitiv): Was tut er?</text><text x="70" y="332">venīre</text>
-  <text x="16" y="378" font-size="13" fill="#555">Legende: rot doppelt = Kopfverb · blau = Subjekt · Rahmen = AcI</text>
+  <text x="16" y="378" font-size="13" fill="#555">Legende: rot doppelt = Kern · blau = Subjekt · Rahmen = AcI</text>
   <rect x="16" y="390" width="150" height="30" rx="6" fill="none" stroke="#1f5fbf"/><text x="26" y="410" font-size="14" fill="#1f5fbf">Nächster Schritt ▶</text>
   <rect x="180" y="390" width="90" height="30" rx="6" fill="none" stroke="#1f5fbf"/><text x="192" y="410" font-size="14" fill="#1f5fbf">Von vorn</text>
 </svg>

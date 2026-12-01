@@ -1,0 +1,57 @@
+# Die Rollen im Satz, wie im Satzbild von #532 (latein-saetze): Name, Kurzname, Frage, Farbe und Linie.
+# farbe: rot, blau, gruen, tuerkis, orange, violett, grau; linie: doppelt, einfach, gestrichelt, gepunktet,
+# strichpunktiert, gewellt, rahmen, keine. Immer Farbe und Linie zusammen.
+- id: praedikat
+  name: Kern (Prädikat)
+  kurz: Kern
+  frage: Was wird getan?
+  farbe: rot
+  linie: doppelt
+- id: subjekt
+  name: Subjekt
+  kurz: Subjekt
+  frage: Wer oder was?
+  farbe: blau
+  linie: einfach
+- id: akkobjekt
+  name: Akkusativobjekt
+  kurz: Akk.-Objekt
+  frage: Wen oder was?
+  farbe: gruen
+  linie: gestrichelt
+- id: datobjekt
+  name: Dativobjekt
+  kurz: Dat.-Objekt
+  frage: Wem?
+  farbe: tuerkis
+  linie: gepunktet
+- id: adverbiale
+  name: adverbiale Bestimmung
+  kurz: Adverbiale
+  frage: Wo, wohin, wann, wie, warum?
+  farbe: orange
+  linie: strichpunktiert
+- id: subjektsakkusativ
+  name: Subjektsakkusativ
+  kurz: Subjektsakkusativ
+  frage: Wer tut es im AcI?
+  farbe: blau
+  linie: einfach
+- id: praedikatsinfinitiv
+  name: Prädikatsinfinitiv
+  kurz: Kern des AcI
+  frage: Was geschieht im AcI?
+  farbe: rot
+  linie: doppelt
+- id: aci
+  name: AcI (Akkusativ mit Infinitiv)
+  kurz: AcI
+  frage: Wen oder was?
+  farbe: grau
+  linie: rahmen
+- id: anderes
+  name: anderes Wort
+  kurz: anderes
+  frage: gehört zu keinem Baustein
+  farbe: grau
+  linie: keine

@@ -1,0 +1,282 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wer tut was im AcI?
+description: "Zwei Akkusative im AcI: Subjektsakkusativ und Akkusativobjekt unterscheiden und richtig übersetzen."
+competencies: [aci-gleichzeitig]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was macht der Elefant?
+    blocks:
+      - type: text
+        text: |
+          Auf dem Weg nach Hause hören Flavia und Aulus noch mehr. Ein Mädchen erzählt: „Puella dīcit elephantum
+          aquam bibere.“ Dabei heißt *aqua* „Wasser“ und *bibere* „trinken“.
+
+          Nach dieser Seite kannst du in einem AcI mit zwei Akkusativen sagen, wer etwas tut und wen oder was es
+          trifft. Auf der Seite davor hattest du nur einen Akkusativ im AcI.
+      - type: single-choice
+        id: wtw-einstieg
+        text: "„Puella dīcit elephantum aquam bibere.“ Wer trinkt was?"
+        options:
+          - text: Das Mädchen trinkt Wasser.
+            correct: false
+            info: "puella steht im Nominativ und gehört zum Kern dīcit. Wer trinkt im AcI?"
+          - text: Das Wasser trinkt den Elefanten.
+            correct: false
+            info: "Beide Wörter stehen im Akkusativ, also hilft hier der Sinn. Was kann trinken?"
+          - text: Der Elefant trinkt Wasser.
+            correct: true
+            info: "elephantum tut etwas (er trinkt), aquam wird getrunken."
+        explanation: "Im AcI stehen hier zwei Akkusative. Der Sinn zeigt: Der Elefant trinkt, das Wasser wird getrunken."
+  - type: section
+    id: erklaerung
+    title: Einer tut etwas, einer wird getroffen
+    blocks:
+      - type: text
+        text: |
+          Steht im AcI ein zweiter Akkusativ, ist er ein **Akkusativobjekt im AcI**: Er antwortet auf „Wen oder was?“
+          und hängt am Prädikatsinfinitiv. Frag darum: **Wer tut es?** Das ist der Subjektsakkusativ.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Puella, rolle: subjekt }
+            - { text: dīcit, rolle: praedikat }
+            - { text: elephantum, rolle: subjektsakkusativ, imAci: true }
+            - { text: aquam, rolle: akkobjekt, imAci: true }
+            - { text: bibere, rolle: praedikatsinfinitiv, imAci: true }
+          aciFrage: Wen oder was sagt das Mädchen?
+          deutsch: Das Mädchen sagt, dass der Elefant Wasser trinkt.
+          faecher:
+            - { name: "ohne „dass“:", text: "Das Mädchen sagt, der Elefant trinkt Wasser." }
+            - { name: "wie in einer Nachricht:", text: "Das Mädchen sagt, der Elefant trinke Wasser." }
+          schritte:
+            - "Der Satz: Puella dīcit elephantum aquam bibere."
+            - "Der Kern ist dīcit (sie sagt)."
+            - "Am Kern docken an: Puella (Wer oder was sagt?) und der AcI elephantum aquam bibere (Wen oder was sagt sie?)."
+            - "Im AcI ist bibere der Kern. Wer trinkt? elephantum, der Subjektsakkusativ. Was trinkt er? aquam, das Akkusativobjekt im AcI (grün gestrichelt)."
+            - "Übersetzung: Der Subjektsakkusativ wird zum Subjekt (der Elefant). Das Akkusativobjekt bleibt Akkusativobjekt (Wasser)."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
+            aciKern: Kern des AcI
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Puella dīcit elephantum aquam bibere.“ (Das Mädchen sagt, dass der Elefant Wasser trinkt.) Kern
+          ist dīcit. Am Kern docken an: Puella (Subjekt) und der AcI „elephantum aquam bibere“ (Wen oder was sagt das
+          Mädchen?). Im AcI ist bibere der Kern (Prädikatsinfinitiv); elephantum ist der Subjektsakkusativ (wer
+          trinkt), aquam das Akkusativobjekt im AcI (was er trinkt). So kannst du auch übersetzen: „Das Mädchen sagt,
+          der Elefant trinkt Wasser.“ oder „… der Elefant trinke Wasser.“
+      - type: note
+        title: "Stolperstein: Wer sieht wen?"
+        blocks:
+          - type: text
+            text: |
+              *Aulus dīcit Flāviam amīcam vidēre.* (amīca: die Freundin) Hier können beide Akkusative etwas tun. Der Satz hat darum zwei
+              Lesarten:
+
+              1. Aulus sagt, dass Flavia die Freundin sieht.
+              2. Aulus sagt, dass die Freundin Flavia sieht.
+
+              Meist steht der Subjektsakkusativ vorn, aber darauf ist kein Verlass: **Der Zusammenhang entscheidet.**
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Zwei Akkusative im AcI: Frag „Wer tut es?“ – das ist der Subjektsakkusativ, er wird im Deutschen zum
+              Subjekt. Der andere Akkusativ bleibt Akkusativobjekt, zum Beispiel: „Flavia sieht den Elefanten Wasser
+              trinken.“
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          Aussprache: c wie k (*cibus* wie „kibus“), qu wie „kw“ (*quaerere* wie „kwairere“), ae wie „ai“. Ein Strich
+          über einem Vokal heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: pōmum
+            forms: [pōmī]
+            gender: n
+            source: die Frucht, das Obst
+          - target: cibus
+            forms: [cibī]
+            gender: m
+            source: das Essen, das Futter
+          - target: mercātor
+            forms: [mercātōris]
+            gender: m
+            source: der Händler
+          - target: quaerere
+            forms: [quaerō]
+            source: suchen
+          - target: portāre
+            forms: [portō]
+            source: tragen, bringen
+          - target: parāre
+            forms: [parō]
+            source: vorbereiten, zubereiten
+          - target: custōs
+            forms: [custōdis]
+            gender: m
+            source: der Wächter
+          - target: vir
+            forms: [virī]
+            gender: m
+            source: der Mann
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge, der Knabe
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: wtw-wahr
+        text: "Im AcI ist der Akkusativ, der zuerst steht, immer der Subjektsakkusativ."
+        answer: false
+        hint: Denk an den Stolperstein-Kasten.
+        explanation: "Meist steht der Subjektsakkusativ vorn, aber nicht immer. Wer etwas tut, zeigen Sinn und Zusammenhang."
+      - type: vue-component
+        component: SatzRollen
+        id: wtw-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, subjektsakkusativ, praedikatsinfinitiv]
+          saetze:
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: putat, rolle: praedikat }
+                - { text: virum, rolle: subjektsakkusativ }
+                - { text: pōma, rolle: akkobjekt }
+                - { text: quaerere, rolle: praedikatsinfinitiv }
+              deutsch: Der Wächter glaubt, dass der Mann Obst sucht.
+            - gruppen:
+                - { text: Flāvia, rolle: subjekt }
+                - { text: videt, rolle: praedikat }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: cibum, rolle: akkobjekt }
+                - { text: portāre, rolle: praedikatsinfinitiv }
+              deutsch: Flavia sieht, dass der Junge Essen trägt.
+            - gruppen:
+                - { text: Aulus, rolle: subjekt }
+                - { text: audit, rolle: praedikat }
+                - { text: mercātōrem, rolle: subjektsakkusativ }
+                - { text: cibum, rolle: akkobjekt }
+                - { text: parāre, rolle: praedikatsinfinitiv }
+              deutsch: Aulus hört, dass der Händler Essen zubereitet.
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: pōmum, rolle: akkobjekt }
+                - { text: videt, rolle: praedikat }
+              deutsch: Der Wächter sieht eine Frucht.
+            - gruppen:
+                - { text: Vir, rolle: subjekt }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: pōma, rolle: akkobjekt }
+                - { text: portāre, rolle: praedikatsinfinitiv }
+                - { text: scit, rolle: praedikat }
+              deutsch: Der Mann weiß, dass der Junge Obst trägt.
+          aufgabe: Gib jedem Wort seine Rolle im Satz. Nicht in jedem Satz steckt ein AcI.
+          gruppe: Rolle von {w}
+          meldungen:
+            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
+            zeit: "Die Endung des Infinitivs zeigt das Zeitverhältnis. Welche Endung hat er hier?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
+        examples:
+          accepted:
+            - { answer: { rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv] }, seed: 1 }
+            - { answer: { rollen: [subjekt, akkobjekt, praedikat] }, seed: 4 }
+          rejected:
+            - { answer: { rollen: [subjekt, praedikat, akkobjekt, subjektsakkusativ, praedikatsinfinitiv] }, seed: 1 }
+            - { answer: { rollen: [subjektsakkusativ, praedikat, subjekt, akkobjekt, praedikatsinfinitiv] }, seed: 2 }
+            - { answer: { rollen: [subjekt, subjektsakkusativ, praedikat] }, seed: 4 }
+      - type: single-choice
+        id: wtw-wer
+        text: "„Flāvia audit virum cibum quaerere.“ Wer sucht was?"
+        options:
+          - text: Flavia sucht Essen.
+            correct: false
+            info: "Flāvia steht im Nominativ und gehört zum Kern audit. Wer tut im AcI etwas?"
+          - text: Der Mann sucht Essen.
+            correct: true
+            info: "virum ist der Subjektsakkusativ, cibum das Akkusativobjekt im AcI."
+          - text: Das Essen sucht den Mann.
+            correct: false
+            info: "Beide stehen im Akkusativ, also entscheidet der Sinn. Was kann suchen?"
+          - text: Der Mann sucht Flavia.
+            correct: false
+            info: "Flāvia steht im Nominativ: Sie hört etwas. Was steht im AcI noch im Akkusativ?"
+        explanation: "Flavia hört, dass der Mann Essen sucht."
+      - type: ordering
+        id: wtw-ordnen
+        text: "Bring die Teile der Übersetzung in die richtige Reihenfolge: „Custōs scit puerum cibum portāre.“"
+        items:
+          - "Der Wächter weiß,"
+          - dass
+          - der Junge
+          - Essen
+          - trägt.
+        explanation: "Im dass-Satz steht das Subjekt (der Junge) vorn, das Prädikat (trägt) am Ende."
+      - type: language-task
+        id: wtw-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Aulus videt mercātōrem pōma portāre.
+            source: "Aulus sieht, (dass|wie) (der|ein) Händler (Obst|Früchte|das Obst|die Früchte) trägt."
+            accepted:
+              - "Aulus sieht, der Händler trägt Obst."
+              - "Aulus sieht, der Händler trägt Früchte."
+              - "Aulus sieht, der Händler trägt das Obst."
+              - "Aulus sieht, der Händler trägt die Früchte."
+              - "Aulus sieht, ein Händler trägt Obst."
+              - "Aulus sieht, ein Händler trägt Früchte."
+              - "Aulus sieht, ein Händler trägt das Obst."
+              - "Aulus sieht, ein Händler trägt die Früchte."
+              - "Aulus sieht den Händler Obst tragen."
+              - "Aulus sieht den Händler Früchte tragen."
+              - "Aulus sieht den Händler das Obst tragen."
+              - "Aulus sieht den Händler die Früchte tragen."
+              - "Aulus sieht einen Händler Obst tragen."
+              - "Aulus sieht einen Händler Früchte tragen."
+              - "Aulus sieht einen Händler das Obst tragen."
+              - "Aulus sieht einen Händler die Früchte tragen."
+            examples:
+              accepted:
+                [
+                  "Aulus sieht den Händler Obst tragen.",
+                  "Aulus sieht, wie ein Händler die Früchte trägt",
+                  "Aulus sieht, ein Händler trägt Früchte.",
+                ]
+            mistakes:
+              - answer: "Aulus sieht, dass das Obst den Händler trägt."
+                message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"
+              - answer: "Aulus sieht, dass den Händler Obst trägt."
+                message: "Der Subjektsakkusativ wird im dass-Satz zum Subjekt im Nominativ. Wer trägt?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt weißt du auch bei zwei Akkusativen, wer was tut. Aber wo ist der Elefant jetzt? Auf der nächsten Seite
+          meldet ein Wächter, wo er schon gewesen ist.

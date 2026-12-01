@@ -1,0 +1,331 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schon vorher geschehen
+description: "Den AcI mit Infinitiv Perfekt erkennen: vorzeitig oder gleichzeitig, und richtig übersetzen."
+competencies: [aci-vorzeitig]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Wächter meldet
+    blocks:
+      - type: text
+        text: |
+          Am Forum steht ein Wächter und meldet laut, was er weiß. Flavia und Aulus hören zwei Meldungen, eine nach der
+          anderen.
+          Dabei heißt *in viā* „auf der Straße“.
+
+          Nach dieser Seite kannst du sagen, ob das, was im AcI steht, zur selben Zeit wie der Kern geschieht oder
+          schon vorher. Du brauchst dafür den Infinitiv Perfekt aus der [Wiederholung](/aci/das-brauchst-du/).
+      - type: single-choice
+        id: vg-einstieg
+        text: "In welcher Meldung ist das Schlafen schon vorbei?"
+        options:
+          - text: "Custōs nūntiat elephantum in viā dormīre."
+            correct: false
+            info: "dormīre ist ein Infinitiv Präsens. Was zeigt die Endung -isse in der anderen Meldung?"
+          - text: "Custōs nūntiat elephantum in viā dormīvisse."
+            correct: true
+            info: "dormīvisse ist ein Infinitiv Perfekt: geschlafen haben."
+          - text: "in beiden Meldungen"
+            correct: false
+            info: "Die beiden Infinitive sind verschieden. Welcher ist ein Infinitiv Perfekt?"
+        explanation: "dormīvisse heißt „geschlafen haben“: Das Schlafen liegt vor der Meldung."
+  - type: section
+    id: erklaerung
+    title: Die Zeitleiste
+    blocks:
+      - type: text
+        text: |
+          Der Infinitiv im AcI sagt dir, wann etwas geschieht, gemessen am Kern. Die
+          rote Marke auf der Zeitleiste ist die Zeit des Kerns, hier: jetzt, während der Wächter meldet. Der Punkt ist
+          die Handlung im AcI.
+      - type: vue-component
+        component: ZeitLeiste
+        props:
+          leisten:
+            - titel: "Custōs nūntiat elephantum in viā dormīre."
+              kern: nūntiat – er meldet
+              handlungen:
+                - { text: "dormīre: dass der Elefant schläft", zeit: gleichzeitig }
+            - titel: "Custōs nūntiat elephantum in viā dormīvisse."
+              kern: nūntiat – er meldet
+              handlungen:
+                - { text: "dormīvisse: dass der Elefant geschlafen hat", zeit: vorzeitig }
+          texte:
+            vorher: vorher
+            kern: zur selben Zeit
+            nachher: nachher
+            nachherLeer: dafür lernst du später eine eigene Form
+            heute: heute
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. Der Pfeil zeigt von früher nach später (auf dem Handy von oben nach unten)."
+        nojs: |
+          Zeitleiste mit zwei Zeilen. Oben: „Custōs nūntiat elephantum in viā dormīre.“ Die Handlung „dass der Elefant
+          schläft“ liegt auf der roten Marke des Kerns nūntiat: zur selben Zeit (gleichzeitig). Unten: „Custōs nūntiat
+          elephantum in viā dormīvisse.“ Die Handlung „dass der Elefant geschlafen hat“ liegt vor der Marke: vorher
+          (vorzeitig). Der Bereich „nachher“ ist leer.
+      - type: definition
+        term: Zeitverhältnis
+        explanation: "Wann die Handlung im AcI geschieht, gemessen am Kern: gleichzeitig oder vorzeitig."
+      - type: definition
+        term: gleichzeitig
+        explanation: "Die Handlung im AcI geschieht zur selben Zeit wie der Kern. Im AcI steht der Infinitiv Präsens (dormīre)."
+      - type: definition
+        term: vorzeitig
+        explanation: "Die Handlung im AcI geschieht vor dem Kern. Im AcI steht der Infinitiv Perfekt (dormīvisse)."
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Custōs, rolle: subjekt }
+            - { text: nūntiat, rolle: praedikat }
+            - { text: elephantum, rolle: subjektsakkusativ, imAci: true }
+            - { text: per forum, rolle: adverbiale, imAci: true }
+            - { text: ambulāvisse, rolle: praedikatsinfinitiv, imAci: true }
+          aciFrage: Wen oder was meldet der Wächter?
+          deutsch: Der Wächter meldet, dass der Elefant über das Forum spaziert ist.
+          faecher:
+            - { name: "mit dem Präteritum:", text: "…, dass der Elefant über das Forum spazierte." }
+            - { name: "ohne „dass“:", text: "Der Wächter meldet, der Elefant ist über das Forum spaziert." }
+          schritte:
+            - "Der Satz: Custōs nūntiat elephantum per forum ambulāvisse. Dabei heißt per forum „über das Forum“."
+            - "Der Kern ist nūntiat (er meldet), im Präsens."
+            - "Am Kern docken an: Custōs (Wer meldet?) und der AcI (Wen oder was meldet er?)."
+            - "Im AcI ist ambulāvisse der Kern, ein Infinitiv Perfekt: vorzeitig. elephantum ist der Subjektsakkusativ, per forum eine adverbiale Bestimmung (Wo entlang?)."
+            - "Kern im Präsens, AcI vorzeitig: Du übersetzt mit dem Perfekt (spaziert ist) oder dem Präteritum (spazierte)."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
+            aciKern: Kern des AcI
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Custōs nūntiat elephantum per forum ambulāvisse.“ (Der Wächter meldet, dass der Elefant über das
+          Forum spaziert ist.) Kern ist nūntiat (Präsens). Am Kern docken an: Custōs (Subjekt) und der AcI. Im AcI ist
+          ambulāvisse der Kern, ein Infinitiv Perfekt (vorzeitig); elephantum ist der Subjektsakkusativ, per forum
+          eine adverbiale Bestimmung. Kern im Präsens und AcI vorzeitig: Übersetzung mit dem Perfekt (spaziert ist)
+          oder dem Präteritum (spazierte), auch ohne „dass“.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Schau auf den Infinitiv: Infinitiv Präsens (meist auf -re, auch esse, posse, adesse) heißt gleichzeitig,
+              -isse heißt vorzeitig. Ein Infinitiv
+              Perfekt hat immer den Perfektstamm und -isse: *monu-isse*, *fu-isse*.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          Aussprache: c wie k (*vocāre* wie „wokare“), v wie w. Bei jedem Verb steht die 1. Person Singular Perfekt;
+          daraus nimmst du den Perfektstamm für -isse.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: intrāre
+            forms: [intrō, intrāvī]
+            source: betreten, hineingehen
+          - target: vocāre
+            forms: [vocō, vocāvī]
+            source: rufen
+          - target: timēre
+            forms: [timeō, timuī]
+            source: sich fürchten, Angst haben
+          - target: clāmāre
+            forms: [clāmō, clāmāvī]
+            source: rufen, schreien
+          - target: portāre
+            forms: [portō, portāvī]
+            source: tragen, bringen
+          - target: stabulum
+            forms: [stabulī]
+            gender: n
+            source: der Stall
+          - target: scīre
+            forms: [sciō, scīvī]
+            source: wissen
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: vg-zuordnen
+        text: Ordne jedem lateinischen Satz seine Übersetzung zu.
+        pairs:
+          - { left: Custōs scit puerum clāmāre., right: "Der Wächter weiß, dass der Junge schreit." }
+          - { left: Custōs scit puerum clāmāvisse., right: "Der Wächter weiß, dass der Junge geschrien hat." }
+          - { left: Puer scit custōdem clāmāre., right: "Der Junge weiß, dass der Wächter schreit." }
+          - { left: Puer scit custōdem clāmāvisse., right: "Der Junge weiß, dass der Wächter geschrien hat." }
+        explanation: "Die Endung des Nomens zeigt, wer schreit; die Endung des Infinitivs zeigt, wann: clāmāre gleichzeitig, clāmāvisse vorzeitig."
+      - type: vue-component
+        component: SatzRollen
+        id: vg-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, subjektsakkusativ, praedikatsinfinitiv]
+          saetze:
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: putat, rolle: praedikat }
+                - { text: virum, rolle: subjektsakkusativ }
+                - { text: stabulum, rolle: akkobjekt }
+                - { text: intrāvisse, rolle: praedikatsinfinitiv }
+              zeit: vorzeitig
+              deutsch: Der Wächter glaubt, dass der Mann den Stall betreten hat.
+            - gruppen:
+                - { text: Puella, rolle: subjekt }
+                - { text: audit, rolle: praedikat }
+                - { text: custōdem, rolle: subjektsakkusativ }
+                - { text: clāmāre, rolle: praedikatsinfinitiv }
+              zeit: gleichzeitig
+              deutsch: Das Mädchen hört, dass der Wächter ruft.
+            - gruppen:
+                - { text: Aulus, rolle: subjekt }
+                - { text: scit, rolle: praedikat }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: cibum, rolle: akkobjekt }
+                - { text: portāvisse, rolle: praedikatsinfinitiv }
+              zeit: vorzeitig
+              deutsch: Aulus weiß, dass der Junge Essen getragen hat.
+            - gruppen:
+                - { text: Vir, rolle: subjekt }
+                - { text: puerōs, rolle: subjektsakkusativ }
+                - { text: timuisse, rolle: praedikatsinfinitiv }
+                - { text: nūntiat, rolle: praedikat }
+              zeit: vorzeitig
+              deutsch: Der Mann meldet, dass die Jungen Angst gehabt haben.
+          aufgabe: Gib jedem Wort seine Rolle im Satz und bestimme das Zeitverhältnis.
+          gruppe: Rolle von {w}
+          zeitFrage: "Zeitverhältnis des AcI:"
+          gleichzeitig: gleichzeitig
+          vorzeitig: vorzeitig
+          meldungen:
+            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
+            zeit: "Die Rollen stimmen. Infinitiv Präsens heißt gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
+        examples:
+          accepted:
+            - {
+                answer:
+                  { rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv], zeit: vorzeitig },
+                seed: 1,
+              }
+            - {
+                answer: { rollen: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv], zeit: gleichzeitig },
+                seed: 2,
+              }
+          rejected:
+            - {
+                answer:
+                  {
+                    rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv],
+                    zeit: gleichzeitig,
+                  },
+                seed: 1,
+              }
+            - {
+                answer: { rollen: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv], zeit: vorzeitig },
+                seed: 2,
+              }
+            - {
+                answer: { rollen: [subjekt, praedikatsinfinitiv, subjektsakkusativ, praedikat], zeit: gleichzeitig },
+                seed: 2,
+              }
+      - type: language-task
+        id: vg-luecke
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle den passenden Infinitiv.
+        items:
+          - source: "Der Wächter meldet, dass die Jungen den Stall betreten haben."
+            target: "Custōs nūntiat puerōs stabulum [intrāvisse]."
+            distractors: [[intrāre, intrāvērunt]]
+            mistakes:
+              - answer: intrāre
+                message: "„betreten haben“ liegt vor der Meldung. Welche Infinitiv-Endung zeigt vorzeitig?"
+              - answer: intrāvērunt
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+          - source: "Das Mädchen glaubt, dass der Mann schläft."
+            target: "Puella putat virum [dormīre]."
+            distractors: [[dormīvisse, dormit]]
+            mistakes:
+              - answer: dormīvisse
+                message: "„schläft“ geschieht zur selben Zeit wie „glaubt“. Welche Infinitiv-Endung zeigt gleichzeitig?"
+              - answer: dormit
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
+          - source: "Aulus weiß, dass der Junge Angst gehabt hat."
+            target: "Aulus scit puerum [timuisse]."
+            distractors: [[timēre, timuit]]
+            mistakes:
+              - answer: timēre
+                message: "„Angst gehabt hat“ liegt vorher. Welche Infinitiv-Endung zeigt vorzeitig?"
+              - answer: timuit
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+      - type: multiple-choice
+        id: vg-vorzeitig
+        text: In welchen Sätzen geschieht die Handlung im AcI vor dem Kern?
+        options:
+          - text: Vir scit puerōs clāmāvisse.
+            correct: true
+            info: "clāmāvisse ist Infinitiv Perfekt: vorzeitig."
+          - text: Puella putat virum timēre.
+            correct: false
+            info: "timēre endet auf -re. Welches Zeitverhältnis zeigt der Infinitiv Präsens?"
+          - text: Custōs nūntiat puerum in stabulō fuisse.
+            correct: true
+            info: "fuisse ist der Infinitiv Perfekt von esse: vorzeitig."
+          - text: Aulus audit custōdem vocāre.
+            correct: false
+            info: "vocāre endet auf -re. Welches Zeitverhältnis zeigt der Infinitiv Präsens?"
+        explanation: "Vorzeitig ist ein AcI mit Infinitiv Perfekt: Perfektstamm und -isse."
+      - type: language-task
+        id: vg-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Flāvia putat virum pōma portāvisse.
+            source: "Flavia (glaubt|meint|denkt), dass der Mann (Obst|Früchte|das Obst|die Früchte) (getragen hat|gebracht hat|trug|brachte)."
+            accepted:
+              - "Flavia glaubt, dass ein Mann Obst getragen hat."
+              - "Flavia glaubt, dass der Mann Obst getragen habe."
+              - "Flavia meint, dass der Mann Obst getragen habe."
+              - "Flavia glaubt, der Mann hat Obst getragen."
+              - "Flavia meint, der Mann hat Obst getragen."
+              - "Flavia denkt, der Mann hat Obst getragen."
+              - "Flavia glaubt, der Mann trug Obst."
+              - "Flavia glaubt, der Mann habe Obst getragen."
+              - "Flavia meint, der Mann habe Obst getragen."
+              - "Flavia glaubt, der Mann hat Früchte getragen."
+            examples:
+              accepted:
+                [
+                  "Flavia glaubt, dass der Mann die Früchte getragen hat",
+                  "Flavia denkt, dass der Mann das Obst gebracht hat",
+                  "Flāvia meint, der Mann habe Obst getragen.",
+                ]
+            mistakes:
+              - answer: "Flavia glaubt, dass der Mann Obst trägt."
+                message: "portāvisse ist ein Infinitiv Perfekt: Das Tragen liegt vorher. Welches Tempus passt?"
+              - answer: "Flavia glaubt, dass das Obst den Mann getragen hat."
+                message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt erkennst du am Infinitiv, ob etwas gleichzeitig oder vorher geschieht. Der Elefant ist noch nicht
+          gefunden. Auf der nächsten Seite steht auch der Kern in der Vergangenheit.

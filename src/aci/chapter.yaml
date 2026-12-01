@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der AcI
+summary: "Akkusativ mit Infinitiv: den Satz im Satz erkennen, das Zeitverhältnis bestimmen, richtig übersetzen und sē im AcI deuten."
+pages: [das-brauchst-du, satz-im-satz, wer-tut-was, vorher-geschehen, gestern-gemeldet, sich-im-aci]
+selfAssessment:
+  pages:
+    - exercises:
+        - /aci/satz-im-satz/#sis-rollen
+        - /aci/satz-im-satz/#sis-zuordnen
+        - /aci/wer-tut-was/#wtw-rollen
+    - exercises:
+        - /aci/wer-tut-was/#wtw-wer
+        - /aci/vorher-geschehen/#vg-rollen
+        - /aci/vorher-geschehen/#vg-luecke
+    - exercises:
+        - /aci/gestern-gemeldet/#gg-zuordnen
+        - /aci/gestern-gemeldet/#gg-tempus
+        - /aci/sich-im-aci/#refl-luecke
+    - exercises:
+        - /aci/sich-im-aci/#refl-zuordnen
+        - /aci/sich-im-aci/#refl-zeiger

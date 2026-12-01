@@ -1,0 +1,298 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gestern gemeldet
+description: "Kern in der Vergangenheit: Zeitverhältnis bestimmen und den AcI im passenden deutschen Tempus übersetzen."
+competencies: [aci-vorzeitig]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Meldungen von gestern
+    blocks:
+      - type: text
+        text: |
+          Am nächsten Morgen lesen Flavia und Aulus am Forum eine Tafel mit den Meldungen von gestern. Dabei heißt
+          *herī* „gestern“ und *nūntiāvit* „er meldete“, das Perfekt von *nūntiāre*.
+
+          Nach dieser Seite kannst du einen AcI übersetzen, wenn der Kern in der Vergangenheit steht. Auf der Seite
+          davor stand der Kern immer im Präsens.
+      - type: single-choice
+        id: gg-einstieg
+        text: "„Herī custōs nūntiāvit elephantum dormīvisse.“ Wann hat der Elefant geschlafen?"
+        options:
+          - text: während der Wächter es meldete
+            correct: false
+            info: "Zur selben Zeit hieße es dormīre. Was zeigt die Endung -isse?"
+          - text: nach der Meldung
+            correct: false
+            info: "Für „nachher“ gibt es eine eigene Form, die du später lernst. Was zeigt die Endung -isse?"
+          - text: vor der Meldung
+            correct: true
+            info: "dormīvisse ist Infinitiv Perfekt: vorzeitig, also vor dem Melden."
+        explanation: "Das Zeitverhältnis misst du immer am Kern, auch wenn der Kern selbst schon in der Vergangenheit liegt."
+  - type: section
+    id: erklaerung
+    title: Die Zeitleiste rutscht mit
+    blocks:
+      - type: text
+        text: |
+          Steht der Kern in der Vergangenheit, rutscht die rote Marke auf der Zeitleiste nach links, und der AcI
+          rutscht mit. Vergleich die beiden Zeilen: oben meldet der Wächter heute, unten gestern.
+      - type: vue-component
+        component: ZeitLeiste
+        props:
+          leisten:
+            - titel: "Heute: Custōs nūntiat …"
+              kern: nūntiat – er meldet
+              handlungen:
+                - { text: "dormīre: dass der Elefant schläft", zeit: gleichzeitig }
+                - { text: "dormīvisse: dass er geschlafen hat", zeit: vorzeitig }
+            - titel: "Gestern: Custōs nūntiāvit …"
+              kern: nūntiāvit – er meldete
+              heute: true
+              handlungen:
+                - { text: "dormīre: dass der Elefant schlief", zeit: gleichzeitig }
+                - { text: "dormīvisse: dass er geschlafen hatte", zeit: vorzeitig }
+          texte:
+            vorher: vorher
+            kern: zur selben Zeit
+            nachher: nachher
+            nachherLeer: dafür lernst du später eine eigene Form
+            heute: heute
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. In der zweiten Zeile liegt der Kern in der Vergangenheit, „heute“ kommt danach."
+        nojs: |
+          Zeitleiste mit zwei Zeilen. Oben, Kern nūntiat (er meldet, heute): „dass der Elefant schläft“ liegt zur
+          selben Zeit, „dass er geschlafen hat“ liegt vorher. Unten, Kern nūntiāvit (er meldete, gestern): „dass der
+          Elefant schlief“ liegt zur selben Zeit wie die Meldung, „dass er geschlafen hatte“ liegt vor der Meldung.
+          Heute liegt rechts davon.
+      - type: table
+        caption: Kern in der Vergangenheit
+        header: [AcI, deutsches Tempus]
+        rows:
+          - [gleichzeitig (dormīre), "Präteritum: schlief; wie in einer Nachricht: schlafe"]
+          - [vorzeitig (dormīvisse), "Plusquamperfekt: geschlafen hatte; wie in einer Nachricht: geschlafen habe"]
+          - ["wie in einer Nachricht, Mehrzahl", "sie hätten geschlafen (denn „sie haben“ klingt wie das Präsens)"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das deutsche Tempus richtet sich nach dem Kern und dem Zeitverhältnis. „Der Wächter meldete, dass der
+              Elefant schläft“ hört man im Alltag oft. In der Übersetzung soll das Tempus aber zeigen, dass beides damals
+              zur selben Zeit war, oder mit dem Plusquamperfekt, dass es vorher geschah.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: v wie w (*audīvit* wie „audiwit“). Die Verben stehen hier im Perfekt, so wie auf der Tafel."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: narrāre
+            forms: [narrō, narrāvī]
+            source: erzählen
+          - target: putāvit
+            source: er/sie glaubte
+          - target: audīvit
+            source: er/sie hörte
+          - target: narrāvit
+            source: er/sie erzählte
+          - target: herī
+            source: gestern
+          - target: timēre
+            forms: [timeō, timuī]
+            source: sich fürchten, Angst haben
+          - target: intrāre
+            forms: [intrō, intrāvī]
+            source: betreten, hineingehen
+          - target: stabulum
+            forms: [stabulī]
+            gender: n
+            source: der Stall
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: gg-zuordnen
+        text: Ordne jedem lateinischen Satz seine Übersetzung zu.
+        pairs:
+          - { left: Vir narrat puerum clāmāre., right: "Der Mann erzählt, dass der Junge schreit." }
+          - { left: Vir narrat puerum clāmāvisse., right: "Der Mann erzählt, dass der Junge geschrien hat." }
+          - { left: Vir narrāvit puerum clāmāre., right: "Der Mann erzählte, dass der Junge schrie." }
+          - { left: Vir narrāvit puerum clāmāvisse., right: "Der Mann erzählte, dass der Junge geschrien hatte." }
+        explanation: "Zwei Dinge entscheiden: Steht der Kern im Präsens oder in der Vergangenheit? Ist der Infinitiv gleichzeitig (-re) oder vorzeitig (-isse)?"
+      - type: language-task
+        id: gg-luecke
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle den passenden Infinitiv.
+        items:
+          - source: "Aulus glaubte, dass der Mann Angst gehabt hatte."
+            target: "Aulus putāvit virum [timuisse]."
+            distractors: [[timēre, timuit]]
+            mistakes:
+              - answer: timēre
+                message: "„Angst gehabt hatte“ liegt vor dem Glauben. Welche Infinitiv-Endung zeigt vorzeitig?"
+              - answer: timuit
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+          - source: "Flavia hörte, dass die Jungen riefen."
+            target: "Flāvia audīvit puerōs [clāmāre]."
+            distractors: [[clāmāvisse, clāmābant]]
+            mistakes:
+              - answer: clāmāvisse
+                message: "Das Rufen geschah, während Flavia hörte. Welche Infinitiv-Endung zeigt gleichzeitig?"
+              - answer: clāmābant
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
+          - source: "Der Mann erzählte, dass der Wächter den Stall betreten hatte."
+            target: "Vir narrāvit custōdem stabulum [intrāvisse]."
+            distractors: [[intrāre, intrāverat]]
+            mistakes:
+              - answer: intrāre
+                message: "„betreten hatte“ liegt vor dem Erzählen. Welche Infinitiv-Endung zeigt vorzeitig?"
+              - answer: intrāverat
+                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+      - type: single-choice
+        id: gg-tempus
+        text: "„Custōs nūntiāvit virum clāmāre.“ Welche Übersetzung passt?"
+        options:
+          - text: "Der Wächter meldete, dass der Mann schreit."
+            correct: false
+            info: "Im Alltag hört man das oft. In der Übersetzung soll das Tempus zeigen, dass beides damals zur selben Zeit war. Welches Tempus passt zu „meldete“?"
+          - text: "Der Wächter meldete, dass der Mann geschrien hatte."
+            correct: false
+            info: "Das wäre vorzeitig, also clāmāvisse. Welche Endung hat der Infinitiv hier?"
+          - text: "Der Wächter meldete, dass der Mann schrie."
+            correct: true
+            info: "Kern in der Vergangenheit und AcI gleichzeitig: Präteritum."
+          - text: "Der Wächter meldet, dass der Mann schreit."
+            correct: false
+            info: "nūntiāvit ist Perfekt, nicht Präsens. In welcher Zeit steht der Kern?"
+        explanation: "nūntiāvit steht in der Vergangenheit, clāmāre ist gleichzeitig: „dass der Mann schrie“ oder „schreie“."
+      - type: vue-component
+        component: SatzRollen
+        id: gg-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, subjektsakkusativ, praedikatsinfinitiv]
+          saetze:
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: nūntiāvit, rolle: praedikat }
+                - { text: puerōs, rolle: subjektsakkusativ }
+                - { text: stabulum, rolle: akkobjekt }
+                - { text: intrāvisse, rolle: praedikatsinfinitiv }
+              zeit: vorzeitig
+              deutsch: Der Wächter meldete, dass die Jungen den Stall betreten hatten.
+            - gruppen:
+                - { text: Flāvia, rolle: subjekt }
+                - { text: putāvit, rolle: praedikat }
+                - { text: virum, rolle: subjektsakkusativ }
+                - { text: dormīre, rolle: praedikatsinfinitiv }
+              zeit: gleichzeitig
+              deutsch: Flavia glaubte, dass der Mann schlief.
+            - gruppen:
+                - { text: Aulus, rolle: subjekt }
+                - { text: custōdem, rolle: subjektsakkusativ }
+                - { text: clāmāre, rolle: praedikatsinfinitiv }
+                - { text: audīvit, rolle: praedikat }
+              zeit: gleichzeitig
+              deutsch: Aulus hörte, dass der Wächter rief.
+            - gruppen:
+                - { text: Vir, rolle: subjekt }
+                - { text: narrāvit, rolle: praedikat }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: cibum, rolle: akkobjekt }
+                - { text: portāvisse, rolle: praedikatsinfinitiv }
+              zeit: vorzeitig
+              deutsch: Der Mann erzählte, dass der Junge Essen getragen hatte.
+          aufgabe: Gib jedem Wort seine Rolle im Satz und bestimme das Zeitverhältnis.
+          gruppe: Rolle von {w}
+          zeitFrage: "Zeitverhältnis des AcI:"
+          gleichzeitig: gleichzeitig
+          vorzeitig: vorzeitig
+          meldungen:
+            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
+            zeit: "Die Rollen stimmen. Das Zeitverhältnis zeigt nur der Infinitiv, nicht der Kern: Infinitiv Präsens gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
+        examples:
+          accepted:
+            - {
+                answer:
+                  { rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv], zeit: vorzeitig },
+                seed: 1,
+              }
+            - {
+                answer: { rollen: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv], zeit: gleichzeitig },
+                seed: 2,
+              }
+          rejected:
+            - {
+                answer:
+                  {
+                    rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv],
+                    zeit: gleichzeitig,
+                  },
+                seed: 1,
+              }
+            - {
+                answer: { rollen: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv], zeit: vorzeitig },
+                seed: 2,
+              }
+      - type: language-task
+        id: gg-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Herī vir nūntiāvit puerōs timuisse.
+            source: "Gestern meldete (der|ein) Mann, dass (die Jungen Angst gehabt|sich die Jungen gefürchtet|die Jungen sich gefürchtet) (hatten|hätten)."
+            accepted:
+              - "Der Mann meldete gestern, dass die Jungen Angst gehabt hatten."
+              - "Der Mann meldete gestern, dass die Jungen Angst gehabt hätten."
+              - "Der Mann meldete gestern, dass die Jungen sich gefürchtet hatten."
+              - "Der Mann meldete gestern, dass die Jungen sich gefürchtet hätten."
+              - "Der Mann meldete gestern, dass sich die Jungen gefürchtet hatten."
+              - "Der Mann meldete gestern, dass sich die Jungen gefürchtet hätten."
+              - "Gestern meldete der Mann, die Jungen hätten Angst gehabt."
+              - "Gestern meldete der Mann, die Jungen hätten sich gefürchtet."
+              - "Gestern meldete der Mann, die Jungen hatten Angst gehabt."
+              - "Gestern meldete der Mann, die Jungen hatten sich gefürchtet."
+              - "Gestern meldete ein Mann, die Jungen hätten Angst gehabt."
+              - "Gestern meldete ein Mann, die Jungen hätten sich gefürchtet."
+              - "Gestern meldete ein Mann, die Jungen hatten Angst gehabt."
+              - "Gestern meldete ein Mann, die Jungen hatten sich gefürchtet."
+              - "Der Mann meldete gestern, die Jungen hätten Angst gehabt."
+              - "Der Mann meldete gestern, die Jungen hätten sich gefürchtet."
+              - "Der Mann meldete gestern, die Jungen hatten Angst gehabt."
+              - "Der Mann meldete gestern, die Jungen hatten sich gefürchtet."
+              - "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt hatten."
+              - "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt hätten."
+            examples:
+              accepted:
+                [
+                  "gestern meldete ein Mann dass die Jungen sich gefürchtet hatten",
+                  "Der Mann meldete gestern, die Jungen hätten sich gefürchtet.",
+                ]
+            mistakes:
+              - answer: "Gestern meldete der Mann, dass die Jungen Angst gehabt haben."
+                message: "Im Alltag hört man das oft. In der Übersetzung soll das Tempus zeigen, dass die Angst vor der Meldung lag. Welches Tempus passt nach „meldete“?"
+              - answer: "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt haben."
+                message: "Im Alltag hört man das oft. Die Angst lag aber vor der Meldung. Welches Tempus zeigt „vorher“ in der Vergangenheit?"
+              - answer: "Gestern meldete der Mann, dass die Jungen Angst hatten."
+                message: "timuisse ist vorzeitig: Die Angst lag vor der Meldung. Welches Tempus zeigt das nach „meldete“?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt passt du das deutsche Tempus an den Kern an. Da kommt Aulus angerannt: Er selbst will dem Elefanten
+          eben Futter gebracht haben! Auf der nächsten Seite klärst du, auf wen
+          sē in seinem Satz zeigt.

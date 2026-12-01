@@ -9,12 +9,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Flavia und Aulus holen Wasser am Brunnen. Dort reden heute alle durcheinander. Eine Frau erzählt, was ein
+          Flavia und Aulus holen Wasser am Brunnen. Eine Frau erzählt, was ein
           Händler gesagt hat: „Mercātor dīcit elephantum venīre.“ Dabei heißt *dīcit* „er sagt“ und *venīre*
           „kommen“, *mercātor* „Händler“ und *elephantus* „Elefant“.
 
           Nach dieser Seite kannst du so einen Satz im Satz erkennen und mit einem dass-Satz übersetzen. Du brauchst
-          dafür den Infinitiv Präsens und das Akkusativobjekt aus der Wiederholung.
+          dafür den Infinitiv Präsens und das Akkusativobjekt aus der [Wiederholung](/aci/das-brauchst-du/).
       - type: single-choice
         id: sis-einstieg
         text: "„Mercātor dīcit elephantum venīre.“ Wer kommt?"
@@ -39,8 +39,7 @@ blocks:
           Lateinischen steckt dieser Satz als **ein Baustein** im großen Satz. Er dockt an den **Kern** *dīcit* an, so
           wie ein Akkusativobjekt: Wen oder was sagt der Händler?
 
-          Geh das Satzbild Schritt für Schritt durch. Überleg vor jedem Klick auf „Nächster Schritt“, was als Nächstes
-          markiert wird.
+          Geh das Satzbild Schritt für Schritt durch und überleg vor jedem Klick, was als Nächstes kommt.
       - type: vue-component
         component: SatzBild
         props:
@@ -69,7 +68,7 @@ blocks:
             aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
             aciKern: Kern des AcI
             deutsch: "Deutsch:"
-            faecher: "So kannst du auch übersetzen:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
           Satzbild zu „Mercātor dīcit elephantum venīre.“ (Der Händler sagt, dass der Elefant kommt.) Kern des Satzes
@@ -81,10 +80,15 @@ blocks:
       - type: definition
         term: AcI
         explanation: "Akkusativ mit Infinitiv (lateinisch accūsātīvus cum īnfīnītīvō): ein Satz im Satz aus einem Akkusativ und einem Infinitiv. Er dockt wie ein Akkusativobjekt an den Kern an."
+      - type: definition
+        term: Subjektsakkusativ
+        explanation: "Der Akkusativ im AcI, der etwas tut: das „Subjekt“ des AcI (elephantum)."
+      - type: definition
+        term: Prädikatsinfinitiv
+        explanation: "Der Infinitiv im AcI: das „Prädikat“ und der Kern des AcI (venīre)."
       - type: text
         text: |
-          Der **Subjektsakkusativ** sagt, wer im AcI etwas tut; der **Prädikatsinfinitiv** sagt, was geschieht. Im
-          dass-Satz wird der Subjektsakkusativ zum Subjekt (Nominativ) und der Prädikatsinfinitiv zum Prädikat mit
+          Im dass-Satz wird der Subjektsakkusativ zum Subjekt (Nominativ) und der Prädikatsinfinitiv zum Prädikat mit
           Personalendung. Der Infinitiv Präsens zeigt: Beides geschieht zur selben Zeit. Steht der Kern im Präsens,
           steht also auch der dass-Satz im Präsens.
       - type: table
@@ -229,7 +233,7 @@ blocks:
             infinitivKern: "{w} ist ein Infinitiv. Im AcI ist der Infinitiv der Kern des AcI, nicht der Kern des ganzen Satzes, so wie venīre in „Mercātor dīcit elephantum venīre“. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung: -t heißt „er, sie, es“. Ein Verb mit Personalendung ist der Kern des ganzen Satzes, so wie dīcit. Welches Wort ist der Infinitiv?"
             zeit: "Schau auf die Endung des Infinitivs: -re heißt „zur selben Zeit wie der Kern“, -isse heißt „vorher“. Welche Endung hat der Infinitiv hier?"
-            sonst: "Prüf {w} mit diesen Regeln: Wort im Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ allein = Akkusativobjekt, Akkusativ mit Infinitiv = AcI, so wie in „Mercātor dīcit elephantum venīre“. Welche Regel passt zu {w}?"
+            sonst: "Prüf {w} mit diesen Regeln: Wort im Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ allein = Akkusativobjekt, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv, so wie in „Mercātor dīcit elephantum venīre“. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - { answer: { rollen: [subjekt, akkobjekt, praedikat] }, seed: 1 }

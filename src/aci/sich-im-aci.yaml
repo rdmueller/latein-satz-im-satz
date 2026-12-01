@@ -9,12 +9,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Aulus ist ganz aufgeregt. Er will gestern dem Elefanten Futter gebracht haben. Flavia schreibt für ihre
+          Aulus ist ganz aufgeregt. Er will eben in einer Gasse dem Elefanten Futter gebracht haben. Flavia schreibt für ihre
           Freundinnen auf, was er sagt: „Aulus dīcit sē elephantō cibum portāvisse.“ Dabei heißt *elephantō* „dem
           Elefanten“ und *cibum portāvisse* „Futter gebracht haben“.
 
           Nach dieser Seite kannst du erklären, auf wen *sē* und *suus* in einem AcI zeigen. Du brauchst dafür sē und
-          eum aus der Wiederholung und den AcI von den Seiten davor.
+          eum aus der [Wiederholung](/aci/das-brauchst-du/) und den AcI von den Seiten davor.
       - type: single-choice
         id: refl-einstieg
         text: "„Aulus dīcit sē elephantō cibum portāvisse.“ Wer hat dem Elefanten Futter gebracht?"
@@ -56,7 +56,7 @@ blocks:
             - "Der Kern ist dīcit (er sagt)."
             - "Am Kern docken an: Aulus (Wer sagt?) und der AcI sē elephantō cibum portāvisse (Wen oder was sagt er?)."
             - "Im AcI ist portāvisse der Kern (vorzeitig). sē ist der Subjektsakkusativ, cibum das Akkusativobjekt, elephantō das Dativobjekt (Wem?)."
-            - "Übersetzung: sē wird zu „er“. Der Zeiger zeigt auf Aulus."
+            - "Übersetzung: sē wird zu „er“. Die Zeile mit dem Pfeil ➜ zeigt, auf wen sē zeigt: auf Aulus."
           texte:
             weiter: Nächster Schritt ▶
             vorn: Von vorn
@@ -65,7 +65,7 @@ blocks:
             aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
             aciKern: Kern des AcI
             deutsch: "Deutsch:"
-            faecher: "So kannst du auch übersetzen:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
           Satzbild zu „Aulus dīcit sē elephantō cibum portāvisse.“ (Aulus sagt, dass er selbst dem Elefanten Futter
@@ -85,9 +85,10 @@ blocks:
         blocks:
           - type: text
             text: |
-              sē und suus im AcI zeigen meist auf das Subjekt des Hauptsatzes. Frag darum zuerst: Wer sagt, glaubt
-              oder hört? *Iūlia nūntiat equum suum adesse.* – Julia meldet, dass ihr (eigenes) Pferd da ist.
-              *Iūlia nūntiat equum eius adesse.* – Julia meldet, dass sein oder ihr Pferd da ist, das eines anderen.
+              sē und suus im AcI zeigen meist auf das Subjekt des ganzen Satzes, also des Hauptsatzes. Frag darum
+              zuerst: Wer sagt, glaubt oder hört? *Puella nūntiat equum suum adesse.* – Das Mädchen meldet, dass ihr
+              (eigenes) Pferd da ist. *Puella nūntiat equum eius adesse.* – … dass sein oder ihr Pferd da ist, das eines
+              anderen. (equus: das Pferd)
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -112,7 +113,7 @@ blocks:
           - target: cibus
             forms: [cibī]
             gender: m
-            source: das Essen
+            source: das Essen, das Futter
           - target: parāre
             forms: [parō, parāvī]
             source: vorbereiten, zubereiten
@@ -229,3 +230,6 @@ blocks:
           Damit kennst du den AcI: Er ist ein Satz im Satz, der als Akkusativobjekt am Kern andockt, mit
           Subjektsakkusativ und Prädikatsinfinitiv. Die Zeitleiste zeigt dir, ob er gleichzeitig oder vorzeitig ist,
           und der Übersetzungsfächer, wie du ihn übersetzt. sē im AcI zeigt meist auf das Subjekt des ganzen Satzes.
+
+          Das war der AcI. In der nächsten Version dieser App kommen weitere Sätze im Satz dazu: die Partizipien und
+          die nd-Formen.

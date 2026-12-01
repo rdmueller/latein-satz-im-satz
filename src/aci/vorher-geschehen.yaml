@@ -9,11 +9,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Am Forum steht ein Wächter und meldet laut, was er weiß. Flavia hört zwei Meldungen, eine nach der anderen.
+          Am Forum steht ein Wächter und meldet laut, was er weiß. Flavia und Aulus hören zwei Meldungen, eine nach der
+          anderen.
           Dabei heißt *in viā* „auf der Straße“.
 
           Nach dieser Seite kannst du sagen, ob das, was im AcI steht, zur selben Zeit wie der Kern geschieht oder
-          schon vorher. Du brauchst dafür den Infinitiv Perfekt aus der Wiederholung.
+          schon vorher. Du brauchst dafür den Infinitiv Perfekt aus der [Wiederholung](/aci/das-brauchst-du/).
       - type: single-choice
         id: vg-einstieg
         text: "In welcher Meldung ist das Schlafen schon vorbei?"
@@ -34,7 +35,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Infinitiv im AcI sagt dir, wann etwas geschieht, gemessen am Kern. Das heißt **Zeitverhältnis**. Die
+          Der Infinitiv im AcI sagt dir, wann etwas geschieht, gemessen am Kern. Die
           rote Marke auf der Zeitleiste ist die Zeit des Kerns, hier: jetzt, während der Wächter meldet. Der Punkt ist
           die Handlung im AcI.
       - type: vue-component
@@ -62,6 +63,9 @@ blocks:
           elephantum in viā dormīvisse.“ Die Handlung „dass der Elefant geschlafen hat“ liegt vor der Marke: vorher
           (vorzeitig). Der Bereich „nachher“ ist leer.
       - type: definition
+        term: Zeitverhältnis
+        explanation: "Wann die Handlung im AcI geschieht, gemessen am Kern: gleichzeitig oder vorzeitig."
+      - type: definition
         term: gleichzeitig
         explanation: "Die Handlung im AcI geschieht zur selben Zeit wie der Kern. Im AcI steht der Infinitiv Präsens (dormīre)."
       - type: definition
@@ -78,16 +82,16 @@ blocks:
             - { text: per forum, rolle: adverbiale, imAci: true }
             - { text: ambulāvisse, rolle: praedikatsinfinitiv, imAci: true }
           aciFrage: Wen oder was meldet der Wächter?
-          deutsch: Der Wächter meldet, dass der Elefant über das Forum gegangen ist.
+          deutsch: Der Wächter meldet, dass der Elefant über das Forum spaziert ist.
           faecher:
-            - { name: "mit dem Präteritum:", text: "…, dass der Elefant über das Forum ging." }
-            - { name: "ohne „dass“:", text: "Der Wächter meldet, der Elefant ist über das Forum gegangen." }
+            - { name: "mit dem Präteritum:", text: "…, dass der Elefant über das Forum spazierte." }
+            - { name: "ohne „dass“:", text: "Der Wächter meldet, der Elefant ist über das Forum spaziert." }
           schritte:
             - "Der Satz: Custōs nūntiat elephantum per forum ambulāvisse. Dabei heißt per forum „über das Forum“."
             - "Der Kern ist nūntiat (er meldet), im Präsens."
             - "Am Kern docken an: Custōs (Wer meldet?) und der AcI (Wen oder was meldet er?)."
             - "Im AcI ist ambulāvisse der Kern, ein Infinitiv Perfekt: vorzeitig. elephantum ist der Subjektsakkusativ, per forum eine adverbiale Bestimmung (Wo entlang?)."
-            - "Kern im Präsens, AcI vorzeitig: Du übersetzt mit dem Perfekt (gegangen ist) oder dem Präteritum (ging)."
+            - "Kern im Präsens, AcI vorzeitig: Du übersetzt mit dem Perfekt (spaziert ist) oder dem Präteritum (spazierte)."
           texte:
             weiter: Nächster Schritt ▶
             vorn: Von vorn
@@ -96,14 +100,14 @@ blocks:
             aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
             aciKern: Kern des AcI
             deutsch: "Deutsch:"
-            faecher: "So kannst du auch übersetzen:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
           Satzbild zu „Custōs nūntiat elephantum per forum ambulāvisse.“ (Der Wächter meldet, dass der Elefant über das
-          Forum gegangen ist.) Kern ist nūntiat (Präsens). Am Kern docken an: Custōs (Subjekt) und der AcI. Im AcI ist
+          Forum spaziert ist.) Kern ist nūntiat (Präsens). Am Kern docken an: Custōs (Subjekt) und der AcI. Im AcI ist
           ambulāvisse der Kern, ein Infinitiv Perfekt (vorzeitig); elephantum ist der Subjektsakkusativ, per forum
-          eine adverbiale Bestimmung. Kern im Präsens und AcI vorzeitig: Übersetzung mit dem Perfekt (gegangen ist)
-          oder dem Präteritum (ging), auch ohne „dass“.
+          eine adverbiale Bestimmung. Kern im Präsens und AcI vorzeitig: Übersetzung mit dem Perfekt (spaziert ist)
+          oder dem Präteritum (spazierte), auch ohne „dass“.
       - type: note
         title: Merke
         blocks:
@@ -138,7 +142,7 @@ blocks:
             source: rufen, schreien
           - target: portāre
             forms: [portō, portāvī]
-            source: tragen
+            source: tragen, bringen
           - target: stabulum
             forms: [stabulī]
             gender: n
@@ -209,7 +213,7 @@ blocks:
             infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Rollen stimmen. Infinitiv Präsens heißt gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
-            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = AcI. Welche Regel passt zu {w}?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - {
@@ -293,28 +297,25 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Flāvia putat virum pōma portāvisse.
-            source: "Flavia (glaubt|meint|denkt), dass (der|ein) Mann (Obst|Früchte) (getragen hat|trug|getragen habe)."
+            source: "Flavia (glaubt|meint|denkt), dass der Mann (Obst|Früchte|das Obst|die Früchte) (getragen hat|gebracht hat|trug|brachte)."
             accepted:
+              - "Flavia glaubt, dass ein Mann Obst getragen hat."
+              - "Flavia glaubt, dass der Mann Obst getragen habe."
+              - "Flavia meint, dass der Mann Obst getragen habe."
               - "Flavia glaubt, der Mann hat Obst getragen."
+              - "Flavia meint, der Mann hat Obst getragen."
+              - "Flavia denkt, der Mann hat Obst getragen."
               - "Flavia glaubt, der Mann trug Obst."
               - "Flavia glaubt, der Mann habe Obst getragen."
-              - "Flavia glaubt, der Mann hat Früchte getragen."
-              - "Flavia glaubt, der Mann trug Früchte."
-              - "Flavia glaubt, der Mann habe Früchte getragen."
-              - "Flavia meint, der Mann hat Obst getragen."
-              - "Flavia meint, der Mann trug Obst."
               - "Flavia meint, der Mann habe Obst getragen."
-              - "Flavia meint, der Mann hat Früchte getragen."
-              - "Flavia meint, der Mann trug Früchte."
-              - "Flavia meint, der Mann habe Früchte getragen."
-              - "Flavia denkt, der Mann hat Obst getragen."
-              - "Flavia denkt, der Mann trug Obst."
-              - "Flavia denkt, der Mann habe Obst getragen."
-              - "Flavia denkt, der Mann hat Früchte getragen."
-              - "Flavia denkt, der Mann trug Früchte."
-              - "Flavia denkt, der Mann habe Früchte getragen."
+              - "Flavia glaubt, der Mann hat Früchte getragen."
             examples:
-              accepted: ["Flavia glaubt, dass der Mann Obst trug", "Flāvia meint, der Mann habe Früchte getragen."]
+              accepted:
+                [
+                  "Flavia glaubt, dass der Mann die Früchte getragen hat",
+                  "Flavia denkt, dass der Mann das Obst gebracht hat",
+                  "Flāvia meint, der Mann habe Obst getragen.",
+                ]
             mistakes:
               - answer: "Flavia glaubt, dass der Mann Obst trägt."
                 message: "portāvisse ist ein Infinitiv Perfekt: Das Tragen liegt vorher. Welches Tempus passt?"
@@ -326,6 +327,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt erkennst du an der Endung des Infinitivs, ob etwas gleichzeitig oder vorher geschieht. Am nächsten
-          Morgen lesen Flavia und Aulus am Forum die Meldungen von gestern. Dann steht auch der Kern in der
-          Vergangenheit.
+          Jetzt erkennst du am Infinitiv, ob etwas gleichzeitig oder vorher geschieht. Der Elefant ist noch nicht
+          gefunden. Auf der nächsten Seite steht auch der Kern in der Vergangenheit.

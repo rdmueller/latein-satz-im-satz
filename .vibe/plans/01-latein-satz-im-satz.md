@@ -4,11 +4,11 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { accessible: 1, checks-pass: 3 }
+failedChecks: { accessible: 1, checks-pass: 4 }
 ---
 
 # Plan: latein-satz-im-satz, first version
@@ -97,6 +97,12 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - Längen: jedes Lemma in Wiktionary (de/en) prüfen, beim Schreiben der Seiten, Liste im Content-Guide – noch offen (unchecked).
 - Zweitquelle Grammatik: Wikipedia „Accusativus cum infinitivo“ (de) – beim Schreiben öffnen und eintragen.
 - Regel suus (Creator): „sē/suus im AcI zeigt meist auf das Subjekt des Hauptsatzes“, nie „immer“; nur eindeutige Fälle.
+
+### Gesamtprüfung (Code), was ich behoben habe
+
+- Fachprüfung: zwei doppeldeutige Sätze (sē + belebter Akkusativ auf Seite 5; virum elephantum auf Seite 3) durch Sätze mit einer Sache als zweitem Akkusativ ersetzt; fehlende gleichwertige Übersetzungen ergänzt (ohne „dass“ jetzt in `source` mit `(dass |)`); „-re heißt gleichzeitig“ → „Infinitiv Präsens“ (esse, posse, adesse); Tabelle Konjunktiv II; Merke Seite 4 um vorzeitig ergänzt; „meist“ auch im Text Seite 5; Merke-Beispiel Seite 5 verrät die Übung nicht mehr; fehlende Ablenker-Meldungen; Meldungen ohne Lösungswort; narrāre in die Wörter; Wortliste mit Lemma statt Form.
+- Lernenden-Check ganze App: Bedeutungen einheitlich (cibus, portāre, puer, intrāre); „Übersetzungsfächer“ als Titel im Satzbild eingeführt; Glossar um Subjektsakkusativ, Prädikatsinfinitiv, Zeitverhältnis ergänzt; Link zur Wiederholung, weil „Loslegen“ sie überspringt; doppelte Übergänge Seite 3/4 entfernt; Geschichte Seite 4/5 stimmig (Aulus kommt angerannt, „eben“ statt „gestern“); Iūlia aus der Merke entfernt; Ausblick auf Partizipien und nd-Formen in Intro und Schluss; Konjunktiv als „wie in einer Nachricht“ benannt; Varianten „gebracht“, „das Obst/die Früchte“ auf Seite 3.
+- Bleibt (Runtime): Meldung „Achte auf die Satzzeichen“ listet bei kleingeschriebener, richtiger Antwort Wörter statt Satzzeichen; „Loslegen“ überspringt die Wiederholungsseite; das Intro steht noch einmal über Seite 1.
 
 ## Explore
 
@@ -255,7 +261,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
@@ -268,7 +274,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.

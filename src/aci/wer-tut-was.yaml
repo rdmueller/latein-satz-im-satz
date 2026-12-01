@@ -65,7 +65,7 @@ blocks:
             aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
             aciKern: Kern des AcI
             deutsch: "Deutsch:"
-            faecher: "So kannst du auch übersetzen:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
           Satzbild zu „Puella dīcit elephantum aquam bibere.“ (Das Mädchen sagt, dass der Elefant Wasser trinkt.) Kern
@@ -78,7 +78,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              *Aulus dīcit Flāviam amīcam vidēre.* Hier können beide Akkusative etwas tun. Der Satz hat darum zwei
+              *Aulus dīcit Flāviam amīcam vidēre.* (amīca: die Freundin) Hier können beide Akkusative etwas tun. Der Satz hat darum zwei
               Lesarten:
 
               1. Aulus sagt, dass Flavia die Freundin sieht.
@@ -91,8 +91,8 @@ blocks:
           - type: text
             text: |
               Zwei Akkusative im AcI: Frag „Wer tut es?“ – das ist der Subjektsakkusativ, er wird im Deutschen zum
-              Subjekt. Der andere Akkusativ bleibt Akkusativobjekt. Nach hören und sehen geht es auch wie im Deutschen:
-              „Flavia sieht den Elefanten Wasser trinken.“
+              Subjekt. Der andere Akkusativ bleibt Akkusativobjekt, zum Beispiel: „Flavia sieht den Elefanten Wasser
+              trinken.“
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -122,7 +122,7 @@ blocks:
             source: suchen
           - target: portāre
             forms: [portō]
-            source: tragen
+            source: tragen, bringen
           - target: parāre
             forms: [parō]
             source: vorbereiten, zubereiten
@@ -137,7 +137,7 @@ blocks:
           - target: puer
             forms: [puerī]
             gender: m
-            source: der Junge
+            source: der Junge, der Knabe
   - type: section
     id: uebung
     title: Übungen
@@ -198,7 +198,7 @@ blocks:
             infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Endung des Infinitivs zeigt das Zeitverhältnis. Welche Endung hat er hier?"
-            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = AcI. Welche Regel passt zu {w}?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - { answer: { rollen: [subjekt, praedikat, subjektsakkusativ, akkobjekt, praedikatsinfinitiv] }, seed: 1 }

@@ -67,9 +67,9 @@ blocks:
         caption: Kern in der Vergangenheit
         header: [AcI, deutsches Tempus]
         rows:
-          - [gleichzeitig (dormīre), "Präteritum: schlief, oder Konjunktiv: schlafe"]
-          - [vorzeitig (dormīvisse), "Plusquamperfekt: geschlafen hatte, oder Konjunktiv: geschlafen habe"]
-          - [Konjunktiv im Plural, "Klingt er wie das Präsens (sie haben), nimm hätten: sie hätten geschlafen"]
+          - [gleichzeitig (dormīre), "Präteritum: schlief; wie in einer Nachricht: schlafe"]
+          - [vorzeitig (dormīvisse), "Plusquamperfekt: geschlafen hatte; wie in einer Nachricht: geschlafen habe"]
+          - ["wie in einer Nachricht, Mehrzahl", "sie hätten geschlafen (denn „sie haben“ klingt wie das Präsens)"]
       - type: note
         title: Merke
         blocks:
@@ -104,7 +104,7 @@ blocks:
             source: sich fürchten, Angst haben
           - target: intrāre
             forms: [intrō, intrāvī]
-            source: betreten
+            source: betreten, hineingehen
           - target: stabulum
             forms: [stabulī]
             gender: n
@@ -219,7 +219,7 @@ blocks:
             infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Rollen stimmen. Das Zeitverhältnis zeigt nur der Infinitiv, nicht der Kern: Infinitiv Präsens gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
-            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = AcI. Welche Regel passt zu {w}?"
+            sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - {
@@ -283,6 +283,8 @@ blocks:
             mistakes:
               - answer: "Gestern meldete der Mann, dass die Jungen Angst gehabt haben."
                 message: "Im Alltag hört man das oft. In der Übersetzung soll das Tempus zeigen, dass die Angst vor der Meldung lag. Welches Tempus passt nach „meldete“?"
+              - answer: "Gestern hat der Mann gemeldet, dass die Jungen Angst gehabt haben."
+                message: "Im Alltag hört man das oft. Die Angst lag aber vor der Meldung. Welches Tempus zeigt „vorher“ in der Vergangenheit?"
               - answer: "Gestern meldete der Mann, dass die Jungen Angst hatten."
                 message: "timuisse ist vorzeitig: Die Angst lag vor der Meldung. Welches Tempus zeigt das nach „meldete“?"
   - type: section
@@ -291,6 +293,6 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt passt du das deutsche Tempus an den Kern an. Auf der Tafel steht noch eine letzte Meldung, und Aulus
-          ruft: Er selbst will dem Elefanten Futter gebracht haben! Auf der nächsten Seite klärst du, auf wen
+          Jetzt passt du das deutsche Tempus an den Kern an. Da kommt Aulus angerannt: Er selbst will dem Elefanten
+          eben Futter gebracht haben! Auf der nächsten Seite klärst du, auf wen
           sē in seinem Satz zeigt.

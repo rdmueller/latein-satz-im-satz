@@ -251,7 +251,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - [x] Seite aci/gestern-gemeldet: Kern in der Vergangenheit, zwei ZeitLeisten, Tempus der Übersetzung
 - [x] Seite aci/sich-im-aci: sē/suus und eum/eius im AcI mit Zeiger im SatzBild, Rückblick auf das Kapitel
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.

@@ -37,6 +37,17 @@ Je zwei Seiten für `aci-gleichzeitig` und `aci-vorzeitig`: Erkennen/dass-Satz u
 Prüfaussagen, ebenso Vorzeitigkeit und das deutsche Tempus nach einem Kern in der Vergangenheit.
 Übungs-Ids tragen ein Seitenkürzel: `sis-` (satz-im-satz), `wtw-`, `vg-`, `gg-`, `refl-`, `rec-`.
 
+So gebaut (Übungen je Seite, leicht → schwer):
+
+| Seite | Erklärung | Übungen |
+|---|---|---|
+| `das-brauchst-du` | Tabellen Infinitive, Akkusativendungen; Text sē/eum | `rec-infinitiv`, `rec-reflexiv` (single) |
+| `satz-im-satz` | SatzBild „Mercātor dīcit elephantum venīre“, Definition AcI, Verbtabelle, Merke | `sis-einstieg`, `sis-erkennen` (single), `sis-rollen` (SatzRollen), `sis-luecke` (choice), `sis-zuordnen` (matching), `sis-uebersetzen` (write) |
+| `wer-tut-was` | SatzBild „Puella dīcit elephantum aquam bibere“, Stolperstein „Aulus dīcit Flāviam amīcam vidēre“ mit beiden Lesarten, Merke | `wtw-einstieg`, `wtw-wahr` (true-false), `wtw-rollen`, `wtw-wer` (single), `wtw-ordnen` (ordering), `wtw-uebersetzen` |
+| `vorher-geschehen` | ZeitLeiste (dormīre/dormīvisse), Definitionen gleichzeitig/vorzeitig, SatzBild „Custōs nūntiat elephantum per forum ambulāvisse“ | `vg-einstieg`, `vg-zuordnen` (matching), `vg-rollen` (mit Zeit), `vg-luecke` (choice, lateinischer Infinitiv), `vg-vorzeitig` (multiple), `vg-uebersetzen` |
+| `gestern-gemeldet` | zwei ZeitLeisten (heute/gestern), Tabelle Tempus nach Kern in der Vergangenheit, Merke | `gg-einstieg`, `gg-zuordnen`, `gg-luecke`, `gg-tempus` (single), `gg-rollen` (mit Zeit), `gg-uebersetzen` |
+| `sich-im-aci` | SatzBild mit Zeiger „Aulus dīcit sē elephantum vocāvisse“, Tabelle sē/suus/eum/eius, Merke | `refl-einstieg`, `refl-wahr`, `refl-zuordnen`, `refl-luecke` (choice, lateinisches Pronomen), `refl-zeiger` (single), `refl-uebersetzen` |
+
 Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `partizip-uebersetzen`; Kap. 3
 `partizip-praesens`, `pc-gleichzeitig`; Kap. 4 `ablativus-absolutus`, `nominaler-ablativus-absolutus`; Kap. 5
 `partizip-futur`, `pc-nachzeitig`, `aci-nachzeitig`; Kap. 6 `nd-formen`, `gerundium`, `gerundivum-attributiv`,
@@ -151,9 +162,10 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   custōs, -ōdis; audīre, audiō, audīvī; puer, puerī; clāmāre, clāmō; puella; putāre, putō; dormīre, dormiō; vidēre,
   videō, vīdī; scīre, sciō, scīvī; nūntiāre, nūntiō; sentīre, sentiō, sēnsī; narrāre, narrō (kurzes a!); Flāvia; Aulus;
   fōns, fontis (m); aqua; bibere, bibō, bibī; posse; portāre; pōmum; quaerere, quaerō, quaesīvī; terrēre, terreō,
-  terruī; timēre, timeō, timuī; ambulāre; intrāre; via; forum; vir, virī; amīcus; amīca; heri; stabulum; nunc; iam;
+  terruī; timēre, timeō, timuī; ambulāre; intrāre; via; forum; vir, virī; amīcus; amīca; herī; stabulum; nunc; iam;
   cibus; parāre; fugere, fugiō, fūgī; currere, currō, cucurrī; saepe; ibi; subitō; tuba; canere; lavāre, lavō, lāvī;
-  magnus; fessus; laetus; timidus.
+  magnus; fessus; laetus; timidus; accūsātīvus; īnfīnītīvus; adesse, adsum; Iūlia; epistula; laudāre; nauta; tum; vocāre,
+  vocō, vocāvī; suus; is (eum, eam, eius); herī (Wiktionary: herī̆, hier herī).
 
 ## Adding a chapter or round
 
@@ -169,6 +181,15 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
 5. `npx --no -- lernapps check`, Lernenden-Check und Fachprüfung, Commit auf dem Inkrement-Branch.
 
 ## Rules learned from mistakes
+
+- `accepted` eines `language-task` kennt keine `(a|b)`-Varianten: jede weitere ganze Antwort ausschreiben und mit
+  `examples.accepted` absichern (Lernenden-Check: richtige Übersetzungen wurden abgelehnt).
+- Schreibaufgaben immer mit `accents: ok`: Lernende kopieren Namen mit Makron (Flāvia) aus dem Satz.
+- sē als Subjektsakkusativ plus ein zweiter Akkusativ ist doppeldeutig (sē könnte Objekt sein): nur Sätze, in denen
+  der zweite Akkusativ eine Sache ist, die nicht handeln kann (cibum, pōma), oder nur ein Akkusativ.
+- Ablenker in deutschen Lücken (choice) müssen ungrammatisch sein; Tempus darum über den lateinischen Infinitiv
+  wählen lassen (`vg-luecke`, `gg-luecke`), nicht über deutsche Tempusformen.
+- Meldungen ab Seite 2: ein Satz zur Regel + eine Frage (Creator), sonst schlägt `explainer-text-load` an.
 
 - vēnisse, vīdisse sind Dehnungsperfekt, nicht v-/u-Perfekt (Creator-Korrektur im Plan) → ohne Glosse nur v-/u-Perfekt,
   fuisse, potuisse.

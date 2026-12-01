@@ -177,8 +177,10 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
    `nd-form`) in `src/data/rollen.yaml` anlegen und in `SatzBild`/`SatzRollen` über `auswahl` nutzen. Der
    AcI-Kasten von `SatzBild` dient auch für PC und Abl. abs. (Rolle des Kastens über Prop). ZeitLeiste: „nachher“
    ab Kap. 5 füllen. Übersetzungsfächer um Relativsatz, Adverbialsatz, Beiordnung, Präpositionalausdruck erweitern.
-4. Lemmata in Wiktionary prüfen und unter „Sources“ ergänzen.
-5. `npx --no -- lernapps check`, Lernenden-Check und Fachprüfung, Commit auf dem Inkrement-Branch.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (Kapitel 1: je Lernseite zwei Übungen, vier Schritte, darunter alle SatzRollen-Übungen).
+5. Lemmata in Wiktionary prüfen und unter „Sources“ ergänzen.
+6. `npx --no -- lernapps check`, Lernenden-Check und Fachprüfung, Commit auf dem Inkrement-Branch.
 
 ## Rules learned from mistakes
 

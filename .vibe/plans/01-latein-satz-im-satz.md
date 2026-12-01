@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: latein-satz-im-satz, first version
@@ -241,11 +241,12 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Komponenten SatzBild, ZeitLeiste und SatzRollen mit Tests und rollen.yaml bauen; Musterseite aci/satz-im-satz (Einstieg, SatzBild Schritt für Schritt, Wörter, mind. 5 Übungen) schreiben; zeigt die Klammer am Kern
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Wiederholungsseite aci/das-brauchst-du (recap, ohne Setting, 1–2 Kontrollaufgaben); zeigt Infinitive, Akkusativobjekt, sē/eum
-- [ ] Seite aci/wer-tut-was: zwei Akkusative, Stolperstein-Kasten, Übersetzungsfächer mit/ohne dass
+      Creator: Musterseite freigegeben. Die Seiten 2–5 dürfen diesem Muster folgen. Textlast auf der Einführungsseite in Ordnung; auf den Seiten 2–5 knapper: eine Meldung = ein Satz zur Regel + eine Frage, fremdes Beispiel nur wo nötig, Ziel: explainer-text-load schlägt nicht an.
+- [x] Wiederholungsseite aci/das-brauchst-du (recap, ohne Setting, 1–2 Kontrollaufgaben); zeigt Infinitive, Akkusativobjekt, sē/eum
+- [x] Seite aci/wer-tut-was: zwei Akkusative, Stolperstein-Kasten, Übersetzungsfächer mit/ohne dass
 - [ ] Seite aci/vorher-geschehen: Infinitiv Perfekt = vorzeitig, ZeitLeiste, SatzRollen mit Zeitverhältnis
 - [ ] Seite aci/gestern-gemeldet: Kern in der Vergangenheit, zwei ZeitLeisten, Tempus der Übersetzung
 - [ ] Seite aci/sich-im-aci: sē/suus und eum/eius im AcI mit Zeiger im SatzBild, Rückblick auf das Kapitel

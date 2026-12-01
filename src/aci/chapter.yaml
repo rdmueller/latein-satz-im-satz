@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der AcI
 summary: "Akkusativ mit Infinitiv: den Satz im Satz erkennen, das Zeitverhältnis bestimmen, richtig übersetzen und sē im AcI deuten."
-pages: [das-brauchst-du, satz-im-satz]
+pages: [das-brauchst-du, satz-im-satz, wer-tut-was]

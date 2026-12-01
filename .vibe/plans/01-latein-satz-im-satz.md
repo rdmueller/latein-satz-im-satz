@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { accessible: 1, checks-pass: 3 }
 ---
 
 # Plan: latein-satz-im-satz, first version
@@ -247,7 +247,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
       Creator: Musterseite freigegeben. Die Seiten 2–5 dürfen diesem Muster folgen. Textlast auf der Einführungsseite in Ordnung; auf den Seiten 2–5 knapper: eine Meldung = ein Satz zur Regel + eine Frage, fremdes Beispiel nur wo nötig, Ziel: explainer-text-load schlägt nicht an.
 - [x] Wiederholungsseite aci/das-brauchst-du (recap, ohne Setting, 1–2 Kontrollaufgaben); zeigt Infinitive, Akkusativobjekt, sē/eum
 - [x] Seite aci/wer-tut-was: zwei Akkusative, Stolperstein-Kasten, Übersetzungsfächer mit/ohne dass
-- [ ] Seite aci/vorher-geschehen: Infinitiv Perfekt = vorzeitig, ZeitLeiste, SatzRollen mit Zeitverhältnis
+- [x] Seite aci/vorher-geschehen: Infinitiv Perfekt = vorzeitig, ZeitLeiste, SatzRollen mit Zeitverhältnis
 - [ ] Seite aci/gestern-gemeldet: Kern in der Vergangenheit, zwei ZeitLeisten, Tempus der Übersetzung
 - [ ] Seite aci/sich-im-aci: sē/suus und eum/eius im AcI mit Zeiger im SatzBild, Rückblick auf das Kapitel
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->

@@ -88,8 +88,8 @@ defineProps<{
   border: 2px solid var(--zl-rot);
 }
 .zl-nachher {
-  opacity: 0.6;
-  border: 1px dashed var(--page-border);
+  border: 1px dashed var(--page-muted);
+  background: var(--page-surface);
 }
 .zl-heute {
   border-left: 3px solid var(--page-text);

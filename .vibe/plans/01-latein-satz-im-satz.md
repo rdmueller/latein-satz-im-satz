@@ -239,7 +239,7 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Komponenten SatzBild, ZeitLeiste und SatzRollen mit Tests und rollen.yaml bauen; Musterseite aci/satz-im-satz (Einstieg, SatzBild Schritt für Schritt, Wörter, mind. 5 Übungen) schreiben; zeigt die Klammer am Kern
+- [x] Komponenten SatzBild, ZeitLeiste und SatzRollen mit Tests und rollen.yaml bauen; Musterseite aci/satz-im-satz (Einstieg, SatzBild Schritt für Schritt, Wörter, mind. 5 Übungen) schreiben; zeigt die Klammer am Kern
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A

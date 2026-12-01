@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Infinitiv Präsens und Perfekt, das Akkusativobjekt und die Reflexivpronomen sē und suus."
+recap: [latein/infinitiv-praesens, latein/infinitiv-perfekt, latein/objekte, latein/reflexivpronomen]
+blocks:
+  - type: section
+    id: infinitive
+    title: Zwei Infinitive
+    blocks:
+      - type: text
+        text: |
+          **Infinitiv Präsens Aktiv:** Ich kann den Infinitiv Präsens bilden und erkennen. Er endet auf -re:
+          *vocāre* (rufen), *monēre* (mahnen), *audīre* (hören), dazu *esse* (sein) und *posse* (können).
+
+          **Infinitiv Perfekt Aktiv:** Ich kann den Infinitiv Perfekt wie *vocāvisse* bilden und erkennen. Du nimmst
+          den Perfektstamm und hängst -isse an. Im Deutschen heißt er „… haben“ oder „… sein“.
+      - type: table
+        caption: Infinitiv Präsens und Infinitiv Perfekt
+        header: [Infinitiv Präsens, Infinitiv Perfekt]
+        rows:
+          - [vocāre – rufen, vocāvisse – gerufen haben]
+          - [monēre – mahnen, monuisse – gemahnt haben]
+          - [audīre – hören, audīvisse – gehört haben]
+          - [esse – sein, fuisse – gewesen sein]
+          - [posse – können, potuisse – gekonnt haben]
+  - type: section
+    id: objekt
+    title: Das Akkusativobjekt
+    blocks:
+      - type: text
+        text: |
+          **Akkusativ- und Dativobjekt:** Ich kann Akkusativ- und Dativobjekte erkennen und übersetzen. Das
+          Akkusativobjekt antwortet auf „Wen oder was?“ und dockt im Satzbild an den Kern an, das Prädikat. In
+          *Nauta epistulam portat.* (Der Seemann trägt einen Brief.) ist *portat* der Kern, *nauta* das Subjekt
+          (Wer oder was?) und *epistulam* das Akkusativobjekt (Wen oder was?).
+      - type: table
+        caption: Endungen im Akkusativ
+        header: [Deklination, Singular · Plural]
+        rows:
+          - [a-Deklination, "-am · -ās"]
+          - [o-Deklination, "-um · -ōs (Neutrum: -um · -a)"]
+          - [3. Deklination, "-em · -ēs (Neutrum wie der Nominativ)"]
+  - type: section
+    id: reflexiv
+    title: sē und suus
+    blocks:
+      - type: text
+        text: |
+          **Reflexivpronomen:** Ich kann die Reflexivpronomen sē, sibi und suus erkennen und richtig übersetzen.
+          *sē* (sich) und *suus* (sein eigener, ihr eigener) zeigen zurück auf das Subjekt. *eum* (ihn) und *eius*
+          (sein, ihr) zeigen auf eine andere Person: *Mārcus sē laudat.* – Marcus lobt sich. *Mārcus eum laudat.* –
+          Marcus lobt ihn (einen anderen).
+  - type: section
+    id: selbstcheck
+    title: Kannst du das noch?
+    blocks:
+      - type: single-choice
+        id: rec-infinitiv
+        text: Welche Form ist ein Infinitiv Perfekt?
+        options:
+          - text: laudāre
+            correct: false
+            info: "laudāre endet auf -re: Das ist der Infinitiv Präsens (loben)."
+          - text: laudāvit
+            correct: false
+            info: "laudāvit hat die Personalendung -t: Das ist das Perfekt, 3. Person Singular (er hat gelobt)."
+          - text: laudāvisse
+            correct: true
+            info: "Perfektstamm laudāv- und -isse: gelobt haben."
+        explanation: "Der Infinitiv Perfekt besteht aus dem Perfektstamm und -isse."
+      - type: single-choice
+        id: rec-reflexiv
+        text: "„Iūlia amīcam laudat. Tum Iūlia ___ laudat.“ Julia lobt jetzt sich selbst. Welches Wort gehört in die Lücke?"
+        options:
+          - text: eam
+            correct: false
+            info: "eam (sie) zeigt auf eine andere Person, hier auf die Freundin."
+          - text: sē
+            correct: true
+            info: "sē zeigt zurück auf das Subjekt Iūlia: Julia lobt sich."
+          - text: eius
+            correct: false
+            info: "eius heißt „sein, ihr“ (von einem anderen). Es ist ein Genitiv und kein Objekt zu laudat."
+        explanation: "Zeigt „sich“ auf das Subjekt, steht sē."

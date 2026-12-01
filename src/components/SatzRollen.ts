@@ -148,7 +148,7 @@ export function reason(
 
 /** The message when the learner checks before choosing every role. */
 export function unanswered(_props?: Props, _lang?: string): string {
-  return "Wähle zuerst für jede Wortgruppe eine Rolle.";
+  return "Wähle zuerst für jedes Wort eine Rolle.";
 }
 
 const name = (props: Pick<Props, "rollen">, id: string | undefined) =>

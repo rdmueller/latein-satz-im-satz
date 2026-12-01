@@ -76,7 +76,10 @@ const segmente = computed(() => {
 const legende = computed(() => {
   const ids = new Set<string>();
   for (const g of props.satz) if (markiert(g, props.satz, n.value)) ids.add(g.rolle);
-  if (s.value.bausteine && pos.value >= 0) ids.add("aci");
+  if (s.value.bausteine && pos.value >= 0) {
+    ids.add("aci");
+    ids.add("akkobjekt");
+  }
   return props.rollen.filter((x) => ids.has(x.id));
 });
 const status = computed(() => `${fuellen(props.texte.schritt, n.value + 1, m)}: ${props.schritte[n.value] ?? ""}`);
@@ -209,6 +212,8 @@ function vorn(): void {
   margin: 0 0 0.5rem;
 }
 .sb-klammer {
+  display: inline-block;
+  line-height: 1.6;
   border: 2px solid transparent;
   border-radius: 6px;
   padding: 0.1em 0.3em;

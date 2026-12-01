@@ -288,9 +288,10 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
 - [x] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
@@ -326,11 +327,11 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ### Phases reached
 
-commit; Checkpoints Recherche + Plan (gemeinsam), Musterseite und Veröffentlichen bestätigt; PR #1 gemergt (Merge-Commit 0375f31, nicht Squash), Pages-Lauf grün, App live unter https://rdmueller.github.io/latein-satz-im-satz/. Listing-PR macht der Orchestrator.
+commit; Checkpoints Recherche + Plan (gemeinsam), Musterseite und Veröffentlichen bestätigt; PR #1 gemergt (Merge-Commit 0375f31, nicht Squash), Pages-Lauf grün, App live unter https://rdmueller.github.io/latein-satz-im-satz/ (bei 360 px ohne seitliches Scrollen geprüft). Katalogeintrag im Fork bereit (commit 0375f31), Listing-Prüfung bestanden; den Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
-3: (1) Musterseite freigegeben, Meldungen auf den Seiten 2–5 knapper; (2) Veröffentlichen fast frei, Titel auf „Satz im Satz: der AcI“ ändern; (3) Veröffentlichen freigegeben.
+4: (1) Musterseite freigegeben, Meldungen auf den Seiten 2–5 knapper; (2) Veröffentlichen fast frei, Titel auf „Satz im Satz: der AcI“ ändern; (3) Veröffentlichen freigegeben; (4) nach dem Merge: Live-Prüfung, Plan-PR, Checkpoint „list“.
 
 ### Where I had to guess
 

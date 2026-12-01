@@ -55,7 +55,7 @@ blocks:
             nachher: nachher
             nachherLeer: dafür lernst du später eine eigene Form
             heute: heute
-            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. Der Pfeil zeigt von früher nach später."
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. Der Pfeil zeigt von früher nach später (auf dem Handy von oben nach unten)."
         nojs: |
           Zeitleiste mit zwei Zeilen. Oben: „Custōs nūntiat elephantum in viā dormīre.“ Die Handlung „dass der Elefant
           schläft“ liegt auf der roten Marke des Kerns nūntiat: zur selben Zeit (gleichzeitig). Unten: „Custōs nūntiat

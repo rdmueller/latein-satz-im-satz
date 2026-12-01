@@ -82,7 +82,8 @@ defineProps<{
   border-radius: 6px;
   background: var(--page-background);
   min-width: 0;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 .zl-kernzone {
   border: 2px solid var(--zl-rot);
@@ -123,6 +124,32 @@ defineProps<{
   top: -0.45rem;
   border: 0.4rem solid transparent;
   border-left: 0.6rem solid var(--page-text);
+}
+@media (max-width: 30rem) {
+  .zl-zonen,
+  .zl-mit-heute {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .zl-zone {
+    position: relative;
+    margin-bottom: 1.1rem;
+  }
+  .zl-zone:not(:last-child)::after {
+    content: "▼";
+    position: absolute;
+    left: 50%;
+    bottom: -1.15rem;
+    transform: translateX(-50%);
+    font-size: 0.8rem;
+    color: var(--page-text);
+  }
+  .zl-zone:last-child {
+    margin-bottom: 0;
+  }
+  .zl-pfeil {
+    display: none;
+  }
 }
 .zl-legende {
   font-size: 0.85rem;

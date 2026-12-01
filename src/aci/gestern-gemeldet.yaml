@@ -57,7 +57,7 @@ blocks:
             nachher: nachher
             nachherLeer: dafür lernst du später eine eigene Form
             heute: heute
-            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. Unten liegt der Kern in der Vergangenheit, „heute“ ist rechts davon."
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im AcI. In der zweiten Zeile liegt der Kern in der Vergangenheit, „heute“ kommt danach."
         nojs: |
           Zeitleiste mit zwei Zeilen. Oben, Kern nūntiat (er meldet, heute): „dass der Elefant schläft“ liegt zur
           selben Zeit, „dass er geschlafen hat“ liegt vorher. Unten, Kern nūntiāvit (er meldete, gestern): „dass der

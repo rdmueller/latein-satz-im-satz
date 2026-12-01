@@ -1,0 +1,38 @@
+==Latin==
+
+===Alternative forms===
+* {{l|la|assum}}
+
+===Etymology===
+{{ety|la|title=adsum|:af|ad-<t:to>|sum<t:to be>|text=+|tree=1}}
+
+===Pronunciation===
+* {{la-IPA|adsum}}
+
+===Verb===
+{{la-verb|irreg|adsum}}
+
+# {{lb|la|with dative}} to [[be]] [[here]], [[there]], [[near]], [[present]], [[at]] [[hand]]
+#: {{syn|la|stō}}
+#: {{ant|la|dēsum|absum}}
+#* {{RQ|la|Virgil|Aeneid|4.384-386|passage=“[...] Sequar ātrīs ignibus absēns, / et, cum frīgida mors animā sēdūxerit artūs, / omnibus umbra locīs '''aderō'''. [...]”|t=“[Although you will be] gone, I’ll pursue [you] with smoking torches, and, when cold death has severed my limbs from life, in all places my shade '''shall be present'''.”<br/>(Avenging [[Furies]] or [[Erinyes]] carry torches: Dido — invoking poetic contrasts between hot/cold, death/life, absence/presence — will haunt Aeneas everywhere.)}}
+# {{lb|la|with dative}} to [[arrive]]
+#: {{syn|la|perveniō|adveniō|ēvādō|obeō|teneō|tangō|prehendō}}
+# {{lb|la|with dative}} to [[attend]]
+# {{lb|la|with dative}} to be [[present]] with [[aid]] or [[support]]; to [[stand]] [[by]], [[assist]], [[favor]], [[help]], [[sustain]]
+#: {{syn|la|adiūtō|iuvō|adiuvō|foveō|assistō|succurrō|sublevō|prōficiō|prōsum}}
+#: {{ant|la|officiō}}
+#* {{RQ|la|Virgil|Aeneid|4.125|passage=“[...] '''Aderō''', et, tua sī mihi certa voluntās, [...].”|t=“I [Juno, Queen of Marriage,] '''will be present''', and [Venus], if your favor [is] assured me, [...].”<br/>(See: [[pronuba]].)}}
+#* {{RQ|la|Ovid|Fasti|6.652|passage=nunc '''ades''' ō coeptīs, flāva Minervā, meīs.|t=''Now '''be favorably present''', oh golden[-haired] Minerva, to [these] undertakings of mine.''<br/>(The imperative active present tense second person singular “ades” summons the muse of poetry, {{w|Minerva}}. Here, the meaning includes both divine “presence” and “assistance”.)}}
+# to [[protect]], [[defend]]
+#: {{syn|la|prōtegō|dēfendō|custōdiō|vindicō|arceō|tūtor|prohibeō|mūniō|servō|tueor|sustineō|tegō}}
+#: {{ant|la|obiectō|immineō|īnstō}}
+
+====Conjugation====
+{{la-conj|irreg|adsum}}
+
+===References===
+* {{R:la:L&S}}
+* {{R:la:Elementary Lewis}}
+* {{R:la:Gaffiot}}
+* {{R:la:M&A}}

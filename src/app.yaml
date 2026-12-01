@@ -1,10 +1,19 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+# A unit app of the subject latein (the map says explainerFocus: competency): pages from the strand satzlehre.
+subject: latein
+title: "Satz im Satz: AcI, Partizipien und nd-Formen"
+intro: |
+  Manche lateinischen Konstruktionen packen einen ganzen Satz in zwei, drei Wörter. Im Satzbild siehst du so einen
+  Satz im Satz als einen Baustein mit eigenem Kern, der am Kern des großen Satzes andockt. Eine Zeitleiste zeigt dir,
+  ob etwas gleichzeitig oder vorher geschieht. Den Anfang macht der AcI.
+
+  Die Beispiele spielen in Rom vor fast 2000 Jahren: Flavia (11) und ihr Cousin Aulus (12) hören ein Gerücht. Ein
+  Elefant soll aus einem Gehege für die Spiele entlaufen sein. Flavia, Aulus und ihre Geschichte sind erfunden.
+
+  Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [thema]
+chapters: [aci]
+sources:
+  - title: Accusativus cum infinitivo (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Accusativus_cum_infinitivo

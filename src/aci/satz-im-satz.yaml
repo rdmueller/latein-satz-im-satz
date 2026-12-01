@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Satz im Satz
+description: "Den AcI nach Verben des Sagens, Meinens, Wissens und Wahrnehmens erkennen und mit einem dass-Satz übersetzen."
+competencies: [aci-gleichzeitig]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Gerücht am Brunnen
+    blocks:
+      - type: text
+        text: |
+          Flavia und Aulus holen Wasser am Brunnen. Dort reden heute alle durcheinander. Eine Frau erzählt, was ein
+          Händler gesagt hat: „Mercātor dīcit elephantum venīre.“ Dabei heißt *dīcit* „er sagt“ und *venīre*
+          „kommen“.
+
+          Nach dieser Seite kannst du so einen Satz im Satz erkennen und mit einem dass-Satz übersetzen. Du brauchst
+          dafür den Infinitiv Präsens und das Akkusativobjekt aus der Wiederholung.
+      - type: single-choice
+        id: sis-einstieg
+        text: "„Mercātor dīcit elephantum venīre.“ Wer kommt?"
+        options:
+          - text: der Händler
+            correct: false
+            info: "mercātor steht im Nominativ und gehört zu dīcit: Der Händler ist der, der etwas sagt."
+          - text: der Elefant
+            correct: true
+            info: "elephantum steht im Akkusativ und gehört zu venīre: Der Elefant ist der, der kommt."
+          - text: der Händler und der Elefant
+            correct: false
+            info: "mercātor gehört zu dīcit, elephantum zu venīre. Jeder der beiden tut etwas anderes."
+        explanation: "Der Händler sagt etwas, nämlich: Der Elefant kommt. elephantum (Akkusativ) und venīre (Infinitiv) bilden zusammen einen Satz im Satz."
+  - type: section
+    id: erklaerung
+    title: Ein Satz steckt im Satz
+    blocks:
+      - type: text
+        text: |
+          Was sagt der Händler? Die Antwort ist kein einzelnes Ding, sondern ein ganzer Satz: Der Elefant kommt. Im
+          Lateinischen steckt dieser Satz als **ein Baustein** im großen Satz. Er dockt an den **Kern** *dīcit* an, so
+          wie ein Akkusativobjekt: Wen oder was sagt der Händler?
+
+          Geh das Satzbild Schritt für Schritt durch. Überleg vor jedem Klick auf „Nächster Schritt“, was als Nächstes
+          markiert wird.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Mercātor, rolle: subjekt }
+            - { text: dīcit, rolle: praedikat }
+            - { text: elephantum, rolle: subjektsakkusativ, imAci: true }
+            - { text: venīre, rolle: praedikatsinfinitiv, imAci: true }
+          aciFrage: Wen oder was sagt der Händler?
+          deutsch: Der Händler sagt, dass der Elefant kommt.
+          schritte:
+            - "Der Satz: Mercātor dīcit elephantum venīre."
+            - "Der Kern ist dīcit (er sagt), ein Verb des Sagens. Er ist doppelt rot unterstrichen."
+            - "Am Kern docken zwei Bausteine an: mercātor (Wer sagt?) und ein ganzer Satz im Satz, der AcI elephantum venīre (Was sagt er?). Der AcI hat einen grauen Rahmen."
+            - "Im AcI: venīre ist der Kern des AcI, der Prädikatsinfinitiv. elephantum ist der Subjektsakkusativ: Er sagt, wer kommt."
+            - "Übersetzung mit „dass“: Der Akkusativ wird zum Nominativ (der Elefant), der Infinitiv bekommt eine Personalendung (kommt)."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "AcI – ein Satz im Satz, angedockt als Akkusativobjekt"
+            aciKern: Kern des AcI
+            deutsch: "Deutsch:"
+            faecher: "So kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Mercātor dīcit elephantum venīre.“ (Der Händler sagt, dass der Elefant kommt.) Kern des Satzes
+          ist dīcit (doppelt rot unterstrichen). Am Kern docken an: mercātor (Subjekt, blau, Wer oder was?) und der AcI
+          „elephantum venīre“ (grauer Rahmen, Wen oder was sagt der Händler?). Der AcI hat einen eigenen Kern: den
+          Prädikatsinfinitiv venīre (rot). Dazu gehört der Subjektsakkusativ elephantum (blau): Er sagt, wer kommt.
+      - type: definition
+        term: AcI
+        explanation: "Akkusativ mit Infinitiv (lateinisch accūsātīvus cum īnfīnītīvō): ein Satz im Satz aus einem Akkusativ und einem Infinitiv. Er dockt wie ein Akkusativobjekt an den Kern an."
+      - type: text
+        text: |
+          Der AcI hat sein eigenes „Subjekt“ und sein eigenes „Prädikat“. Der **Subjektsakkusativ** sagt, wer etwas
+          tut. Er steht im Akkusativ, ist aber kein Objekt. Der **Prädikatsinfinitiv** sagt, was geschieht: Er ist der
+          Kern des AcI. Ins Deutsche übersetzt du den AcI mit einem dass-Satz. Dabei wird der Akkusativ zum Nominativ,
+          und der Infinitiv bekommt eine Personalendung.
+      - type: table
+        caption: Nach diesen Verben kann ein AcI stehen
+        header: [Verben …, Beispiele]
+        rows:
+          - [des Sagens, "dīcere – sagen, nūntiāre – melden"]
+          - [des Meinens und Wissens, "putāre – glauben, meinen; scīre – wissen"]
+          - [des Wahrnehmens, "audīre – hören, vidēre – sehen, sentīre – merken"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              So findest du einen AcI: Ist der Kern ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens? Gehören ein
+              Akkusativ und ein Infinitiv zusammen? Dann ist das der AcI. Ein Infinitiv allein, etwa bei *potest*
+              (er kann), ist noch kein AcI.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          Aussprache: c wie k (*custōs* wie „kustos“), v wie w (*vidēre* wie „widere“). Ein Strich über einem Vokal
+          heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: custōs
+            forms: [custōdis]
+            gender: m
+            source: der Wächter
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: das Mädchen
+          - target: vir
+            forms: [virī]
+            gender: m
+            source: der Mann
+          - target: audīre
+            forms: [audiō]
+            source: hören
+          - target: putāre
+            forms: [putō]
+            source: glauben, meinen
+          - target: vidēre
+            forms: [videō]
+            source: sehen
+          - target: scīre
+            forms: [sciō]
+            source: wissen
+          - target: nūntiāre
+            forms: [nūntiō]
+            source: melden
+          - target: dormīre
+            forms: [dormiō]
+            source: schlafen
+          - target: clāmāre
+            forms: [clāmō]
+            source: rufen, schreien
+          - target: ambulāre
+            forms: [ambulō]
+            source: spazieren gehen
+          - target: adesse
+            forms: [adsum]
+            source: da sein
+          - target: posse
+            forms: [possum]
+            source: können
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: sis-erkennen
+        text: In welchem Satz steckt ein AcI?
+        options:
+          - text: Custōs puerum videt.
+            correct: false
+            info: "puerum ist ein Akkusativ, aber kein Infinitiv gehört dazu: Der Wächter sieht den Jungen. puerum ist hier ein Akkusativobjekt."
+          - text: Puer clāmāre potest.
+            correct: false
+            info: "clāmāre ist ein Infinitiv, aber er hängt an potest (er kann), und kein Akkusativ gehört dazu: Der Junge kann schreien."
+          - text: Puella audit custōdem clāmāre.
+            correct: true
+            info: "audit ist ein Verb des Wahrnehmens. custōdem (Akkusativ) und clāmāre (Infinitiv) bilden den AcI: Das Mädchen hört, dass der Wächter schreit."
+          - text: Custōs clāmat.
+            correct: false
+            info: "Hier gibt es weder einen Akkusativ noch einen Infinitiv: Der Wächter schreit."
+        explanation: "Ein AcI braucht einen Akkusativ, der etwas tut, und einen Infinitiv als Prädikat. Dazu kommt ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens als Kern."
+      - type: vue-component
+        component: SatzRollen
+        id: sis-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv]
+          saetze:
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: audit, rolle: praedikat }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: clāmāre, rolle: praedikatsinfinitiv }
+              deutsch: Der Wächter hört, dass der Junge schreit.
+            - gruppen:
+                - { text: Puella, rolle: subjekt }
+                - { text: putat, rolle: praedikat }
+                - { text: custōdem, rolle: subjektsakkusativ }
+                - { text: dormīre, rolle: praedikatsinfinitiv }
+              deutsch: Das Mädchen glaubt, dass der Wächter schläft.
+            - gruppen:
+                - { text: Aulus, rolle: subjekt }
+                - { text: videt, rolle: praedikat }
+                - { text: puellam, rolle: subjektsakkusativ }
+                - { text: ambulāre, rolle: praedikatsinfinitiv }
+              deutsch: Aulus sieht, dass das Mädchen spazieren geht.
+            - gruppen:
+                - { text: Flāvia, rolle: subjekt }
+                - { text: scit, rolle: praedikat }
+                - { text: puerum, rolle: subjektsakkusativ }
+                - { text: adesse, rolle: praedikatsinfinitiv }
+              deutsch: Flavia weiß, dass der Junge da ist.
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: puerōs, rolle: subjektsakkusativ }
+                - { text: clāmāre, rolle: praedikatsinfinitiv }
+                - { text: audit, rolle: praedikat }
+              deutsch: Der Wächter hört, dass die Jungen schreien.
+          aufgabe: Gib jeder Wortgruppe ihre Rolle im Satz.
+          gruppe: Rolle von {w}
+          meldungen:
+            vertauscht: "Im AcI stehen hier zwei Akkusative: Einer tut etwas, der andere wird behandelt. In „Puer dīcit virum cibum parāre“ bereitet der Mann (virum) das Essen (cibum) zu. Wer tut in deinem Satz etwas?"
+            nominativ: "{w} steht im Nominativ. Der Nominativ ist das Subjekt des ganzen Satzes, so wie mercātor in „Mercātor dīcit elephantum venīre“. Welches Wort steht im Akkusativ und gehört zum Infinitiv?"
+            akkObjekt: "{w} ist zwar ein Akkusativ, aber ein Infinitiv gehört dazu. Zusammen sind sie ein Satz im Satz, so wie elephantum venīre (der Elefant kommt). Welche Rolle hat ein Akkusativ, der im AcI etwas tut?"
+            akkSubjekt: "{w} steht im Akkusativ. Das Subjekt des ganzen Satzes steht im Nominativ, so wie mercātor. Welche Rolle hat ein Akkusativ, der im AcI etwas tut?"
+            infinitivKern: "{w} ist ein Infinitiv. Ein Infinitiv ist der Kern des AcI, nicht der Kern des ganzen Satzes, so wie venīre in „Mercātor dīcit elephantum venīre“. Welches Verb hat eine Personalendung?"
+            kernInfinitiv: "{w} hat eine Personalendung: -t heißt „er, sie, es“. Ein Verb mit Personalendung ist der Kern des ganzen Satzes, so wie dīcit. Welches Wort ist der Infinitiv?"
+            zeit: "Schau auf die Endung des Infinitivs: -re heißt „zur selben Zeit wie der Kern“, -isse heißt „vorher“. Welche Endung hat der Infinitiv hier?"
+            sonst: "Schau dir {w} noch einmal an: Welche Endung hat das Wort, und auf welche Frage antwortet es?"
+        examples:
+          accepted:
+            - { answer: { rollen: [subjekt, praedikat, subjektsakkusativ, praedikatsinfinitiv] }, seed: 1 }
+            - { answer: { rollen: [subjekt, subjektsakkusativ, praedikatsinfinitiv, praedikat] }, seed: 5 }
+          rejected:
+            - { answer: { rollen: [subjektsakkusativ, praedikat, subjekt, praedikatsinfinitiv] }, seed: 1 }
+            - { answer: { rollen: [subjekt, praedikatsinfinitiv, subjektsakkusativ, praedikat] }, seed: 2 }
+            - { answer: { rollen: [subjekt, praedikat, praedikatsinfinitiv, subjektsakkusativ] }, seed: 5 }
+      - type: language-task
+        id: sis-luecke
+        languages: { source: de, target: la }
+        direction: to-source
+        mode: choice
+        task: Wähle die passenden Wörter für die deutsche Übersetzung.
+        items:
+          - target: Aulus putat custōdem dormīre.
+            source: "Aulus glaubt, dass [der Wächter] [schläft]."
+            distractors: [[den Wächter, dem Wächter], [schlafen, schläfst]]
+            mistakes:
+              - answer: den Wächter
+                message: "Im dass-Satz wird der Subjektsakkusativ zum Subjekt, und das Subjekt steht im Deutschen im Nominativ: aus elephantum wird „der Elefant“. Wer oder was schläft?"
+              - answer: schlafen
+                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung: aus venīre wird „kommt“. Welche Form von „schlafen“ passt zu „er“?"
+          - target: Flāvia audit puerōs clāmāre.
+            source: "Flavia hört, dass [die Jungen] [schreien]."
+            distractors: [[den Jungen, der Junge], [schreit, schrie]]
+            mistakes:
+              - answer: der Junge
+                message: "puerōs endet auf -ōs: Das ist Akkusativ Plural. Wie heißt „der Junge“ in der Mehrzahl?"
+              - answer: schreit
+                message: "Das Verb richtet sich nach dem Subjekt des dass-Satzes. Wie viele Jungen schreien?"
+          - target: Custōs nūntiat virum adesse.
+            source: "Der Wächter meldet, dass [der Mann] da [ist]."
+            distractors: [[den Mann, dem Mann], [sein, bist]]
+            mistakes:
+              - answer: den Mann
+                message: "Im dass-Satz wird der Subjektsakkusativ zum Subjekt im Nominativ. Wer oder was ist da?"
+              - answer: sein
+                message: "„sein“ ist der Infinitiv. Im dass-Satz braucht das Verb eine Personalendung. Wie heißt „sein“ bei „er“?"
+      - type: matching
+        id: sis-zuordnen
+        text: Ordne jedem lateinischen Satz seine Übersetzung zu.
+        pairs:
+          - { left: Puella audit virum clāmāre., right: "Das Mädchen hört, dass der Mann schreit." }
+          - { left: Puellam clāmāre vir audit., right: "Der Mann hört, dass das Mädchen schreit." }
+          - { left: Vir videt puellam dormīre., right: "Der Mann sieht, dass das Mädchen schläft." }
+          - { left: Virum dormīre puella videt., right: "Das Mädchen sieht, dass der Mann schläft." }
+        explanation: "Es kommt auf die Endung an, nicht auf die Stellung: puella und vir sind Nominativ, also das Subjekt des ganzen Satzes. puellam und virum sind Akkusativ, also der Subjektsakkusativ im AcI."
+      - type: language-task
+        id: sis-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint }
+        items:
+          - target: Flāvia audit puerum clāmāre.
+            source: "Flavia hört, dass (der|ein) Junge (schreit|ruft|schreie|rufe)."
+            accepted:
+              - "Flavia hört, (der|ein) Junge (schreit|ruft|schreie|rufe)."
+              - "Flavia hört, wie (der|ein) Junge (schreit|ruft)."
+              - "Flavia hört (den|einen) Jungen (schreien|rufen)."
+            mistakes:
+              - answer: "Flavia hört, dass den Jungen schreit."
+                message: "Im dass-Satz wird der Akkusativ zum Subjekt, also zum Nominativ: aus elephantum wird „der Elefant“. Wer schreit?"
+              - answer: "Flavia hört, dass der Junge schreien."
+                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung: aus venīre wird „kommt“. Wie heißt „schreien“ bei „er“?"
+          - target: Aulus putat custōdem dormīre.
+            source: "Aulus (glaubt|meint), dass (der|ein) Wächter (schläft|schlafe)."
+            accepted:
+              - "Aulus (glaubt|meint), (der|ein) Wächter (schläft|schlafe)."
+            mistakes:
+              - answer: "Aulus glaubt den Wächter schlafen."
+                message: "Wörtlich mit Akkusativ und Infinitiv geht es im Deutschen nur nach Verben wie hören oder sehen. Nach „glauben“ brauchst du einen Nebensatz. Mit welchem Wort beginnt er?"
+              - answer: "Aulus glaubt, dass der Wächter schlafen."
+                message: "Der Infinitiv bekommt im dass-Satz eine Personalendung. Wie heißt „schlafen“ bei „er“?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt kannst du ein Gerücht vom Brunnen genau weitersagen: wer etwas sagt und was dabei geschieht. Aulus
+          will mehr wissen: Was macht der Elefant gerade? Auf der nächsten Seite erzählen die Leute mehr, und in einem
+          Satz stehen plötzlich zwei Akkusative.

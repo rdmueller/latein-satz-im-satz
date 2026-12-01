@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-satz-im-satz, first version
@@ -36,6 +36,7 @@ Lernende (Latein als 2. Fremdsprache, 1.–2. Lernjahr) erkennen den AcI als „
 - Drei Vue-Komponenten (SatzBild, ZeitLeiste, SatzRollen; SatzBild in HTML/CSS wie das Satzbild von #532: Satzzeile mit Linien je Rolle, darunter Kern und Bausteine mit Frage, AcI als eingerückter Kasten mit eigenem Kern = Prädikatsinfinitiv und Subjektsakkusativ, der ganze Kasten trägt die Rolle Akk.-Objekt; Rollen in `src/data/rollen.yaml` `{id,name,kurz,frage,farbe,linie}` wie #532, Auswahl „●“ + Farbe + Linie als Radiogruppe; Creator). Früher geplant: Zwei Vue-Komponenten, weil kein Block ein Satzbild mit Klammer zeichnen oder Satzglied-Rollen prüfen kann (`prefer-built-in-block`): `SatzBild` (Anzeige, Schritt für Schritt) und `SatzRollen` (Übung: jedem Wort seine Rolle geben). Beide so angelegt, dass Kapitel 2–6 neue Rollen (Partizip, Bezugswort, Ablativus absolutus, nd-Form) und Fächer-Plätze anbauen (guess).
 - Bildsprache von #532 (latein-saetze) übernommen: Kern = Prädikat doppelt rot unterstrichen, Subjekt blau, Akkusativobjekt grün gestrichelt; der AcI ist ein eingerahmter Baustein, der wie der Nebensatz in #532 an den Kern andockt, aber ohne Subjunktion (guess).
 - Geschichte: erfunden, Rom im 1. Jh. n. Chr.: Flavia (11) und ihr Cousin Aulus (12) verfolgen ein Gerücht – ein Elefant soll aus einem Gehege für die Spiele entlaufen sein (Ort ohne Beleg weggelassen, Creator). Alle Nachrichten kommen als „X sagt/glaubt/hört …“ – also als AcI (guess).
+- Kein `scope`: die App hat keine `open-task` und folgt keinem Material des Creators (structure.md „scope“).
 - Nur Deutsch (wie die Schwester-Apps, guess). Keine Audios: Für Latein gibt es keine Stimme; Aussprache als Texthinweis.
 
 ## Notes
@@ -231,12 +232,12 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Komponenten SatzBild, ZeitLeiste und SatzRollen mit Tests und rollen.yaml bauen; Musterseite aci/satz-im-satz (Einstieg, SatzBild Schritt für Schritt, Wörter, mind. 5 Übungen) schreiben; zeigt die Klammer am Kern
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

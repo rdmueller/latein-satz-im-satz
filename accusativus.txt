@@ -1,0 +1,108 @@
+==Dutch==
+
+===Etymology===
+Borrowed from {{bor|nl|la|accūsātīvus}}.
+
+===Pronunciation===
+* {{IPA|nl|/ˈɑ.ky.zaːˌti.vʏs/}}
+* {{audio|nl|Nl-accusativus.ogg}}
+* {{hyphenation|nl|ac|cu|sa|ti|vus}}
+
+===Noun===
+{{nl-noun|m|accusativi,-en|-}}
+
+# {{lb|nl|grammar}} the [[accusative]] [[case]] or a word therein
+
+====Synonyms====
+* {{l|nl|accusatief}}
+* {{l|nl|vierde naamval}}
+
+{{C|nl|Grammatical cases}}
+
+==Latin==
+{{wp|la:}}
+
+===Etymology===
+{{etymon|la|:af|accūsō|-īvus|:cal|grc:αἰτῐᾱτῐκή}}
+From {{affix|la|accūsō|-īvus|t1=to accuse, blame|pos2=verbal adjective suffix}}. As a grammatical term, it is a mistaken {{calque|la|grc|αἰτῐᾱτῐκή|nocap=1}}, which does not mean “related to accusing”, but rather “related to an effect”. As a noun, it is an abbreviation of the phrase {{m|la|[[cāsus]] accūsātīvus|t=accusative case}}, in which the adjective is masculine because it agrees with the masculine noun {{m|la|cāsus}}.
+
+===Pronunciation===
+* {{la-IPA|accūsātīvus}}
+
+===Adjective===
+{{la-adj|accūsātīvus}}
+
+# {{lb|la|grammar}} [[accusative]]
+
+====Declension====
+{{la-adecl|accūsātīvus}}
+
+====Hypernyms====
+* {{l|la|cāsus}}
+
+====Related terms====
+{{col|la
+|accūsābilis
+|accūsātiō
+|accūsātor
+|accūsātōriē
+|accūsātōrius
+|accūsātrīx
+|accūsitō
+|accūsō
+}}
+
+===Noun===
+{{la-noun|accūsātīvus<2.sg>}}
+
+# {{lb|la|uncountable}} the [[accusative case]]
+
+====Declension====
+{{la-ndecl|accūsātīvus<2.sg>}}
+
+====Descendants====
+{{top2}}
+* {{desc|ca|acusatiu}}
+* {{desc|cs|akuzativ|bor=1}}
+* {{desc|en|accusative|bor=1}}
+* {{desc|fi|akkusatiivi|bor=1}}
+* {{desc|fr|accusatif}}
+* {{desc|de|Accusativus|Accusativ|Akkusativus|Akkusativ|bor=1}}
+* {{desc|it|accusativo}}
+* {{desc|pt|acusativo}}
+* {{desc|ro|acuzativ}}
+* {{desc|ru|аккузати́в|bor=1}}
+* {{desc|es|acusativo}}
+* {{desc|sv|ackusativ|bor=1}}
+{{bottom}}
+
+===References===
+* {{R:la:L&S}}
+* {{R:la:du Cange}}
+* {{R:la:Gaffiot}}
+
+==Polish==
+{{wp|pl:biernik}}
+
+===Alternative forms===
+* {{alt|pl|akuzatiwus}}
+
+===Etymology===
+{{ety|pl|:lbor|la:accūsātīvus|text=+|tree=1}}
+
+===Pronunciation===
+{{pl-pr|akuzatiwus|a=LL-Q809 (pol)-Tashi-accusativus.wav|h=a.ccu.sa.ti.vus}}
+
+===Noun===
+{{pl-noun|m-in}}
+
+# {{lb|pl|dated|grammar}} [[accusative case]], [[accusative]]
+#: {{syn|pl|akuzatyw|biernik}}
+#: {{hyper|pl|przypadek}}
+
+====Declension====
+{{pl-ndecl|<m.inan.gen:accusativu.dat:accusativowi.ins:accusativem.loc:accusativie.nompl:accusativy.genpl:accusativów.datpl:accusativom.inspl:accusativami.locpl:accusativach>}}
+
+===Further reading===
+* {{R:pl:PWN}}
+* {{R:pl:SGJP|+|22929}}

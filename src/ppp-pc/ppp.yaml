@@ -64,7 +64,7 @@ blocks:
             text: |
               Das PPP erkennst du an der vierten Stammform mit einer Endung von bonus, -a, -um. Es ist passiv („…
               worden“): Mit seinem Bezugswort ist etwas geschehen. „Der gelobte Junge“ hat nicht gelobt, er ist
-              gelobt worden. Ein PPP bilden nur Verben, die ein Akkusativobjekt haben können.
+              gelobt worden. Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -131,7 +131,7 @@ blocks:
           - { left: vīsus, right: gesehen (worden) }
           - { left: territus, right: erschreckt (worden) }
           - { left: vocātus, right: gerufen (worden) }
-        explanation: "Jedes PPP kommt von der vierten Stammform seines Verbs: missum, vīsum, territum, vocātum."
+        explanation: "Diese PPP kommen von der vierten Stammform ihres Verbs: missum, vīsum, territum, vocātum."
       - type: language-task
         id: ppp-kng
         languages: { source: de, target: la }

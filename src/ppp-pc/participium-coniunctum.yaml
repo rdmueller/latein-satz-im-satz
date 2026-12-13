@@ -36,7 +36,7 @@ blocks:
         text: |
           *vocātus* sagt mehr als ein Adjektiv: Es steckt ein ganzer Satz darin (Der Elefant ist gerufen worden). Das
           Partizip ist der **Kern** dieses Satzes im Satz. Der Baustein dockt als adverbiale Bestimmung an den Kern
-          *venit* an (Wann?). Über KNG hängt er an seinem **Bezugswort** *elephantus*.
+          *venit* an; hier antwortet er auf „Wann?“, in anderen Sätzen je nach Sinn auf „Warum?“ oder „Trotz was?“. Über KNG hängt er an seinem **Bezugswort** *elephantus*.
       - type: vue-component
         component: SatzBild
         props:
@@ -46,7 +46,7 @@ blocks:
             - { text: vocātus, rolle: partizip, imAci: true }
             - { text: ad custōdem, rolle: adverbiale }
             - { text: venit, rolle: praedikat }
-          aciFrage: "Wann? – ein ganzer Satz als adverbiale Bestimmung"
+          aciFrage: "Hier: Wann? (je nach Sinn auch Warum? oder Trotz was?) – ein ganzer Satz als adverbiale Bestimmung"
           baustein:
             kernRolle: partizip
             dockRolle: adverbiale
@@ -59,7 +59,7 @@ blocks:
           schritte:
             - "Der Satz: Elephantus vocātus ad custōdem venit."
             - "Der Kern ist venit (er kommt)."
-            - "Am Kern docken an: Elephantus (Wer kommt?), ad custōdem (Wohin?) und der Baustein mit dem Partizip (Wann?). Er hängt über KNG am Bezugswort Elephantus."
+            - "Am Kern docken an: Elephantus (Wer kommt?), ad custōdem (Wohin?) und der Baustein mit dem Partizip (hier: Wann?; je nach Sinn auch Warum? oder Trotz was?). Er hängt über KNG am Bezugswort Elephantus."
             - "Im Baustein ist vocātus der Kern: ein PPP, also passiv und vorzeitig (gerufen worden)."
             - "Übersetzung mit „nachdem“: Das Bezugswort Elephantus wird das Subjekt des Nebensatzes (der Elefant), das Partizip sein Prädikat (gerufen worden ist). Im Fächer: wörtlich oder mit Relativsatz."
           texte:
@@ -75,7 +75,7 @@ blocks:
         nojs: |
           Satzbild zu „Elephantus vocātus ad custōdem venit.“ (Nachdem der Elefant gerufen worden ist, kommt er zum
           Wächter.) Kern ist venit. Am Kern docken an: Elephantus (Subjekt), ad custōdem (adverbiale Bestimmung) und der
-          Baustein mit dem Partizip vocātus (adverbiale Bestimmung, Wann?). Er hängt über KNG am Bezugswort Elephantus
+          Baustein mit dem Partizip vocātus (adverbiale Bestimmung, hier: Wann?). Er hängt über KNG am Bezugswort Elephantus
           (Nominativ Singular männlich). Kern des Bausteins ist das PPP vocātus (magenta, dick unterstrichen): passiv
           und vorzeitig. Übersetzungsfächer: wörtlich „Der gerufene Elefant kommt zum Wächter.“ oder mit „nachdem“.
       - type: definition
@@ -232,7 +232,7 @@ blocks:
             - {
                 soll: partizip,
                 ist: subjekt,
-                text: "{w} kommt von der vierten Stammform und hängt nur an einem Nomen. Welche Rolle hat so ein Doppelwesen?",
+                text: "{w} kommt von der vierten Stammform und hängt an einem Nomen. Welche Rolle hat so ein Doppelwesen?",
               }
             - {
                 soll: akkobjekt,
@@ -247,7 +247,7 @@ blocks:
             - {
                 soll: partizip,
                 ist: adverbiale,
-                text: "{w} ist der Kern des Bausteins; der ganze Baustein antwortet auf Wann?. Welche Rolle hat {w} selbst?",
+                text: "{w} ist der Kern des Bausteins; der ganze Baustein antwortet hier auf Wann?. Welche Rolle hat {w} selbst?",
               }
             - {
                 soll: adverbiale,

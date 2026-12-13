@@ -46,7 +46,7 @@ bringt, und schreibt Flavia (12) Briefe auf Wachstafeln, ein Brief je Seite. Ort
 gegen Kap. 1, keine erfundenen Details zu Spielen oder Städten. custōs heißt weiter „Wächter“.
 
 Partizip-Regeln: Das PPP kommt von der vierten Stammform, Endungen wie bonus; passiv und vorzeitig (nie „immer“:
-Deponentien und zeitlose PPP kommen später). Nur Verben mit Akkusativobjekt bilden ein PPP (kein PPP aus currere).
+Deponentien und zeitlose PPP kommen später). Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können (kein PPP aus currere; Deponentien und unpersönliche Formen kommen später). Die Frage des PC-Bausteins hängt vom Sinn ab (Wann? Warum? Trotz was?).
 Kern Präsens + PPP → „nachdem … worden ist“ oder „… wurde“; Kern Vergangenheit → „nachdem … worden war“. Akzeptiert:
 wörtlich, Relativsatz, nachdem/weil/da, Beiordnung. Partizip und Bezugswort in Übungen auch getrennt stellen, damit
 KNG und nicht die Stellung entscheidet. In SatzRollen heißt die Rolle „Partizip (Kern eines Bausteins)“; die

@@ -336,7 +336,7 @@ blocks:
               accepted: ["Der Mann denkt, der Wächter schlafe.", "Ein Mann meint, dass ein Wächter schläft"]
             mistakes:
               - answer: "Der Mann glaubt den Wächter schlafen."
-                message: "Wörtlich mit Akkusativ und Infinitiv geht es im Deutschen nur nach hören oder sehen: „Ich höre den Hund bellen“ geht, „Ich glaube den Hund bellen“ nicht. Mit welchem Wort beginnt der Nebensatz nach „glauben“?"
+                message: "Wörtlich mit Akkusativ und Infinitiv geht es im Deutschen vor allem nach hören oder sehen: „Ich höre den Hund bellen“ geht, „Ich glaube den Hund bellen“ nicht. Mit welchem Wort beginnt der Nebensatz nach „glauben“?"
               - answer: "Der Wächter glaubt, dass der Mann schläft."
                 message: "Das Wort im Nominativ ist das Subjekt des ganzen Satzes, so wie mercātor in „Mercātor dīcit elephantum venīre“. Welches Wort steht hier im Nominativ?"
   - type: section

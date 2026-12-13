@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Partizip Perfekt Passiv
 summary: "Das PPP bilden und als Doppelwesen erkennen, das Participium coniunctum und das attributive Partizip bestimmen und mit dem Übersetzungsfächer übersetzen."
-pages: [das-brauchst-du, ppp, participium-coniunctum]
+pages: [das-brauchst-du, ppp, participium-coniunctum, attributives-partizip]

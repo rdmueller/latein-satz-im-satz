@@ -1,0 +1,227 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Partizip als Attribut
+description: "Ein Partizip als Attribut erkennen, das nur ein Nomen näher bestimmt, und es mit einem Relativsatz übersetzen."
+competencies: [attributives-partizip]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der dritte Brief
+    blocks:
+      - type: text
+        text: |
+          Im dritten Brief schreibt Aulus vom Futter für den Elefanten: „Custōs elephantō pōma collēcta dat.“ Dabei
+          heißt *elephantō* „dem Elefanten“, *pōma* „Früchte“, *colligere, collēgī, collēctum* „sammeln“ und *dat*
+          „er gibt“.
+
+          Nach dieser Seite kannst du ein Partizip erkennen, das nur ein Nomen näher bestimmt, und es mit einem
+          Relativsatz übersetzen. Auf der Seite davor hat das Partizip am Kern angedockt.
+      - type: single-choice
+        id: attr-einstieg
+        text: "„Custōs elephantō pōma collēcta dat.“ Was sagt collēcta?"
+        options:
+          - text: wann der Wächter gibt
+            correct: false
+            info: "Dann wäre collēcta ein Baustein am Kern dat. Beschreibt es hier das Geben oder die Früchte?"
+          - text: welche Früchte er gibt
+            correct: true
+            info: "collēcta stimmt mit pōma überein und sagt, um welche Früchte es geht: die gesammelten."
+          - text: warum der Wächter gibt
+            correct: false
+            info: "Ein Grund passt nicht: Das Sammeln erklärt das Geben nicht. Was beschreibt collēcta genauer?"
+        explanation: "Der Wächter gibt dem Elefanten die gesammelten Früchte, also die Früchte, die gesammelt worden sind."
+  - type: section
+    id: erklaerung
+    title: Am Nomen statt am Kern
+    blocks:
+      - type: text
+        text: |
+          Hier ist das Partizip ein **Attribut**: Es beantwortet „Was für …?“ und dockt nicht an den Kern an,
+          sondern an sein Bezugswort *pōma*. Im Satzbild steckt der Baustein darum im Kasten von *pōma*.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Custōs, rolle: subjekt }
+            - { text: elephantō, rolle: datobjekt }
+            - { text: pōma, rolle: akkobjekt }
+            - { text: collēcta, rolle: partizip, imAci: true }
+            - { text: dat, rolle: praedikat }
+          aciFrage: "Was für Früchte? – Attribut"
+          baustein:
+            kernRolle: partizip
+            dockRolle: attribut
+            dock: bezug
+            bezug: 2
+            bezugText: "hängt am Bezugswort: pōma (Akk. Pl. n.)"
+          deutsch: Der Wächter gibt dem Elefanten die Früchte, die gesammelt worden sind.
+          faecher:
+            - { name: "wörtlich:", text: "Der Wächter gibt dem Elefanten die gesammelten Früchte." }
+          schritte:
+            - "Der Satz: Custōs elephantō pōma collēcta dat."
+            - "Der Kern ist dat (er gibt)."
+            - "Am Kern docken an: Custōs (Wer?), elephantō (Wem?) und pōma (Wen oder was?). Im Kasten von pōma steckt der Baustein mit dem Partizip: Er sagt, was für Früchte es sind."
+            - "Im Baustein ist collēcta der Kern: ein PPP, passiv und vorzeitig (gesammelt worden)."
+            - "Übersetzung mit Relativsatz: Für das Bezugswort steht im Relativsatz das Relativpronomen (die), das Partizip wird sein Prädikat (gesammelt worden sind). Oder wörtlich als Adjektiv."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "Partizip – ein Satz im Satz"
+            aciKern: Kern des Partizips
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Custōs elephantō pōma collēcta dat.“ (Der Wächter gibt dem Elefanten die Früchte, die gesammelt
+          worden sind.) Kern ist dat. Am Kern docken an: Custōs (Subjekt), elephantō (Dativobjekt) und pōma
+          (Akkusativobjekt). Im Kasten von pōma steckt der Baustein mit dem Partizip collēcta (violett gestrichelt:
+          Attribut, Was für Früchte?). Kern des Bausteins ist das PPP collēcta: passiv und vorzeitig. Übersetzung mit
+          Relativsatz oder wörtlich: „die gesammelten Früchte“.
+      - type: table
+        caption: Wo dockt das Partizip an?
+        header: [Participium coniunctum, Attribut]
+        rows:
+          - ["dockt am Kern an: Wann? Warum? Trotz was?", "dockt am Nomen an: Was für …?"]
+          - [
+              "Servus vocātus venit. – Nachdem der Sklave gerufen worden ist, kommt er.",
+              "Puella elephantum vīnctum videt. – Das Mädchen sieht den Elefanten, der gefesselt worden ist.",
+            ]
+          - ["Übersetzung mit Nebensatz: nachdem, weil, obwohl", "Übersetzung mit Relativsatz oder wörtlich"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Frag, was das Partizip sagt: Beschreibt es nur sein Nomen („Was für …?“), ist es ein Attribut. Sagt es,
+              wann oder warum das Geschehen am Kern passiert, ist es ein Participium coniunctum. Oft passen beide
+              Lesarten; dann entscheidet der Sinn, und beide Übersetzungen können richtig sein.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k, sc wie „sk“ (*scrībere* wie „skribere“). ē und ī sprichst du lang."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: emō
+            forms: [emere, ēmī, ēmptum]
+            source: kaufen
+          - target: scrībō
+            forms: [scrībere, scrīpsī, scrīptum]
+            source: schreiben
+          - target: inveniō
+            forms: [invenīre, invēnī, inventum]
+            source: finden
+          - target: parō
+            forms: [parāre, parāvī, parātum]
+            source: vorbereiten, zubereiten
+          - target: dōnum
+            forms: [dōnī]
+            gender: n
+            source: das Geschenk
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+          - target: cibus
+            forms: [cibī]
+            gender: m
+            source: das Essen, das Futter
+          - target: dō
+            forms: [dare, dedī, datum]
+            source: geben
+          - target: edō
+            forms: [edere, ēdī, ēsum]
+            source: essen
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: attr-erkennen
+        text: In welchem Satz bestimmt das Partizip nur ein Nomen näher?
+        options:
+          - text: Puer territus ad dominum currit.
+            correct: false
+            info: "territus sagt, warum der Junge läuft: Es gehört zum Kern currit. Welches Partizip beschreibt nur, was für ein Ding gemeint ist?"
+          - text: Servus vocātus epistulam legit.
+            correct: false
+            info: "vocātus sagt, wann der Sklave liest: nachdem er gerufen worden ist. Welches Partizip beschreibt nur ein Nomen?"
+          - text: Aulus dōnum ēmptum elephantō dat.
+            correct: true
+            info: "ēmptum beschreibt das Geschenk: das gekaufte Geschenk, das Geschenk, das gekauft worden ist."
+        explanation: "Ein attributives Partizip beantwortet „Was für …?“: ein gekauftes Geschenk."
+      - type: matching
+        id: attr-zuordnen
+        text: Ordne jedem lateinischen Ausdruck seine Übersetzung zu.
+        pairs:
+          - { left: epistulam scrīptam, right: "den Brief, der geschrieben worden ist" }
+          - { left: epistulās scrīptās, right: "die Briefe, die geschrieben worden sind" }
+          - { left: dōnum inventum, right: "das Geschenk, das gefunden worden ist" }
+          - { left: dōna inventa, right: "die Geschenke, die gefunden worden sind" }
+        explanation: "Das Relativpronomen richtet sich nach dem Bezugswort: der Brief – der, die Briefe – die, das Geschenk – das."
+      - type: true-false
+        id: attr-wahr
+        text: "Ein attributives Partizip kannst du nur mit einem Relativsatz übersetzen."
+        answer: false
+        hint: Schau auf den Übersetzungsfächer im Satzbild.
+        explanation: "Du kannst es auch wörtlich als Adjektiv übersetzen: „die gesammelten Früchte“."
+      - type: language-task
+        id: attr-luecke
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle das Partizip, das zum gemeinten Nomen passt.
+        items:
+          - source: "Der Junge gibt dem Wächter die Briefe, die geschrieben worden sind."
+            target: "Puer custōdī epistulās [scrīptās] dat."
+            distractors: [[scrīptō, scrīptam]]
+            mistakes:
+              - answer: scrīptō
+                message: "scrīptō hinge am Dativ custōdī. Was ist geschrieben worden, und in welchem Kasus steht es?"
+              - answer: scrīptam
+                message: "scrīptam ist Singular. Ist epistulās Singular oder Plural?"
+          - source: "Der Wächter isst das Essen, das zubereitet worden ist."
+            target: "Custōs cibum [parātum] edit."
+            distractors: [[parātus, parātam]]
+            mistakes:
+              - answer: parātus
+                message: "parātus wäre Nominativ und hinge am Wächter. Was ist zubereitet worden, und in welchem Kasus steht es?"
+              - answer: parātam
+                message: "parātam ist weiblich. Welches Genus hat cibus?"
+      - type: language-task
+        id: attr-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Aulus dōna ēmpta elephantō dat.
+            source: "Aulus gibt dem Elefanten die Geschenke, die gekauft worden sind."
+            accepted:
+              - "Aulus gibt dem Elefanten die gekauften Geschenke."
+              - "Aulus gibt die gekauften Geschenke dem Elefanten."
+              - "Aulus gibt die Geschenke, die gekauft worden sind, dem Elefanten."
+              - "Aulus gibt dem Elefanten die Geschenke, die gekauft wurden."
+            examples:
+              accepted:
+                [
+                  "Aulus gibt dem Elefanten die gekauften Geschenke",
+                  "aulus gibt dem elefanten die geschenke die gekauft worden sind",
+                ]
+            mistakes:
+              - answer: "Aulus gibt dem Elefanten die Geschenke, die er gekauft hat."
+                message: "Das ist schon fast richtig, aber das PPP ist passiv: Mit den Geschenken ist etwas geschehen. Wie heißt das mit „worden“?"
+              - answer: "Aulus gibt dem gekauften Elefanten die Geschenke."
+                message: "ēmpta hat die Endung von dōna (Akk. Pl. n.), nicht von elephantō. Welches Wort beschreibt das Partizip?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt unterscheidest du ein Partizip am Nomen von einem Partizip am Kern. Im nächsten Brief findet Aulus für
+          jedes Partizip die passende Übersetzung: den ganzen Übersetzungsfächer.

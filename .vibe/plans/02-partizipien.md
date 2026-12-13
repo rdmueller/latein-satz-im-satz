@@ -187,7 +187,7 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 - [x] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
 - [x] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
 - [x] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
-- [ ] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)
+- [x] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)
 - [ ] Slice partizip-uebersetzen: Seite ppp-pc/partizip-uebersetzen mit Übersetzungsfächer (selbst)
 - [ ] Kap. 3 (Wiederholung, partizip-praesens, pc-gleichzeitig): Sub-Agent A in eigenem Worktree, Kapitelordner src/ppa/ allein; ich ergänze app.yaml und rollen.yaml
 - [ ] Kap. 4 (Wiederholung, ablativus-absolutus, nominaler-ablativus-absolutus): Sub-Agent B in eigenem Worktree, Kapitelordner src/abl-abs/ allein; nach Kap. 3 gemergt

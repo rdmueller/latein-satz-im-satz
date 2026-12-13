@@ -21,9 +21,9 @@ blocks:
           - text: Das Mädchen trinkt Wasser.
             correct: false
             info: "puella steht im Nominativ und gehört zum Kern dīcit. Wer trinkt im AcI?"
-          - text: Das Wasser trinkt den Elefanten.
+          - text: Das Mädchen und der Elefant trinken Wasser.
             correct: false
-            info: "Beide Wörter stehen im Akkusativ, also hilft hier der Sinn. Was kann trinken?"
+            info: "puella gehört zum Kern dīcit: Das Mädchen sagt etwas. Wer trinkt im AcI?"
           - text: Der Elefant trinkt Wasser.
             correct: true
             info: "elephantum tut etwas (er trinkt), aquam wird getrunken."
@@ -217,9 +217,9 @@ blocks:
           - text: Der Mann sucht Essen.
             correct: true
             info: "virum ist der Subjektsakkusativ, cibum das Akkusativobjekt im AcI."
-          - text: Das Essen sucht den Mann.
+          - text: Flavia und der Mann suchen Essen.
             correct: false
-            info: "Beide stehen im Akkusativ, also entscheidet der Sinn. Was kann suchen?"
+            info: "Flāvia gehört zum Kern audit: Sie hört etwas. Wer sucht im AcI?"
           - text: Der Mann sucht Flavia.
             correct: false
             info: "Flāvia steht im Nominativ: Sie hört etwas. Was steht im AcI noch im Akkusativ?"

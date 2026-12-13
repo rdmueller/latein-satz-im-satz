@@ -126,7 +126,10 @@ const legende = computed(() => {
     ids.add("aci");
     ids.add(dockRolle.value);
   }
-  return props.rollen.filter((x) => ids.has(x.id));
+  // the frame of a block that is no AcI carries the block's own name, e.g. "Partizip – ein Satz im Satz"
+  return props.rollen
+    .filter((x) => ids.has(x.id))
+    .map((x) => (x.id === "aci" && props.baustein ? { ...x, name: props.texte.aci } : x));
 });
 const status = computed(() => `${fuellen(props.texte.schritt, n.value + 1, m)}: ${props.schritte[n.value] ?? ""}`);
 

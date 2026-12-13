@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Jahr ist vergangen. Aulus ist jetzt 13 und begleitet den Wärter, der den Elefanten auf eine Reise bringt.
+          Ein Jahr ist vergangen. Aulus ist jetzt 13 und begleitet den Wächter, der den Elefanten auf eine Reise bringt.
           Seiner Cousine Flavia (12) schreibt er Briefe auf Wachstafeln. Im ersten steht: „Custōs elephantum vīnctum
           dūcit.“ Dabei heißt *vincīre, vinciō, vīnxī, vīnctum* „fesseln“ und *dūcit* „er führt“.
 
@@ -28,7 +28,7 @@ blocks:
           - text: Er fesselt gerade jemanden.
             correct: false
             info: "Für „gerade“ wäre die Handlung gleichzeitig, und der Elefant täte etwas. Was zeigt die vierte Stammform?"
-        explanation: "Der Wärter führt den gefesselten Elefanten. vīnctum sagt: Dem Elefanten ist das Fesseln vorher geschehen."
+        explanation: "Der Wächter führt den gefesselten Elefanten. vīnctum sagt: Dem Elefanten ist das Fesseln vorher geschehen."
   - type: section
     id: erklaerung
     title: Halb Verb, halb Adjektiv

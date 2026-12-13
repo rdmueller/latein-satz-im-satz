@@ -1,0 +1,343 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Partizip mit Bezugswort
+description: "Das Participium coniunctum mit PPP erkennen, sein Bezugswort über KNG finden und es vorzeitig übersetzen."
+competencies: [participium-coniunctum]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der zweite Brief
+    blocks:
+      - type: text
+        text: |
+          Im zweiten Brief erzählt Aulus vom Abend im Lager: „Elephantus vocātus ad custōdem venit.“ Dabei heißt
+          *ad custōdem* „zum Wächter“ und *venit* „er kommt“.
+
+          Nach dieser Seite kannst du ein Partizip als Satz im Satz erkennen, sein Bezugswort finden und es
+          übersetzen. Auf der Seite davor hast du das PPP gebildet.
+      - type: single-choice
+        id: pc-einstieg
+        text: "„Elephantus vocātus ad custōdem venit.“ Wer ist gerufen worden?"
+        options:
+          - text: der Wächter
+            correct: false
+            info: "custōdem steht im Akkusativ, vocātus im Nominativ. Mit welchem Wort stimmt vocātus in Kasus, Numerus und Genus überein?"
+          - text: der Elefant
+            correct: true
+            info: "elephantus und vocātus sind beide Nominativ Singular männlich."
+          - text: der Elefant und der Wächter
+            correct: false
+            info: "vocātus ist Singular. Mit welchem einen Wort stimmt es überein?"
+        explanation: "Der Elefant ist gerufen worden und kommt dann zum Wächter."
+  - type: section
+    id: erklaerung
+    title: Ein Satz im Satz mit Bezugswort
+    blocks:
+      - type: text
+        text: |
+          *vocātus* sagt mehr als ein Adjektiv: Es steckt ein ganzer Satz darin (Der Elefant ist gerufen worden). Das
+          Partizip ist der **Kern** dieses Satzes im Satz. Der Baustein dockt als adverbiale Bestimmung an den Kern
+          *venit* an (Wann?). Über KNG hängt er an seinem **Bezugswort** *elephantus*.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Elephantus, rolle: subjekt }
+            - { text: vocātus, rolle: partizip, imAci: true }
+            - { text: ad custōdem, rolle: adverbiale }
+            - { text: venit, rolle: praedikat }
+          aciFrage: "Wann? Warum? (adverbiale Bestimmung)"
+          baustein:
+            kernRolle: partizip
+            dockRolle: adverbiale
+            dock: kern
+            bezugText: "hängt am Bezugswort: Elephantus (Nom. Sg. m.)"
+          deutsch: Nachdem der Elefant gerufen worden ist, kommt er zum Wächter.
+          faecher:
+            - { name: "wörtlich:", text: "Der gerufene Elefant kommt zum Wächter." }
+            - { name: "mit „nachdem“:", text: "Nachdem der Elefant gerufen worden ist, kommt er zum Wächter." }
+          schritte:
+            - "Der Satz: Elephantus vocātus ad custōdem venit."
+            - "Der Kern ist venit (er kommt)."
+            - "Am Kern docken an: Elephantus (Wer kommt?), ad custōdem (Wohin?) und der Baustein mit dem Partizip (Wann?). Er hängt über KNG am Bezugswort Elephantus."
+            - "Im Baustein ist vocātus der Kern: ein PPP, also passiv und vorzeitig (gerufen worden)."
+            - "Übersetzung: wörtlich als Adjektiv oder als Nebensatz mit „nachdem“. Das Bezugswort wird das Subjekt des Nebensatzes."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "Partizip – ein Satz im Satz"
+            aciKern: Kern des Partizips
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Elephantus vocātus ad custōdem venit.“ (Nachdem der Elefant gerufen worden ist, kommt er zum
+          Wächter.) Kern ist venit. Am Kern docken an: Elephantus (Subjekt), ad custōdem (adverbiale Bestimmung) und der
+          Baustein mit dem Partizip vocātus (adverbiale Bestimmung, Wann?). Er hängt über KNG am Bezugswort Elephantus
+          (Nominativ Singular männlich). Kern des Bausteins ist das PPP vocātus (magenta, dick unterstrichen): passiv
+          und vorzeitig. Übersetzungsfächer: wörtlich „Der gerufene Elefant kommt zum Wächter.“ oder mit „nachdem“.
+      - type: definition
+        term: Participium coniunctum
+        explanation: "„Verbundenes Partizip“: ein Partizip, das über KNG an einem Bezugswort im Satz hängt und wie ein eigener Satz übersetzt werden kann."
+      - type: vue-component
+        component: ZeitLeiste
+        props:
+          leisten:
+            - titel: "Elephantus vocātus ad custōdem venit."
+              kern: venit – er kommt
+              handlungen:
+                - { text: "vocātus: gerufen worden", zeit: vorzeitig }
+          texte:
+            vorher: vorher
+            kern: zur selben Zeit
+            nachher: nachher
+            nachherLeer: dafür lernst du später eine eigene Form
+            heute: heute
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung des Partizips. Das PPP liegt immer vorher, wie der Infinitiv Perfekt im AcI."
+        nojs: |
+          Zeitleiste zu „Elephantus vocātus ad custōdem venit.“: Das Gerufen-Werden (vocātus) liegt vor dem Kern venit
+          (er kommt): vorzeitig. Das PPP ist immer vorzeitig.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Such zum Partizip das Bezugswort mit gleichem Kasus, Numerus und Genus, nicht einfach das nächste
+              Nomen. Das PPP ist passiv und vorzeitig: Steht der Kern im Präsens, heißt es „nachdem … worden ist“,
+              steht er in der Vergangenheit, „nachdem … worden war“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (*currit* wie „kurrit“), v wie w. Die vierte Stammform brauchst du für das PPP."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: currō
+            forms: [currere, cucurrī, cursum]
+            source: laufen
+          - target: legō
+            forms: [legere, lēgī, lēctum]
+            source: lesen
+          - target: laudō
+            forms: [laudāre, laudāvī, laudātum]
+            source: loben
+          - target: terreō
+            forms: [terrēre, terruī, territum]
+            source: erschrecken
+          - target: līberō
+            forms: [līberāre, līberāvī, līberātum]
+            source: befreien
+          - target: dominus
+            forms: [dominī]
+            gender: m
+            source: der Herr
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave, der Diener
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: das Mädchen
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: pc-bezug
+        text: "„Puellam custōs territam vocat.“ Zu welchem Wort gehört territam?"
+        options:
+          - text: custōs
+            correct: false
+            info: "custōs steht direkt daneben, ist aber Nominativ Singular. Welches Wort ist wie territam Akkusativ Singular weiblich?"
+          - text: puellam
+            correct: true
+            info: "puellam und territam sind beide Akkusativ Singular weiblich."
+          - text: vocat
+            correct: false
+            info: "vocat ist ein Verb mit Personalendung. Ein Partizip hängt an einem Nomen. An welchem?"
+        explanation: "Der Wächter ruft das Mädchen, nachdem es erschreckt worden ist."
+      - type: vue-component
+        component: SatzRollen
+        id: pc-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, partizip, adverbiale]
+          saetze:
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: puerum, rolle: akkobjekt }
+                - { text: territum, rolle: partizip }
+                - { text: vocat, rolle: praedikat }
+              deutsch: Der Wächter ruft den Jungen, nachdem dieser erschreckt worden ist.
+            - gruppen:
+                - { text: Puella, rolle: subjekt }
+                - { text: territa, rolle: partizip }
+                - { text: ad dominum, rolle: adverbiale }
+                - { text: currit, rolle: praedikat }
+              deutsch: Nachdem das Mädchen erschreckt worden ist, läuft es zum Herrn.
+            - gruppen:
+                - { text: Dominus, rolle: subjekt }
+                - { text: epistulam, rolle: akkobjekt }
+                - { text: missam, rolle: partizip }
+                - { text: legit, rolle: praedikat }
+              deutsch: Der Herr liest den Brief, nachdem dieser geschickt worden ist.
+            - gruppen:
+                - { text: Servī, rolle: subjekt }
+                - { text: līberātī, rolle: partizip }
+                - { text: dominum, rolle: akkobjekt }
+                - { text: laudant, rolle: praedikat }
+              deutsch: Nachdem die Sklaven befreit worden sind, loben sie den Herrn.
+          aufgabe: Gib jedem Wort oder jeder Wortgruppe die Rolle im Satz.
+          gruppe: Rolle von {w}
+          eigeneMeldungen:
+            - {
+                soll: partizip,
+                ist: praedikat,
+                text: "{w} hat keine Personalendung, sondern eine Endung wie bonus. Welches Wort hat eine Personalendung?",
+              }
+            - {
+                soll: partizip,
+                ist: akkobjekt,
+                text: "{w} kommt von der vierten Stammform und hat eine Endung wie ein Adjektiv. Welche Rolle hat so ein Doppelwesen?",
+              }
+            - {
+                soll: partizip,
+                ist: subjekt,
+                text: "{w} kommt von der vierten Stammform und hängt nur an einem Nomen. Welche Rolle hat so ein Doppelwesen?",
+              }
+            - {
+                soll: akkobjekt,
+                ist: partizip,
+                text: "{w} ist ein Nomen, kein Partizip: Es hat keine vierte Stammform. Auf welche Frage antwortet {w}?",
+              }
+            - {
+                soll: subjekt,
+                ist: partizip,
+                text: "{w} ist ein Nomen, kein Partizip. Auf welche Frage antwortet {w}?",
+              }
+            - {
+                soll: adverbiale,
+                ist: akkobjekt,
+                text: "{w} ist ein Ausdruck mit Präposition. Fragt er nach Wen oder was, oder nach Wohin?",
+              }
+          meldungen:
+            vertauscht: "Prüf die Rollen der beiden Akkusative noch einmal. Welcher ist das Objekt?"
+            nominativ: "{w} steht im Nominativ. Welche Rolle hat der Nominativ im Satz?"
+            akkObjekt: "{w} steht im Akkusativ. Auf welche Frage antwortet {w}?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
+            zeit: "Das PPP ist immer vorzeitig. Welches Zeitverhältnis passt?"
+            sonst: "Nominativ = Subjekt, Personalendung = Kern, Endung wie bonus mit vierter Stammform = Partizip. Welche Regel passt zu {w}?"
+        examples:
+          accepted:
+            - { answer: { rollen: [subjekt, akkobjekt, partizip, praedikat] }, seed: 1 }
+            - { answer: { rollen: [subjekt, partizip, adverbiale, praedikat] }, seed: 2 }
+          rejected:
+            - { answer: { rollen: [subjekt, akkobjekt, praedikat, partizip] }, seed: 1 }
+            - { answer: { rollen: [subjekt, partizip, akkobjekt, praedikat] }, seed: 2 }
+      - type: language-task
+        id: pc-kng
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die Form des Partizips, die zum gemeinten Bezugswort passt.
+        items:
+          - source: "Der Wächter ruft das Mädchen, nachdem es erschreckt worden ist."
+            target: "Custōs puellam [territam] vocat."
+            distractors: [[territus, territum]]
+            mistakes:
+              - answer: territus
+                message: "territus wäre Nominativ und hinge am Wächter. Wer ist erschreckt worden, und in welchem Kasus steht es?"
+          - source: "Nachdem der Herr gerufen worden ist, lobt er die Sklaven."
+            target: "Dominus [vocātus] servōs laudat."
+            distractors: [[vocātōs, vocātum]]
+            mistakes:
+              - answer: vocātōs
+                message: "vocātōs hinge an servōs. Wer ist gerufen worden, und in welchem Kasus steht es?"
+          - source: "Die Mädchen lesen die Briefe, nachdem diese geschickt worden sind."
+            target: "Puellae epistulās [missās] legunt."
+            distractors: [[missae, missam]]
+            mistakes:
+              - answer: missae
+                message: "missae hinge an puellae. Was ist geschickt worden, und in welchem Kasus steht es?"
+      - type: matching
+        id: pc-zuordnen
+        text: Ordne jedem lateinischen Satz seine Übersetzung zu.
+        pairs:
+          - {
+              left: Custōs vocātus puerum laudat.,
+              right: "Nachdem der Wächter gerufen worden ist, lobt er den Jungen.",
+            }
+          - {
+              left: Custōs puerum vocātum laudat.,
+              right: "Der Wächter lobt den Jungen, nachdem dieser gerufen worden ist.",
+            }
+          - {
+              left: Puella vocāta servum laudat.,
+              right: "Nachdem das Mädchen gerufen worden ist, lobt es den Sklaven.",
+            }
+          - {
+              left: Puella servum vocātum laudat.,
+              right: "Das Mädchen lobt den Sklaven, nachdem dieser gerufen worden ist.",
+            }
+        explanation: "Die Endung des Partizips zeigt das Bezugswort: vocātus und vocāta stehen im Nominativ wie das Subjekt, vocātum im Akkusativ wie das Objekt."
+      - type: language-task
+        id: pc-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Puer territus ad dominum currit.
+            source: "(Nachdem|Weil|Da) der Junge erschreckt worden ist, läuft er zum Herrn."
+            accepted:
+              - "Der erschreckte Junge läuft zum Herrn."
+              - "Der erschrockene Junge läuft zum Herrn."
+              - "Der Junge läuft zum Herrn, nachdem er erschreckt worden ist."
+              - "Der Junge läuft zum Herrn, weil er erschreckt worden ist."
+              - "Der Junge ist erschreckt worden und läuft zum Herrn."
+            examples:
+              accepted:
+                ["Der erschrockene Junge läuft zum Herrn.", "weil der Junge erschreckt worden ist läuft er zum Herrn"]
+            mistakes:
+              - answer: "Nachdem der Junge erschreckt hat, läuft er zum Herrn."
+                message: "Das PPP ist passiv: Mit dem Jungen ist etwas geschehen. Wie heißt das mit „worden“?"
+              - answer: "Während der Junge erschreckt wird, läuft er zum Herrn."
+                message: "Das PPP ist vorzeitig: Das Erschrecken lag vorher. Welche Subjunktion zeigt „vorher“?"
+          - target: Custōs servum līberātum laudāvit.
+            source: "(Der|Ein) Wächter lobte den Sklaven, nachdem dieser befreit worden war."
+            accepted:
+              - "Der Wächter lobte den befreiten Sklaven."
+              - "Der Wächter hat den befreiten Sklaven gelobt."
+              - "Der Wächter hat den Sklaven gelobt, nachdem dieser befreit worden war."
+              - "Nachdem der Sklave befreit worden war, lobte ihn der Wächter."
+              - "Der Wächter lobte den Sklaven, nachdem er befreit worden war."
+            examples:
+              accepted:
+                [
+                  "Der Wächter hat den befreiten Sklaven gelobt.",
+                  "Der Wächter lobte den Sklaven nachdem dieser befreit worden war",
+                ]
+            mistakes:
+              - answer: "Der Wächter lobte den Sklaven, nachdem dieser befreit worden ist."
+                message: "Im Alltag hört man das oft. Der Kern lobte steht aber in der Vergangenheit: Was heißt „vorher“ dann im Deutschen?"
+              - answer: "Der befreite Wächter lobte den Sklaven."
+                message: "līberātum ist Akkusativ und hängt nicht am Nominativ custōs. Welches Wort ist wie līberātum Akkusativ Singular männlich?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt findest du zu einem Partizip sein Bezugswort und übersetzt es als Satz im Satz. Im nächsten Brief
+          beschreibt Aulus Dinge mit Partizipien, die nur ein Nomen genauer bestimmen.

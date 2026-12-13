@@ -185,8 +185,8 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Komponenten erweitern (selbst): SatzBild mit allgemeinem Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern/Bezugswort, Bezugswort-Etikett), SatzRollen mit eigenen Meldungen je Fehlpaar, neue Rollen (partizip, attribut, ablativ-subjekt) in rollen.yaml; Tests; alte Seiten unverändert
 - [x] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
-- [ ] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
-- [ ] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
+- [x] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
+- [x] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
 - [ ] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)
 - [ ] Slice partizip-uebersetzen: Seite ppp-pc/partizip-uebersetzen mit Übersetzungsfächer (selbst)
 - [ ] Kap. 3 (Wiederholung, partizip-praesens, pc-gleichzeitig): Sub-Agent A in eigenem Worktree, Kapitelordner src/ppa/ allein; ich ergänze app.yaml und rollen.yaml

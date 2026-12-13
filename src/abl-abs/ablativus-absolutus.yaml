@@ -1,0 +1,420 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein losgelöster Baustein
+description: "Den Ablativus absolutus mit PPP und PPA erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen."
+competencies: [ablativus-absolutus]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brief vom Abend
+    blocks:
+      - type: text
+        text: |
+          In einem neuen Brief schreibt Aulus vom Abend: „Elephantō vocātō custōs cibum parat.“ Dabei heißt *cibum
+          parat* „er bereitet Futter vor“.
+
+          Nach dieser Seite kannst du einen Baustein erkennen, der sein Nomen selbst mitbringt, und ihn übersetzen. Du
+          brauchst dafür das Partizip und den Ablativ aus der [Wiederholung](/abl-abs/das-brauchst-du/).
+      - type: single-choice
+        id: aa-einstieg
+        text: "„Elephantō vocātō custōs cibum parat.“ Wer ist gerufen worden?"
+        options:
+          - text: der Wächter
+            correct: false
+            info: "custōs steht im Nominativ. Mit welchem Wort stimmt vocātō in KNG überein?"
+          - text: das Futter
+            correct: false
+            info: "cibum steht im Akkusativ. Welches Wort steht wie vocātō im Ablativ?"
+          - text: der Elefant
+            correct: true
+            info: "elephantō und vocātō stehen beide im Ablativ Singular männlich."
+        explanation: "Der Elefant ist gerufen worden; danach bereitet der Wächter Futter vor."
+  - type: section
+    id: erklaerung
+    title: Ein Baustein mit eigenem Nomen
+    blocks:
+      - type: text
+        text: |
+          *elephantō vocātō* ist ein Satz im Satz: Der Elefant ist gerufen worden. Das Partizip ist der **Kern** des
+          Bausteins. Sein Bezugswort steht **im Baustein selbst**, als Nomen im Ablativ; im Hauptsatz gibt es dafür
+          kein Wort. Darum heißt er **Ablativus absolutus**, „losgelöster Ablativ“. Er dockt als adverbiale
+          Bestimmung an den Kern *parat* an.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Elephantō, rolle: ablativsubjekt, imAci: true }
+            - { text: vocātō, rolle: partizip, imAci: true }
+            - { text: custōs, rolle: subjekt }
+            - { text: cibum, rolle: akkobjekt }
+            - { text: parat, rolle: praedikat }
+          aciFrage: "Hier: Wann? (je nach Sinn auch Warum? oder Trotz was?) – ein ganzer Satz als adverbiale Bestimmung"
+          baustein:
+            kernRolle: partizip
+            dockRolle: adverbiale
+            dock: kern
+          deutsch: Nachdem der Elefant gerufen worden ist, bereitet der Wächter Futter vor.
+          faecher:
+            - { name: "mit Präposition:", text: "Nach dem Rufen des Elefanten bereitet der Wächter Futter vor." }
+            - { name: "beigeordnet:", text: "Der Elefant ist gerufen worden, und der Wächter bereitet Futter vor." }
+            - {
+                name: "kein Relativsatz:",
+                text: "Im Hauptsatz steht kein Bezugswort, an das ein „der …“ anschließen könnte.",
+              }
+          schritte:
+            - "Der Satz: Elephantō vocātō custōs cibum parat."
+            - "Der Kern ist parat (er bereitet vor)."
+            - "Am Kern docken an: custōs (Wer?), cibum (Wen oder was?) und der Baustein im Ablativ (hier: Wann?; je nach Sinn auch Warum? oder Trotz was?)."
+            - "Im Baustein ist vocātō der Kern: ein PPP, also passiv und vorzeitig. Elephantō ist das Nomen im Ablativ, sein Bezugswort im Baustein selbst."
+            - "Übersetzung mit „nachdem“: Das Nomen im Ablativ wird das Subjekt des Nebensatzes (der Elefant), das Partizip sein Prädikat (gerufen worden ist)."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "Ablativus absolutus – ein Satz im Satz"
+            aciKern: Kern des Bausteins
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Elephantō vocātō custōs cibum parat.“ (Nachdem der Elefant gerufen worden ist, bereitet der
+          Wächter Futter vor.) Kern ist parat. Am Kern docken an: custōs (Subjekt), cibum (Akkusativobjekt) und der
+          Baustein Elephantō vocātō (adverbiale Bestimmung, hier: Wann?). Im Baustein ist das PPP vocātō der Kern
+          (magenta, dick unterstrichen), Elephantō das Nomen im Ablativ (blau): das Bezugswort steht im Baustein selbst.
+          Übersetzungsfächer: mit Präposition „Nach dem Rufen des Elefanten …“, beigeordnet „Der Elefant ist gerufen
+          worden, und …“; kein Relativsatz, weil im Hauptsatz kein Bezugswort steht.
+      - type: definition
+        term: Ablativus absolutus
+        explanation: "„Losgelöster Ablativ“: ein Nomen und ein Partizip im Ablativ, die zusammen einen Satz im Satz bilden; das Nomen kommt im Hauptsatz nicht vor. Der Baustein ist eine adverbiale Bestimmung."
+      - type: vue-component
+        component: ZeitLeiste
+        props:
+          leisten:
+            - titel: "Elephantō vocātō custōs cibum parat."
+              kern: parat – er bereitet vor
+              handlungen:
+                - { text: "vocātō (PPP): nachdem der Elefant gerufen worden ist", zeit: vorzeitig }
+            - titel: "Elephantō dormiente custōs cibum parat."
+              kern: parat – er bereitet vor
+              handlungen:
+                - { text: "dormiente (PPA): während der Elefant schläft", zeit: gleichzeitig }
+          texte:
+            vorher: vorher
+            kern: zur selben Zeit
+            nachher: nachher
+            nachherLeer: dafür lernst du später eine eigene Form
+            heute: heute
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im Baustein. PPP vorzeitig, PPA gleichzeitig."
+        nojs: |
+          Zeitleiste mit zwei Zeilen. Oben: „Elephantō vocātō custōs cibum parat.“ Das Gerufen-Werden (PPP vocātō)
+          liegt vor dem Kern parat: vorzeitig, „nachdem der Elefant gerufen worden ist“. Unten: „Elephantō dormiente
+          …“: Das Schlafen (PPA dormiente) geschieht zur selben Zeit: gleichzeitig, „während der Elefant schläft“.
+      - type: table
+        caption: Der Übersetzungsfächer beim Ablativus absolutus
+        header: [Weg, Beispiel]
+        rows:
+          - ["Nebensatz: nachdem, als, während, weil, obwohl", "Nachdem der Elefant gerufen worden ist, …"]
+          - ["Präposition: nach, bei, wegen, trotz", "Nach dem Rufen des Elefanten …"]
+          - ["Beiordnung: und, und deshalb, aber", "Der Elefant ist gerufen worden, und …"]
+          - ["Relativsatz", "geht nicht: kein Bezugswort im Hauptsatz"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Nomen und ein Partizip im Ablativ ohne Präposition, die nach KNG zusammenpassen und deren Nomen im
+              Hauptsatz fehlt: Das ist ein Ablativus absolutus. Das Nomen wird im Deutschen das Subjekt, das Partizip
+              das Prädikat. Ein PPP übersetzt du passiv und vorzeitig („nachdem … worden ist“, nach einem Kern in der
+              Vergangenheit „… worden war“), ein PPA gleichzeitig. Den Sinn (Zeit, Grund, Gegengrund) wählst du nach
+              dem Zusammenhang.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (*clāmante* wie „klamante“), v wie w (*vocātō* wie „wokato“). Das Partizip im Ablativ Singular endet beim PPA auf -e."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: clāmō
+            forms: [clāmāre, clāmāvī, clāmātum]
+            source: rufen, schreien
+          - target: spectō
+            forms: [spectāre, spectāvī, spectātum]
+            source: zuschauen, betrachten
+          - target: dormiō
+            forms: [dormīre, dormīvī, dormītum]
+            source: schlafen
+          - target: moneō
+            forms: [monēre, monuī, monitum]
+            source: ermahnen
+          - target: līberō
+            forms: [līberāre, līberāvī, līberātum]
+            source: befreien
+          - target: terreō
+            forms: [terrēre, terruī, territum]
+            source: erschrecken
+          - target: mittō
+            forms: [mittere, mīsī, missum]
+            source: schicken
+          - target: lavō
+            forms: [lavāre, lāvī]
+            source: waschen
+          - target: fugiō
+            forms: [fugere, fūgī]
+            source: fliehen
+          - target: laetus
+            forms: [laeta, laetum]
+            source: froh
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: der Freund
+          - target: stabulum
+            forms: [stabulī]
+            gender: n
+            source: der Stall
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: multiple-choice
+        id: aa-erkennen
+        text: In welchen Sätzen steht ein Ablativus absolutus?
+        options:
+          - text: Custōs cum servō līberātō venit.
+            correct: false
+            info: "Nach der Präposition cum gehört servō līberātō zum Hauptsatz. Ist es dann losgelöst?"
+          - text: Servō līberātō dominus laetus est.
+            correct: true
+            info: "Nomen und PPP im Ablativ, ohne Präposition, losgelöst vom Hauptsatz."
+          - text: Custōs elephantum aquā lavat.
+            correct: false
+            info: "aquā steht allein im Ablativ. Welche Frage beantwortet es?"
+          - text: Puellā clāmante custōs venit.
+            correct: true
+            info: "Nomen und PPA im Ablativ, ohne Präposition, losgelöst vom Hauptsatz."
+        explanation: "Nomen und Partizip im Ablativ ohne Präposition bilden den losgelösten Baustein."
+      - type: vue-component
+        component: SatzRollen
+        id: aa-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, adverbiale, ablativsubjekt, partizip]
+          saetze:
+            - gruppen:
+                - { text: Puerō, rolle: ablativsubjekt }
+                - { text: monitō, rolle: partizip }
+                - { text: custōs, rolle: subjekt }
+                - { text: elephantum, rolle: akkobjekt }
+                - { text: vocat, rolle: praedikat }
+              zeit: vorzeitig
+              deutsch: Nachdem der Junge ermahnt worden ist, ruft der Wächter den Elefanten.
+            - gruppen:
+                - { text: Clāmante, rolle: partizip }
+                - { text: puellā, rolle: ablativsubjekt }
+                - { text: custōs, rolle: subjekt }
+                - { text: ad stabulum, rolle: adverbiale }
+                - { text: currit, rolle: praedikat }
+              zeit: gleichzeitig
+              deutsch: Während das Mädchen schreit, läuft der Wächter zum Stall.
+            - gruppen:
+                - { text: Dominus, rolle: subjekt }
+                - { text: servō, rolle: ablativsubjekt }
+                - { text: līberātō, rolle: partizip }
+                - { text: amīcōs, rolle: akkobjekt }
+                - { text: vocat, rolle: praedikat }
+              zeit: vorzeitig
+              deutsch: Nachdem der Sklave befreit worden ist, ruft der Herr die Freunde.
+            - gruppen:
+                - { text: Puerīs, rolle: ablativsubjekt }
+                - { text: spectantibus, rolle: partizip }
+                - { text: custōs, rolle: subjekt }
+                - { text: elephantum, rolle: akkobjekt }
+                - { text: aquā, rolle: adverbiale }
+                - { text: lavat, rolle: praedikat }
+              zeit: gleichzeitig
+              deutsch: Während die Jungen zuschauen, wäscht der Wächter den Elefanten mit Wasser.
+          aufgabe: "Gib jedem Wort seine Rolle und bestimme das Zeitverhältnis. Im Baustein ist das Partizip der Kern (Rolle „Partizip“), sein Nomen hat die Rolle „Nomen im Ablativ“."
+          gruppe: Rolle von {w}
+          zeitFrage: "Zeitverhältnis des Bausteins:"
+          gleichzeitig: gleichzeitig
+          vorzeitig: vorzeitig
+          eigeneMeldungen:
+            - {
+                soll: ablativsubjekt,
+                ist: adverbiale,
+                text: "Zu {w} passt ein Partizip im Ablativ. Welche Rolle hat das Nomen dann?",
+              }
+            - {
+                soll: adverbiale,
+                ist: ablativsubjekt,
+                text: "{w} steht im Ablativ, aber kein Partizip passt dazu. Auf welche Frage antwortet {w} allein?",
+              }
+            - {
+                soll: ablativsubjekt,
+                ist: partizip,
+                text: "{w} ist ein Nomen, kein Partizip. Welche Rolle hat es im Baustein?",
+              }
+            - {
+                soll: partizip,
+                ist: ablativsubjekt,
+                text: "{w} kommt von einem Verb. Welche Rolle hat dieses Doppelwesen?",
+              }
+            - {
+                soll: partizip,
+                ist: adverbiale,
+                text: "Der ganze Baustein ist die adverbiale Bestimmung. Welche Rolle hat {w} darin?",
+              }
+          meldungen:
+            vertauscht: "Prüf die Kasus noch einmal. Welches Wort steht im Akkusativ?"
+            nominativ: "{w} steht im Nominativ. Welche Rolle hat der Nominativ?"
+            akkObjekt: "{w} steht im Akkusativ. Auf welche Frage antwortet {w}?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
+            zeit: "Die Rollen stimmen. Welches Partizip steht im Baustein, PPP oder PPA?"
+            sonst: "Welchen Kasus hat {w}, und hat es eine Personalendung?"
+        examples:
+          accepted:
+            - {
+                answer: { rollen: [ablativsubjekt, partizip, subjekt, akkobjekt, praedikat], zeit: vorzeitig },
+                seed: 1,
+              }
+            - {
+                answer: { rollen: [partizip, ablativsubjekt, subjekt, adverbiale, praedikat], zeit: gleichzeitig },
+                seed: 2,
+              }
+          rejected:
+            - { answer: { rollen: [adverbiale, partizip, subjekt, akkobjekt, praedikat], zeit: vorzeitig }, seed: 1 }
+            - {
+                answer: { rollen: [partizip, ablativsubjekt, subjekt, adverbiale, praedikat], zeit: vorzeitig },
+                seed: 2,
+              }
+      - type: language-task
+        id: aa-endung
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die lateinische Form, die zum deutschen Satz passt.
+        items:
+          - source: "Während der Junge schläft, bereitet das Mädchen das Essen vor."
+            target: "Puerō [dormiente] puella cibum parat."
+            distractors: [[dormiēns, dormientem]]
+            mistakes:
+              - answer: dormiēns
+                message: "dormiēns hinge an puella. In welchem Kasus steht puerō?"
+              - answer: dormientem
+                message: "dormientem hinge an cibum. In welchem Kasus steht puerō?"
+          - source: "Nachdem das Mädchen gerufen worden ist, kommt der Wächter."
+            target: "[Puellā] vocātā custōs venit."
+            distractors: [[Puella, Puellam]]
+            mistakes:
+              - answer: Puella
+                message: "Dann hätte der Satz zwei Subjekte. Welcher Kasus passt zu vocātā?"
+              - answer: Puellam
+                message: "Puellam passt nicht zu vocātā. Welchen Kasus hat das Partizip?"
+          - source: "Nachdem die Briefe geschickt worden waren, lobte der Herr den Sklaven."
+            target: "Epistulīs [missīs] dominus servum laudāvit."
+            distractors: [[missum, missās]]
+            mistakes:
+              - answer: missum
+                message: "Dann wäre der Sklave geschickt worden. Was ist geschickt worden?"
+              - answer: missās
+                message: "missās ist Akkusativ. Welchen Kasus hat epistulīs?"
+      - type: single-choice
+        id: aa-sinn
+        text: "Aulus schreibt: Der Elefant tobt, alle laufen weg. Aber: „Elephantō territō custōs nōn fugit.“ Welche Übersetzung passt am besten zum Zusammenhang?"
+        options:
+          - text: Weil der Elefant erschreckt worden ist, flieht der Wächter nicht.
+            correct: false
+            info: "Ein erschreckter Elefant ist eher ein Grund zu fliehen. Was zeigt einen Gegensatz?"
+          - text: Während der Elefant erschreckt wird, flieht der Wächter nicht.
+            correct: false
+            info: "territō ist ein PPP, also vorzeitig. Passt „während“ dazu?"
+          - text: Obwohl der Elefant erschreckt worden ist, flieht der Wächter nicht.
+            correct: true
+            info: "Alle fliehen, der Wächter nicht: ein Gegengrund."
+          - text: Nachdem der Elefant erschreckt worden ist, flieht der Wächter nicht.
+            correct: false
+            info: "Die Zeit stimmt, aber das „Aber“ geht verloren. Was zeigt einen Gegensatz?"
+        explanation: "Der Zusammenhang zeigt einen Gegensatz: „obwohl“."
+      - type: language-task
+        id: aa-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Servō līberātō dominus amīcōs vocāvit.
+            source: "(Nachdem|Als|Weil|Da) (der|ein) (Sklave|Diener) befreit worden war, rief der Herr (die|seine) Freunde."
+            accepted:
+              - "Der Herr rief die Freunde, nachdem der Sklave befreit worden war."
+              - "Der Herr rief seine Freunde, nachdem der Sklave befreit worden war."
+              - "Der Herr rief die Freunde, nachdem der Diener befreit worden war."
+              - "Der Herr rief die Freunde, weil der Sklave befreit worden war."
+              - "Nachdem der Sklave befreit worden war, hat der Herr die Freunde gerufen."
+              - "Nachdem der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Nach der Befreiung des Sklaven rief der Herr die Freunde."
+              - "Nach der Befreiung des Sklaven rief der Herr seine Freunde."
+              - "Nach der Befreiung des Dieners rief der Herr die Freunde."
+              - "Wegen der Befreiung des Sklaven rief der Herr die Freunde."
+              - "Der Sklave war befreit worden, und der Herr rief die Freunde."
+              - "Der Sklave war befreit worden, und dann rief der Herr die Freunde."
+              - "Der Sklave war befreit worden, und deshalb rief der Herr die Freunde."
+            examples:
+              accepted:
+                [
+                  "Als der Diener befreit worden war, rief der Herr seine Freunde.",
+                  "nach der Befreiung des Sklaven rief der Herr die Freunde",
+                  "Der Sklave war befreit worden und der Herr rief die Freunde.",
+                ]
+            mistakes:
+              - answer: "Nachdem der Sklave befreit hatte, rief der Herr die Freunde."
+                message: "Das PPP ist passiv. Wie heißt das mit „worden“?"
+              - answer: "Nachdem der Sklave befreit worden ist, rief der Herr die Freunde."
+                message: "Im Alltag hört man das oft. Der Kern vocāvit ist Vergangenheit: Wie heißt „vorher“ dann?"
+              - answer: "Während der Sklave befreit wurde, rief der Herr die Freunde."
+                message: "Das PPP ist vorzeitig. Welche Subjunktion zeigt „vorher“?"
+              - answer: "Der Herr rief die befreiten Freunde."
+                message: "līberātō passt zu servō, nicht zu amīcōs. Wer ist befreit worden?"
+              - answer: "Nachdem der Herr den Sklaven befreit hatte, rief er die Freunde."
+                message: "Der Satz sagt nicht, wer ihn befreit hat. Was ist mit dem Sklaven geschehen?"
+          - target: Puerīs clāmantibus elephantus ad stabulum currit.
+            source: "(Während|Weil|Da) die (Jungen|Knaben) (schreien|rufen), (läuft|rennt) der Elefant zum Stall."
+            accepted:
+              - "Der Elefant läuft zum Stall, während die Jungen schreien."
+              - "Der Elefant läuft zum Stall, weil die Jungen schreien."
+              - "Der Elefant rennt zum Stall, während die Jungen schreien."
+              - "Der Elefant läuft zum Stall, während die Jungen rufen."
+              - "Beim Geschrei der Jungen läuft der Elefant zum Stall."
+              - "Bei dem Geschrei der Jungen läuft der Elefant zum Stall."
+              - "Wegen des Geschreis der Jungen läuft der Elefant zum Stall."
+              - "Wegen des Geschreis der Jungen rennt der Elefant zum Stall."
+              - "Beim Geschrei der Jungen rennt der Elefant zum Stall."
+              - "Die Jungen schreien, und der Elefant läuft zum Stall."
+              - "Die Jungen schreien, und deshalb läuft der Elefant zum Stall."
+              - "Die Jungen schreien, und der Elefant rennt zum Stall."
+            examples:
+              accepted:
+                [
+                  "Weil die Knaben rufen, rennt der Elefant zum Stall.",
+                  "wegen des Geschreis der Jungen läuft der Elefant zum Stall",
+                  "Die Jungen schreien und der Elefant läuft zum Stall.",
+                ]
+            mistakes:
+              - answer: "Nachdem die Jungen geschrien haben, läuft der Elefant zum Stall."
+                message: "Das PPA ist gleichzeitig. Welche Subjunktion zeigt das?"
+              - answer: "Der schreiende Elefant läuft zum Stall."
+                message: "clāmantibus passt zu puerīs, nicht zu elephantus. Wer schreit?"
+              - answer: "Die Jungen, die schreien, laufen zum Stall."
+                message: "puerīs steht im Ablativ. Wer läuft zum Stall?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt erkennst du einen Ablativus absolutus und übersetzt ihn passend. Im nächsten Brief schreibt Aulus von
+          einem Baustein im Ablativ, in dem gar kein Partizip steht.

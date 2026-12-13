@@ -11,7 +11,7 @@ blocks:
         text: |
           **Adjektive der 3. Deklination:** Ich kann ein-, zwei- und dreiendige Adjektive der 3. Deklination bilden und
           bestimmen. Auf den nächsten Seiten brauchst du die einendigen wie *ingēns, ingentis* („riesig“): Im
-          Nominativ Singular haben sie für alle drei Genera eine Form, ab dem Genitiv steht *-nt-* vor der Endung.
+          Nominativ Singular haben sie für alle drei Geschlechter (Genera) eine Form, ab dem Genitiv steht *-nt-* vor der Endung.
       - type: table
         caption: Das Adjektiv ingēns, ingentis
         header: [Kasus, Form (männlich und weiblich; sächlich)]
@@ -52,13 +52,13 @@ blocks:
         options:
           - text: Nominativ Singular, gehört zu custōs
             correct: false
-            info: "-em ist keine Endung des Nominativ Singular. Mit welchem Wort stimmt ingentem in Kasus, Numerus und Genus überein?"
+            info: "-em ist keine Endung des Nominativ Singular. Mit welchem Wort stimmt ingentem in Fall, Zahl und Geschlecht (Kasus, Numerus, Genus) überein?"
           - text: Genitiv Plural, gehört zu custōs
             correct: false
             info: "Der Genitiv Plural endet auf -ium. Welche Endung hat ingentem?"
           - text: Akkusativ Singular männlich, gehört zu elephantum
             correct: true
-            info: "elephantum und ingentem stimmen in Kasus, Numerus und Genus überein, auch wenn die Endungen verschieden aussehen."
+            info: "elephantum und ingentem stimmen in Fall, Zahl und Geschlecht (Kasus, Numerus, Genus) überein, auch wenn die Endungen verschieden aussehen."
         explanation: "ingentem ist Akkusativ Singular wie elephantum: Der Wächter führt den riesigen Elefanten."
       - type: single-choice
         id: rec3-praesens

@@ -189,13 +189,14 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 - [x] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
 - [x] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)
 - [x] Slice partizip-uebersetzen: Seite ppp-pc/partizip-uebersetzen mit Übersetzungsfächer (selbst)
-- [ ] Kap. 3 (Wiederholung, partizip-praesens, pc-gleichzeitig): Sub-Agent A in eigenem Worktree, Kapitelordner src/ppa/ allein; ich ergänze app.yaml und rollen.yaml
-- [ ] Kap. 4 (Wiederholung, ablativus-absolutus, nominaler-ablativus-absolutus): Sub-Agent B in eigenem Worktree, Kapitelordner src/abl-abs/ allein; nach Kap. 3 gemergt
+- [x] Kap. 3 (Wiederholung, partizip-praesens, pc-gleichzeitig): Sub-Agent A in eigenem Worktree, Kapitelordner src/ppa/ allein; ich ergänze app.yaml und rollen.yaml
+- [x] Kap. 4 (Wiederholung, ablativus-absolutus, nominaler-ablativus-absolutus): Sub-Agent B in eigenem Worktree, Kapitelordner src/abl-abs/ allein; nach Kap. 3 gemergt
 <!-- tasks: slices (8 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+      Creator: Ja, die übrigen Seiten und Kap. 3–4 dürfen diesem Muster folgen. Zwei Korrekturen überall: PPP-Merke ‚Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können.‘ und alle ‚nur/immer/alle‘ prüfen; Sinnrichtung im PC-Kasten offen halten. Abgeschnittenen Dropdown in Funde an Tooling. Ein Prüfer über alle Seiten am Ende.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 

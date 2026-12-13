@@ -129,7 +129,7 @@ const legende = computed(() => {
   // the frame of a block that is no AcI carries the block's own name, e.g. "Partizip – ein Satz im Satz"
   return props.rollen
     .filter((x) => ids.has(x.id))
-    .map((x) => (x.id === "aci" && props.baustein ? { ...x, name: props.texte.aci } : x));
+    .map((x) => (x.id === "aci" && props.baustein ? { ...x, name: `${props.texte.aci} (Rahmen im Satz)` } : x));
 });
 const status = computed(() => `${fuellen(props.texte.schritt, n.value + 1, m)}: ${props.schritte[n.value] ?? ""}`);
 
@@ -201,6 +201,11 @@ function vorn(): void {
       <span v-for="x in legende" :key="x.id" class="sb-legende-eintrag">
         <RollenWort text="Abc" :farbe="x.farbe" :linie="x.linie" /> {{ x.name }}
       </span>
+      <span v-if="baustein && s.bausteine" class="sb-legende-eintrag">
+        <span class="sb-mini" :class="`sb-mini-${f(dockRolle)}`" aria-hidden="true"></span>
+        {{ texte.aci }}: der ganze Baustein, gestrichelt in der Farbe von „{{ r(dockRolle)?.name }}“
+      </span>
+      <span v-if="baustein?.bezugText && s.bausteine" class="sb-legende-eintrag">▲ zeigt das Bezugswort (KNG)</span>
     </p>
 
     <div class="sb-steuerung">
@@ -342,6 +347,23 @@ function vorn(): void {
   gap: 0.25rem 0.9rem;
   font-size: 0.9rem;
   color: var(--page-muted);
+}
+.sb-mini {
+  display: inline-block;
+  width: 1.6em;
+  height: 0.9em;
+  border: 2px dashed var(--sb-grau);
+  border-radius: 3px;
+  vertical-align: middle;
+}
+.sb-mini-orange {
+  border-color: var(--sb-orange);
+}
+.sb-mini-gruen {
+  border-color: var(--sb-gruen);
+}
+.sb-mini-violett {
+  border-color: var(--sb-violett);
 }
 .sb-legende-eintrag {
   color: var(--page-text);

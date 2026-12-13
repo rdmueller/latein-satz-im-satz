@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-„Satz im Satz: der AcI“ (lernapps/apps#534; der Titel wächst mit den Inkrementen zu „Satz im Satz: AcI, Partizipien und nd-Formen“). Einheiten-App `subject: latein`
+„Satz im Satz: AcI und Partizipien“ (lernapps/apps#534; Titel ab Inkrement 7-8, wächst mit 9-10 zu „Satz im Satz: AcI, Partizipien und nd-Formen“). Einheiten-App `subject: latein`
 (Karte `explainerFocus: competency`), kein `strand`. Erste Version: nur Kapitel 1 „Der AcI“ (Richtstufe 5-6).
 Kapitel 2–4 (7-8) und 5–6 (9-10) folgen als Inkremente `increment/7-8` und `increment/9-10`.
 
@@ -32,6 +32,25 @@ Kapitel `aci` „Der AcI“ (`src/aci/`):
 | `aci/vorher-geschehen.yaml` | `aci-vorzeitig` | Ich kann einen AcI mit Infinitiv Perfekt erkennen und die Vorzeitigkeit richtig übersetzen. |
 | `aci/gestern-gemeldet.yaml` | `aci-vorzeitig` | (wie oben; Schwerpunkt Kern in der Vergangenheit) |
 | `aci/sich-im-aci.yaml` | `reflexiv-im-aci` | Ich kann erklären, auf wen sich se oder suus in einem AcI bezieht (indirekt reflexiv). |
+
+Kapitel `ppp-pc` „Das Partizip Perfekt Passiv“ (`src/ppp-pc/`, Richtstufe 7-8, Inkrement 7-8):
+
+| Datei | Kompetenz | Übungen |
+|---|---|---|
+| `ppp-pc/das-brauchst-du.yaml` | recap: stammformen, adjektive-a-o-deklination, kng-kongruenz, attribut, adverbialsaetze-indikativ | `rec2-kng`, `rec2-stammform` |
+| `ppp-pc/ppp.yaml` | `ppp` | `ppp-einstieg`, `ppp-erkennen`, `ppp-zuordnen`, `ppp-kng` (choice), `ppp-wahr`, `ppp-bilden` (write) |
+| `ppp-pc/participium-coniunctum.yaml` | `participium-coniunctum` | `pc-einstieg`, `pc-bezug`, `pc-rollen` (SatzRollen mit `partizip`), `pc-kng` (choice, lateinische Form), `pc-zuordnen`, `pc-uebersetzen` |
+
+Geschichte ab Kap. 2 (Creator): ein Jahr später; Aulus (13) begleitet den Wächter, der den Elefanten auf eine Reise
+bringt, und schreibt Flavia (12) Briefe auf Wachstafeln, ein Brief je Seite. Ort und Ziel bleiben neutral; nichts
+gegen Kap. 1, keine erfundenen Details zu Spielen oder Städten. custōs heißt weiter „Wächter“.
+
+Partizip-Regeln: Das PPP kommt von der vierten Stammform, Endungen wie bonus; passiv und vorzeitig (nie „immer“:
+Deponentien und zeitlose PPP kommen später). Nur Verben mit Akkusativobjekt bilden ein PPP (kein PPP aus currere).
+Kern Präsens + PPP → „nachdem … worden ist“ oder „… wurde“; Kern Vergangenheit → „nachdem … worden war“. Akzeptiert:
+wörtlich, Relativsatz, nachdem/weil/da, Beiordnung. Partizip und Bezugswort in Übungen auch getrennt stellen, damit
+KNG und nicht die Stellung entscheidet. In SatzRollen heißt die Rolle „Partizip (Kern eines Bausteins)“; die
+Aufgabe sagt das.
 
 Je zwei Seiten für `aci-gleichzeitig` und `aci-vorzeitig`: Erkennen/dass-Satz und zwei Akkusative sind getrennte
 Prüfaussagen, ebenso Vorzeitigkeit und das deutsche Tempus nach einem Kern in der Vergangenheit.
@@ -170,7 +189,9 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   terruī; timēre, timeō, timuī; ambulāre; intrāre; via; forum; vir, virī; amīcus; amīca; herī; stabulum; nunc; iam;
   cibus; parāre; fugere, fugiō, fūgī; currere, currō, cucurrī; saepe; ibi; subitō; tuba; canere; lavāre, lavō, lāvī;
   magnus; fessus; laetus; timidus; accūsātīvus; īnfīnītīvus; adesse, adsum; Iūlia; epistula; laudāre; nauta; tum; vocāre,
-  vocō, vocāvī; suus; is (eum, eam, eius); herī (Wiktionary: herī̆, hier herī).
+  vocō, vocāvī; suus; is (eum, eam, eius); herī (Wiktionary: herī̆, hier herī); Kap. 2: vinciō, vīnxī, vīnctum; moneō,
+  monuī, monitum; capiō, cēpī, captum; mittō, mīsī, missum; dūcō; līberō; currō, cucurrī, cursum; custōdiō; servō;
+  spectō; dominus; servus; agricola; bonus; legō, lēgī, lēctum.
 
 ## Adding a chapter or round
 

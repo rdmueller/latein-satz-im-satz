@@ -21,14 +21,14 @@ blocks:
         options:
           - text: Er hat jemanden gefesselt.
             correct: false
-            info: "Dann wäre der Elefant der, der etwas tut. vīnctum hat die Endung der vierten Stammform. Tut der Elefant etwas, oder geschieht ihm etwas?"
+            info: "Dann täte der Elefant etwas. vīnctum kommt von der vierten Stammform. Tut er etwas, oder geschieht ihm etwas?"
           - text: Er ist gefesselt worden.
             correct: true
             info: "vīnctum kommt von der vierten Stammform: Mit dem Elefanten ist etwas geschehen."
           - text: Er fesselt gerade jemanden.
             correct: false
-            info: "Für „gerade“ wäre die Handlung gleichzeitig, und der Elefant täte etwas. Was zeigt die vierte Stammform?"
-        explanation: "Der Wächter führt den gefesselten Elefanten. vīnctum sagt: Dem Elefanten ist das Fesseln vorher geschehen."
+            info: "„Gerade“ hieße gleichzeitig, und der Elefant täte etwas. Was zeigt die vierte Stammform?"
+        explanation: "Der Wächter führt den gefesselten Elefanten. vīnctum sagt: Der Elefant ist vorher gefesselt worden."
   - type: section
     id: erklaerung
     title: Halb Verb, halb Adjektiv
@@ -44,10 +44,10 @@ blocks:
         rows:
           - ["kommt von vincīre (vierte Stammform vīnctum)", "Endungen wie bonus, -a, -um"]
           - [
-              "Passiv: mit dem Bezugswort geschieht etwas",
-              "richtet sich in Kasus, Numerus und Genus nach seinem Bezugswort",
+              "Passiv: mit dem Bezugswort ist etwas geschehen",
+              "richtet sich in Kasus, Numerus und Genus nach seinem Bezugswort, z. B. elephantum vīnctum (Akk. Sg. m.), puellae vocātae (z. B. Nom. Pl. f.)",
             ]
-          - ["vorzeitig: es ist vorher geschehen", "elephantum vīnctum (Akk. Sg. m.), puellae vīnctae (Nom. Pl. f.)"]
+          - ["vorzeitig: es ist vorher geschehen", "dekliniert wie bonus, bona, bonum"]
           - ["Übersetzung: „gefesselt (worden)“", "Übersetzung wie ein Adjektiv: „der gefesselte Elefant“"]
       - type: table
         caption: Von der vierten Stammform zum PPP
@@ -64,13 +64,13 @@ blocks:
             text: |
               Das PPP erkennst du an der vierten Stammform mit einer Endung von bonus, -a, -um. Es ist passiv („…
               worden“): Mit seinem Bezugswort ist etwas geschehen. „Der gelobte Junge“ hat nicht gelobt, er ist
-              gelobt worden.
+              gelobt worden. Ein PPP bilden nur Verben, die ein Akkusativobjekt haben können.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k, v wie w (*vocātus* wie „wokatus“). Die vierte Stammform steht immer am Ende."
+        text: "Aussprache: c wie k, v wie w (*vocātus* wie „wokatus“). Die vierte Stammform steht am Ende."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -122,7 +122,7 @@ blocks:
           - text: līberat
             correct: false
             info: "līberat hat die Personalendung -t: Das ist das Präsens (er befreit). Welche Form hat eine Endung wie bonus?"
-        explanation: "līberātī ist ein PPP im Nominativ Plural männlich: die befreiten …"
+        explanation: "līberātī ist ein PPP, z. B. im Nominativ Plural männlich: die befreiten …"
       - type: matching
         id: ppp-zuordnen
         text: Ordne jedem PPP seine Bedeutung zu.
@@ -144,6 +144,8 @@ blocks:
             mistakes:
               - answer: līberāta
                 message: "Das PPP richtet sich im Genus nach seinem Bezugswort. Welches Genus hat servus?"
+              - answer: līberātum
+                message: "līberātum wäre Akkusativ oder sächlich. In welchem Kasus und Genus steht servus?"
           - source: "die geschickten Briefe (Akkusativ)"
             target: "epistulās [missās]"
             distractors: [[missōs, missam]]
@@ -158,6 +160,8 @@ blocks:
             mistakes:
               - answer: territō
                 message: "Das PPP richtet sich im Genus nach seinem Bezugswort. Welches Genus hat puella?"
+              - answer: territa
+                message: "territa wäre Nominativ oder Ablativ. In welchem Kasus steht puellae hier?"
       - type: true-false
         id: ppp-wahr
         text: "„servus vocātus“ heißt „der Sklave, der gerufen hat“."
@@ -167,7 +171,7 @@ blocks:
       - type: language-task
         id: ppp-bilden
         languages: { source: de, target: la }
-        task: "Bilde das PPP, das zum Bezugswort passt. Längenstriche musst du nicht schreiben."
+        task: "Schreib das Bezugswort und das passende PPP auf Latein. Längenstriche musst du nicht schreiben."
         form: { accents: ok, case: hint }
         items:
           - source: "das gerufene Mädchen (Akkusativ; vocāre, vocātum)"
@@ -179,7 +183,7 @@ blocks:
             target: "servōs vīsōs"
             mistakes:
               - answer: servos visus
-                message: "Das PPP richtet sich im Kasus nach seinem Bezugswort. In welchem Kasus steht servōs?"
+                message: "Das PPP richtet sich in Kasus und Numerus nach seinem Bezugswort. In welchem Kasus und Numerus steht servōs?"
               - answer: servos vidisse
                 message: "vīdisse ist ein Infinitiv. Das PPP kommt von der vierten Stammform vīsum. Wie heißt es mit der Endung von bonōs?"
   - type: section

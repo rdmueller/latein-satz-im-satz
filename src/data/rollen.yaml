@@ -62,7 +62,7 @@
   farbe: violett
   linie: gewellt
 - id: partizip
-  name: Partizip
+  name: Partizip (Kern eines Bausteins)
   kurz: Kern des Partizips
   frage: Was geschieht mit ihm, was tut er?
   farbe: magenta

@@ -197,7 +197,7 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
       finds, then ask the creator whether the others may follow it, and wait.
       Creator: Ja, die übrigen Seiten und Kap. 3–4 dürfen diesem Muster folgen. Zwei Korrekturen überall: PPP-Merke ‚Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können.‘ und alle ‚nur/immer/alle‘ prüfen; Sinnrichtung im PC-Kasten offen halten. Abgeschnittenen Dropdown in Funde an Tooling. Ein Prüfer über alle Seiten am Ende.
 - [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit

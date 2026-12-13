@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "aci/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/infinitiv-praesens",
+        "latein/infinitiv-perfekt",
+        "latein/objekte",
+        "latein/reflexivpronomen"
+      ]
+    },
+    {
+      "path": "aci/satz-im-satz/",
+      "title": "Ein Satz im Satz",
+      "competencies": [
+        "aci-gleichzeitig"
+      ]
+    },
+    {
+      "path": "aci/wer-tut-was/",
+      "title": "Wer tut was im AcI?",
+      "competencies": [
+        "aci-gleichzeitig"
+      ]
+    },
+    {
+      "path": "aci/vorher-geschehen/",
+      "title": "Schon vorher geschehen",
+      "competencies": [
+        "aci-vorzeitig"
+      ]
+    },
+    {
+      "path": "aci/gestern-gemeldet/",
+      "title": "Gestern gemeldet",
+      "competencies": [
+        "aci-vorzeitig"
+      ]
+    },
+    {
+      "path": "aci/sich-im-aci/",
+      "title": "Er selbst oder ein anderer?",
+      "competencies": [
+        "reflexiv-im-aci"
+      ]
+    },
+    {
+      "path": "ppp-pc/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/stammformen",
+        "latein/adjektive-a-o-deklination",
+        "latein/kng-kongruenz",
+        "latein/attribut",
+        "latein/adverbialsaetze-indikativ"
+      ]
+    },
+    {
+      "path": "ppp-pc/ppp/",
+      "title": "Ein Doppelwesen",
+      "competencies": [
+        "ppp"
+      ]
+    },
+    {
+      "path": "ppp-pc/participium-coniunctum/",
+      "title": "Ein Partizip mit Bezugswort",
+      "competencies": [
+        "participium-coniunctum"
+      ]
+    },
+    {
+      "path": "ppp-pc/attributives-partizip/",
+      "title": "Ein Partizip als Attribut",
+      "competencies": [
+        "attributives-partizip"
+      ]
+    },
+    {
+      "path": "ppp-pc/partizip-uebersetzen/",
+      "title": "Der Übersetzungsfächer",
+      "competencies": [
+        "partizip-uebersetzen"
+      ]
+    },
+    {
+      "path": "ppa/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/adjektive-dritte-deklination",
+        "latein/praesens-konsonantische-und-i-konjugation"
+      ]
+    },
+    {
+      "path": "ppa/partizip-praesens/",
+      "title": "Das zweite Doppelwesen",
+      "competencies": [
+        "partizip-praesens"
+      ]
+    },
+    {
+      "path": "ppa/pc-gleichzeitig/",
+      "title": "Zur selben Zeit",
+      "competencies": [
+        "pc-gleichzeitig"
+      ]
+    },
+    {
+      "path": "abl-abs/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "latein/ablativ-funktionen"
+    },
+    {
+      "path": "abl-abs/ablativus-absolutus/",
+      "title": "Ein losgelöster Baustein",
+      "competencies": [
+        "ablativus-absolutus"
+      ]
+    },
+    {
+      "path": "abl-abs/nominaler-ablativus-absolutus/",
+      "title": "Ein Baustein ohne Partizip",
+      "competencies": [
+        "nominaler-ablativus-absolutus"
+      ]
+    }
+  ]
+}

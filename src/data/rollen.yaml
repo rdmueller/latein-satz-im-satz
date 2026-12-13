@@ -73,3 +73,9 @@
   frage: Wer oder was tut es, oder mit wem geschieht es?
   farbe: blau
   linie: einfach
+- id: praedikatsnomen
+  name: Prädikatsnomen
+  kurz: Prädikatsnomen
+  frage: Was oder wie ist es?
+  farbe: rot
+  linie: gestrichelt

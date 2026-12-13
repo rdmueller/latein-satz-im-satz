@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Partizip Präsens Aktiv
-summary: "Das PPA wie vocāns, vocantis bilden und erkennen, das Participium coniunctum mit PPA bestimmen und als gleichzeitig übersetzen."
-pages: [das-brauchst-du]
+summary: "Das Partizip Präsens Aktiv (PPA) wie vocāns, vocantis bilden und erkennen, das verbundene Partizip (Participium coniunctum) mit PPA bestimmen und als gleichzeitig übersetzen."
+pages: [das-brauchst-du, partizip-praesens]

@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -198,7 +198,7 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
       Creator: Ja, die übrigen Seiten und Kap. 3–4 dürfen diesem Muster folgen. Zwei Korrekturen überall: PPP-Merke ‚Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können.‘ und alle ‚nur/immer/alle‘ prüfen; Sinnrichtung im PC-Kasten offen halten. Abgeschnittenen Dropdown in Funde an Tooling. Ein Prüfer über alle Seiten am Ende.
 - [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -209,7 +209,7 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] (skipped: Übungs-Ids unverändert; geänderte Übungen (aa-rollen, naa-rollen, pcg-zuordnen) bleiben ohne Seite verständlich, Build prüft die Selbsteinschätzung) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.

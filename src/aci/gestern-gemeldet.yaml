@@ -65,11 +65,17 @@ blocks:
           Heute liegt rechts davon.
       - type: table
         caption: Kern in der Vergangenheit
-        header: [AcI, deutsches Tempus]
+        header: [Akkusativ mit Infinitiv (AcI), so übersetzt du]
         rows:
-          - [gleichzeitig (dormīre), "Präteritum: schlief; wie in einer Nachricht: schlafe"]
-          - [vorzeitig (dormīvisse), "Plusquamperfekt: geschlafen hatte; wie in einer Nachricht: geschlafen habe"]
-          - ["wie in einer Nachricht, Mehrzahl", "sie hätten geschlafen (denn „sie haben“ klingt wie das Präsens)"]
+          - [gleichzeitig (dormīre), "Präteritum: dass er schlief"]
+          - [vorzeitig (dormīvisse), "Plusquamperfekt: dass er geschlafen hatte"]
+      - type: note
+        title: Auch richtig
+        blocks:
+          - type: text
+            text: |
+              Wie in einer Nachricht (Konjunktiv der indirekten Rede): „dass er schlafe“, „dass er geschlafen habe“; in
+              der Mehrzahl „dass sie geschlafen hätten“, weil „sie haben“ wie das Präsens klingt.
       - type: note
         title: Merke
         blocks:
@@ -135,7 +141,7 @@ blocks:
               - answer: timēre
                 message: "„Angst gehabt hatte“ liegt vor dem Glauben. Welche Infinitiv-Endung zeigt vorzeitig?"
               - answer: timuit
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
           - source: "Flavia hörte, dass die Jungen riefen."
             target: "Flāvia audīvit puerōs [clāmāre]."
             distractors: [[clāmāvisse, clāmābant]]
@@ -143,7 +149,7 @@ blocks:
               - answer: clāmāvisse
                 message: "Das Rufen geschah, während Flavia hörte. Welche Infinitiv-Endung zeigt gleichzeitig?"
               - answer: clāmābant
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
           - source: "Der Mann erzählte, dass der Wächter den Stall betreten hatte."
             target: "Vir narrāvit custōdem stabulum [intrāvisse]."
             distractors: [[intrāre, intrāverat]]
@@ -151,7 +157,7 @@ blocks:
               - answer: intrāre
                 message: "„betreten hatte“ liegt vor dem Erzählen. Welche Infinitiv-Endung zeigt vorzeitig?"
               - answer: intrāverat
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
       - type: single-choice
         id: gg-tempus
         text: "„Custōs nūntiāvit virum clāmāre.“ Welche Übersetzung passt?"
@@ -164,7 +170,7 @@ blocks:
             info: "Das wäre vorzeitig, also clāmāvisse. Welche Endung hat der Infinitiv hier?"
           - text: "Der Wächter meldete, dass der Mann schrie."
             correct: true
-            info: "Kern in der Vergangenheit und AcI gleichzeitig: Präteritum."
+            info: "Kern in der Vergangenheit und Akkusativ mit Infinitiv (AcI) gleichzeitig: Präteritum."
           - text: "Der Wächter meldet, dass der Mann schreit."
             correct: false
             info: "nūntiāvit ist Perfekt, nicht Präsens. In welcher Zeit steht der Kern?"
@@ -208,15 +214,15 @@ blocks:
               deutsch: Der Mann erzählte, dass der Junge Essen getragen hatte.
           aufgabe: Gib jedem Wort seine Rolle im Satz und bestimme das Zeitverhältnis.
           gruppe: Rolle von {w}
-          zeitFrage: "Zeitverhältnis des AcI:"
+          zeitFrage: "Zeitverhältnis des Akkusativs mit Infinitiv (AcI):"
           gleichzeitig: gleichzeitig
           vorzeitig: vorzeitig
           meldungen:
-            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
-            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            vertauscht: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im Akkusativ mit Infinitiv (AcI) etwas?"
             akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
-            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des Akkusativs mit Infinitiv (AcI). Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Rollen stimmen. Das Zeitverhältnis zeigt nur der Infinitiv, nicht der Kern: Infinitiv Präsens gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
             sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"

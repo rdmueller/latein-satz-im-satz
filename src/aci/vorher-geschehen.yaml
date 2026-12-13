@@ -64,13 +64,13 @@ blocks:
           (vorzeitig). Der Bereich „nachher“ ist leer.
       - type: definition
         term: Zeitverhältnis
-        explanation: "Wann die Handlung im AcI geschieht, gemessen am Kern: gleichzeitig oder vorzeitig."
+        explanation: "Wann die Handlung im Akkusativ mit Infinitiv (AcI) geschieht, gemessen am Kern: gleichzeitig oder vorzeitig."
       - type: definition
         term: gleichzeitig
-        explanation: "Die Handlung im AcI geschieht zur selben Zeit wie der Kern. Im AcI steht der Infinitiv Präsens (dormīre)."
+        explanation: "Die Handlung im Akkusativ mit Infinitiv (AcI) geschieht zur selben Zeit wie der Kern. Im AcI steht der Infinitiv Präsens (dormīre)."
       - type: definition
         term: vorzeitig
-        explanation: "Die Handlung im AcI geschieht vor dem Kern. Im AcI steht der Infinitiv Perfekt (dormīvisse)."
+        explanation: "Die Handlung im Akkusativ mit Infinitiv (AcI) geschieht vor dem Kern. Im AcI steht der Infinitiv Perfekt (dormīvisse)."
       - type: vue-component
         component: SatzBild
         props:
@@ -115,7 +115,7 @@ blocks:
             text: |
               Schau auf den Infinitiv: Infinitiv Präsens (meist auf -re, auch esse, posse, adesse) heißt gleichzeitig,
               -isse heißt vorzeitig. Ein Infinitiv
-              Perfekt hat immer den Perfektstamm und -isse: *monu-isse*, *fu-isse*.
+              Perfekt Aktiv hat den Perfektstamm und -isse: *monu-isse*, *fu-isse*.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -202,15 +202,15 @@ blocks:
               deutsch: Der Mann meldet, dass die Jungen Angst gehabt haben.
           aufgabe: Gib jedem Wort seine Rolle im Satz und bestimme das Zeitverhältnis.
           gruppe: Rolle von {w}
-          zeitFrage: "Zeitverhältnis des AcI:"
+          zeitFrage: "Zeitverhältnis des Akkusativs mit Infinitiv (AcI):"
           gleichzeitig: gleichzeitig
           vorzeitig: vorzeitig
           meldungen:
-            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
-            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            vertauscht: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im Akkusativ mit Infinitiv (AcI) etwas?"
             akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
-            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des Akkusativs mit Infinitiv (AcI). Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Rollen stimmen. Infinitiv Präsens heißt gleichzeitig, -isse vorzeitig. Welcher Infinitiv steht hier?"
             sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
@@ -255,7 +255,7 @@ blocks:
               - answer: intrāre
                 message: "„betreten haben“ liegt vor der Meldung. Welche Infinitiv-Endung zeigt vorzeitig?"
               - answer: intrāvērunt
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
           - source: "Das Mädchen glaubt, dass der Mann schläft."
             target: "Puella putat virum [dormīre]."
             distractors: [[dormīvisse, dormit]]
@@ -263,7 +263,7 @@ blocks:
               - answer: dormīvisse
                 message: "„schläft“ geschieht zur selben Zeit wie „glaubt“. Welche Infinitiv-Endung zeigt gleichzeitig?"
               - answer: dormit
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Präsens?"
           - source: "Aulus weiß, dass der Junge Angst gehabt hat."
             target: "Aulus scit puerum [timuisse]."
             distractors: [[timēre, timuit]]
@@ -271,10 +271,10 @@ blocks:
               - answer: timēre
                 message: "„Angst gehabt hat“ liegt vorher. Welche Infinitiv-Endung zeigt vorzeitig?"
               - answer: timuit
-                message: "Im AcI steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
+                message: "Im Akkusativ mit Infinitiv (AcI) steht ein Infinitiv, keine Form mit Personalendung. Welche Form ist der Infinitiv Perfekt?"
       - type: multiple-choice
         id: vg-vorzeitig
-        text: In welchen Sätzen geschieht die Handlung im AcI vor dem Kern?
+        text: In welchen Sätzen geschieht die Handlung im Akkusativ mit Infinitiv (AcI) vor dem Kern?
         options:
           - text: Vir scit puerōs clāmāvisse.
             correct: true
@@ -288,7 +288,7 @@ blocks:
           - text: Aulus audit custōdem vocāre.
             correct: false
             info: "vocāre endet auf -re. Welches Zeitverhältnis zeigt der Infinitiv Präsens?"
-        explanation: "Vorzeitig ist ein AcI mit Infinitiv Perfekt: Perfektstamm und -isse."
+        explanation: "Vorzeitig ist ein Akkusativ mit Infinitiv (AcI) mit Infinitiv Perfekt: Perfektstamm und -isse."
       - type: language-task
         id: vg-uebersetzen
         languages: { source: de, target: la }
@@ -320,7 +320,7 @@ blocks:
               - answer: "Flavia glaubt, dass der Mann Obst trägt."
                 message: "portāvisse ist ein Infinitiv Perfekt: Das Tragen liegt vorher. Welches Tempus passt?"
               - answer: "Flavia glaubt, dass das Obst den Mann getragen hat."
-                message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"
+                message: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas. Was kann hier tragen?"
   - type: section
     id: weiter
     title: Wie es weitergeht

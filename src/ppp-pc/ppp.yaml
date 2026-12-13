@@ -1,0 +1,202 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Doppelwesen
+description: "Das Partizip Perfekt Passiv (PPP) aus der vierten Stammform bilden und als Adjektiv der a- und o-Deklination erkennen."
+competencies: [ppp]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brief von Aulus
+    blocks:
+      - type: text
+        text: |
+          Ein Jahr ist vergangen. Aulus ist jetzt 13 und begleitet den Wächter, der den Elefanten auf eine Reise bringt.
+          Seiner Cousine Flavia (12) schreibt er Briefe auf Wachstafeln. Im ersten steht: „Custōs elephantum vīnctum
+          dūcit.“ Dabei heißt *vinciō, vincīre, vīnxī, vīnctum* „fesseln“ und *dūcit* „er führt“.
+
+          Nach dieser Seite kannst du ein Partizip wie *vīnctus* bilden und erkennen. Du brauchst dafür die vierte
+          Stammform und die Adjektive wie bonus aus der [Wiederholung](/ppp-pc/das-brauchst-du/).
+      - type: single-choice
+        id: ppp-einstieg
+        text: "„Custōs elephantum vīnctum dūcit.“ Was sagt vīnctum über den Elefanten?"
+        options:
+          - text: Er hat jemanden gefesselt.
+            correct: false
+            info: "Dann täte der Elefant etwas. Tut er etwas, oder geschieht ihm etwas?"
+          - text: Er ist gefesselt worden.
+            correct: true
+            info: "Mit dem Elefanten ist etwas geschehen: Er ist gefesselt worden."
+          - text: Er fesselt gerade jemanden.
+            correct: false
+            info: "„Gerade“ hieße gleichzeitig, und der Elefant täte etwas. Was zeigt die vierte Stammform?"
+        explanation: "Der Wächter führt den gefesselten Elefanten. vīnctum sagt: Der Elefant ist vorher gefesselt worden."
+  - type: section
+    id: erklaerung
+    title: Halb Verb, halb Adjektiv
+    blocks:
+      - type: text
+        text: |
+          *vīnctum* ist ein **Partizip Perfekt Passiv**, kurz PPP. Ein Partizip ist ein **Doppelwesen**: Es kommt von
+          einem Verb und wird dekliniert wie ein Adjektiv. Du bildest es aus der vierten Stammform: *-um* weg, die
+          Endungen von bonus, bona, bonum dran.
+      - type: definition
+        term: Partizip Perfekt Passiv (PPP)
+        explanation: "Ein Partizip aus der vierten Stammform (vīnctum → vīnctus, -a, -um): passiv und vorzeitig, dekliniert wie bonus, -a, -um."
+      - type: definition
+        term: Doppelwesen
+        explanation: "So nennt diese App das Partizip: Es kommt von einem Verb und wird wie ein Adjektiv dekliniert."
+      - type: table
+        caption: Das Doppelwesen Partizip Perfekt Passiv (PPP) am Beispiel vīnctus
+        header: [Verbseite, Adjektivseite]
+        rows:
+          - ["kommt von vincīre (vierte Stammform vīnctum)", "Endungen wie bonus, -a, -um"]
+          - [
+              "Passiv: mit dem Bezugswort ist etwas geschehen",
+              "richtet sich in Fall, Zahl und Geschlecht (KNG) nach seinem Bezugswort, z. B. elephantum vīnctum (Akk. Sg. m.), puellae vocātae (z. B. Nom. Pl. f.)",
+            ]
+          - ["vorzeitig: es ist vorher geschehen", "dekliniert wie bonus, bona, bonum"]
+          - ["Übersetzung: „gefesselt (worden)“", "Übersetzung wie ein Adjektiv: „der gefesselte Elefant“"]
+      - type: table
+        caption: Von der vierten Stammform zum PPP
+        header: [Stammformen, Partizip Perfekt Passiv (PPP)]
+        rows:
+          - ["laudō, laudāre, laudāvī, laudātum", "laudātus, -a, -um – gelobt"]
+          - ["moneō, monēre, monuī, monitum", "monitus, -a, -um – ermahnt"]
+          - ["capiō, capere, cēpī, captum", "captus, -a, -um – gefangen"]
+          - ["audiō, audīre, audīvī, audītum", "audītus, -a, -um – gehört"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Partizip Perfekt Passiv (PPP) erkennst du an der vierten Stammform mit einer Endung von bonus, -a, -um. Es ist passiv („…
+              worden“): Mit seinem Bezugswort ist etwas geschehen. „Der gelobte Junge“ hat nicht gelobt, er ist
+              gelobt worden. Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k, v wie w (*vocātus* wie „wokatus“). Die vierte Stammform steht am Ende."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: vocō
+            forms: [vocāre, vocāvī, vocātum]
+            source: rufen
+          - target: terreō
+            forms: [terrēre, terruī, territum]
+            source: erschrecken
+          - target: mittō
+            forms: [mittere, mīsī, missum]
+            source: schicken
+          - target: videō
+            forms: [vidēre, vīdī, vīsum]
+            source: sehen
+          - target: līberō
+            forms: [līberāre, līberāvī, līberātum]
+            source: befreien
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave, der Diener
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: das Mädchen
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: ppp-erkennen
+        text: Welche Form ist ein Partizip Perfekt Passiv (PPP)?
+        options:
+          - text: līberāvit
+            correct: false
+            info: "līberāvit hat die Personalendung -t: Das ist das Perfekt (er hat befreit). Welche Form kommt von der vierten Stammform?"
+          - text: līberāre
+            correct: false
+            info: "līberāre ist der Infinitiv, die zweite Stammform. Welche Form hat eine Endung wie bonus?"
+          - text: līberātī
+            correct: true
+            info: "līberāt- ist die vierte Stammform ohne -um, -ī die Endung wie bonī: befreit (worden)."
+          - text: līberat
+            correct: false
+            info: "līberat hat die Personalendung -t: Das ist das Präsens (er befreit). Welche Form hat eine Endung wie bonus?"
+        explanation: "līberātī ist ein Partizip Perfekt Passiv (PPP), z. B. im Nominativ Plural männlich: die befreiten …"
+      - type: matching
+        id: ppp-zuordnen
+        text: Ordne jedem Partizip Perfekt Passiv (PPP) seine Bedeutung zu.
+        pairs:
+          - { left: missus, right: geschickt (worden) }
+          - { left: vīsus, right: gesehen (worden) }
+          - { left: territus, right: erschreckt (worden) }
+          - { left: vocātus, right: gerufen (worden) }
+        explanation: "Die vierten Stammformen dazu: missum, vīsum, territum, vocātum."
+      - type: language-task
+        id: ppp-kng
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die Form des Partizips Perfekt Passiv (PPP), die zum Bezugswort passt.
+        items:
+          - source: "der befreite Sklave (Nominativ)"
+            target: "servus [līberātus]"
+            distractors: [[līberāta, līberātum]]
+            mistakes:
+              - answer: līberāta
+                message: "Genus wie das Bezugswort! Welches Genus hat servus?"
+              - answer: līberātum
+                message: "līberātum wäre Akkusativ oder sächlich. In welchem Kasus und Genus steht servus?"
+          - source: "die geschickten Briefe (Akkusativ)"
+            target: "epistulās [missās]"
+            distractors: [[missōs, missam]]
+            mistakes:
+              - answer: missōs
+                message: "Genus wie das Bezugswort! Welches Genus hat epistula?"
+              - answer: missam
+                message: "Numerus wie das Bezugswort! Ist epistulās Singular oder Plural?"
+          - source: "dem erschreckten Mädchen (Dativ)"
+            target: "puellae [territae]"
+            distractors: [[territō, territa]]
+            mistakes:
+              - answer: territō
+                message: "Genus wie das Bezugswort! Welches Genus hat puella?"
+              - answer: territa
+                message: "territa wäre Nominativ oder Ablativ. In welchem Kasus steht puellae hier?"
+      - type: true-false
+        id: ppp-wahr
+        text: "„servus vocātus“ heißt „der Sklave, der gerufen hat“."
+        answer: false
+        hint: Schau in der Tabelle auf die Verbseite des PPP.
+        explanation: "Das Partizip Perfekt Passiv (PPP) ist passiv: servus vocātus ist der Sklave, der gerufen worden ist."
+      - type: language-task
+        id: ppp-bilden
+        languages: { source: de, target: la }
+        task: "Schreib das Bezugswort und das passende Partizip Perfekt Passiv (PPP) auf Latein. Längenstriche musst du nicht schreiben."
+        form: { accents: ok, case: hint }
+        items:
+          - source: "das gerufene Mädchen (Akkusativ; vocāre, vocātum)"
+            target: "(puellam vocātam|vocātam puellam)"
+            mistakes:
+              - answer: puellam vocatum
+                message: "Genus wie das Bezugswort! Welches Genus hat puella?"
+          - source: "die gesehenen Sklaven (Akkusativ; vidēre, vīsum)"
+            target: "(servōs vīsōs|vīsōs servōs)"
+            mistakes:
+              - answer: servos visus
+                message: "Kasus und Numerus wie das Bezugswort! In welchem Kasus und Numerus steht servōs?"
+              - answer: servos vidisse
+                message: "vīdisse ist ein Infinitiv. Das Partizip Perfekt Passiv (PPP) kommt von der vierten Stammform vīsum. Wie heißt es mit der Endung von bonōs?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt erkennst du das Partizip Perfekt Passiv (PPP) an der vierten Stammform und seiner Endung. In Aulus' nächstem Brief steht ein
+          Partizip, das mehr sagt als ein Adjektiv: einen ganzen Satz im Satz.

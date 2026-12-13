@@ -95,3 +95,10 @@ test("describe and show state the task and the solution", () => {
   expect(d.solution).toContain("vorzeitig");
   expect(show(solution(task), task, props)).toContain("bibisse → Prädikatsinfinitiv");
 });
+
+test("the app's own messages come before the built-in ones", () => {
+  const eigene = { ...props, eigeneMeldungen: [{ soll: "praedikatsinfinitiv", ist: "praedikat", text: "E {w}" }] };
+  const task = generate(2, eigene);
+  expect(reason(task, mistakes(task)[2]!, eigene)).toBe("E bibisse");
+  expect(reason(task, mistakes(task)[1]!, eigene)).toBe("N Puella");
+});

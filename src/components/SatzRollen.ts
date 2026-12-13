@@ -34,6 +34,8 @@ export interface Props {
   gleichzeitig?: string;
   vorzeitig?: string;
   meldungen: Meldungen;
+  /** The app's own messages for a group with role soll given role ist, checked before the built-in ones; {w} is the group. */
+  eigeneMeldungen?: { soll: string; ist: string; text: string }[];
 }
 
 export interface Task extends Satz {
@@ -122,12 +124,16 @@ export const fill = (text: string, task: Task, w = "") =>
 export function reason(
   task: Task,
   answer: Answer,
-  props: Pick<Props, "meldungen">,
+  props: Pick<Props, "meldungen" | "eigeneMeldungen">,
   _lang?: string,
 ): string | undefined {
   if (!passt(task, answer)) return undefined;
   const m = props.meldungen;
   const falsch = task.gruppen.map((g, i) => ({ g, ist: answer.rollen[i] })).filter((x) => x.ist !== x.g.rolle);
+  for (const e of props.eigeneMeldungen ?? []) {
+    const treffer = falsch.find((x) => x.g.rolle === e.soll && x.ist === e.ist);
+    if (treffer) return fill(e.text, task, treffer.g.text);
+  }
   const finde = (soll: string, ist: string) => falsch.find((x) => x.g.rolle === soll && x.ist === ist);
   const tausch = finde("subjektsakkusativ", "akkobjekt");
   if (tausch && finde("akkobjekt", "subjektsakkusativ")) return fill(m.vertauscht, task, tausch.g.text);

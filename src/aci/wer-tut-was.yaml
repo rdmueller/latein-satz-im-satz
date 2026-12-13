@@ -20,14 +20,14 @@ blocks:
         options:
           - text: Das Mädchen trinkt Wasser.
             correct: false
-            info: "puella steht im Nominativ und gehört zum Kern dīcit. Wer trinkt im AcI?"
-          - text: Das Wasser trinkt den Elefanten.
+            info: "puella steht im Nominativ und gehört zum Kern dīcit. Wer trinkt im Akkusativ mit Infinitiv (AcI)?"
+          - text: Das Mädchen und der Elefant trinken Wasser.
             correct: false
-            info: "Beide Wörter stehen im Akkusativ, also hilft hier der Sinn. Was kann trinken?"
+            info: "puella gehört zum Kern dīcit: Das Mädchen sagt etwas. Wer trinkt im Akkusativ mit Infinitiv (AcI)?"
           - text: Der Elefant trinkt Wasser.
             correct: true
             info: "elephantum tut etwas (er trinkt), aquam wird getrunken."
-        explanation: "Im AcI stehen hier zwei Akkusative. Der Sinn zeigt: Der Elefant trinkt, das Wasser wird getrunken."
+        explanation: "Im Akkusativ mit Infinitiv (AcI) stehen hier zwei Akkusative. Der Sinn zeigt: Der Elefant trinkt, das Wasser wird getrunken."
   - type: section
     id: erklaerung
     title: Einer tut etwas, einer wird getroffen
@@ -50,7 +50,6 @@ blocks:
           deutsch: Das Mädchen sagt, dass der Elefant Wasser trinkt.
           faecher:
             - { name: "ohne „dass“:", text: "Das Mädchen sagt, der Elefant trinkt Wasser." }
-            - { name: "wie in einer Nachricht:", text: "Das Mädchen sagt, der Elefant trinke Wasser." }
           schritte:
             - "Der Satz: Puella dīcit elephantum aquam bibere."
             - "Der Kern ist dīcit (sie sagt)."
@@ -72,7 +71,7 @@ blocks:
           ist dīcit. Am Kern docken an: Puella (Subjekt) und der AcI „elephantum aquam bibere“ (Wen oder was sagt das
           Mädchen?). Im AcI ist bibere der Kern (Prädikatsinfinitiv); elephantum ist der Subjektsakkusativ (wer
           trinkt), aquam das Akkusativobjekt im AcI (was er trinkt). So kannst du auch übersetzen: „Das Mädchen sagt,
-          der Elefant trinkt Wasser.“ oder „… der Elefant trinke Wasser.“
+          der Elefant trinkt Wasser.“
       - type: note
         title: "Stolperstein: Wer sieht wen?"
         blocks:
@@ -144,7 +143,7 @@ blocks:
     blocks:
       - type: true-false
         id: wtw-wahr
-        text: "Im AcI ist der Akkusativ, der zuerst steht, immer der Subjektsakkusativ."
+        text: "Im Akkusativ mit Infinitiv (AcI) ist der Akkusativ, der zuerst steht, immer der Subjektsakkusativ."
         answer: false
         hint: Denk an den Stolperstein-Kasten.
         explanation: "Meist steht der Subjektsakkusativ vorn, aber nicht immer. Wer etwas tut, zeigen Sinn und Zusammenhang."
@@ -188,14 +187,14 @@ blocks:
                 - { text: portāre, rolle: praedikatsinfinitiv }
                 - { text: scit, rolle: praedikat }
               deutsch: Der Mann weiß, dass der Junge Obst trägt.
-          aufgabe: Gib jedem Wort seine Rolle im Satz. Nicht in jedem Satz steckt ein AcI.
+          aufgabe: Gib jedem Wort seine Rolle im Satz. Nicht in jedem Satz steckt ein Akkusativ mit Infinitiv (AcI).
           gruppe: Rolle von {w}
           meldungen:
-            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
-            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im AcI etwas?"
+            vertauscht: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas, das Akkusativobjekt wird getroffen. Wer kann hier etwas tun?"
+            nominativ: "{w} steht im Nominativ, also ist es das Subjekt des ganzen Satzes. Welcher Akkusativ tut im Akkusativ mit Infinitiv (AcI) etwas?"
             akkObjekt: "Zu {w} gehört ein Infinitiv, und {w} tut etwas. Welche Rolle hat so ein Akkusativ?"
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt des ganzen Satzes im Nominativ. Welche Rolle hat {w}?"
-            infinitivKern: "{w} ist ein Infinitiv, also der Kern des AcI. Welches Verb hat eine Personalendung?"
+            infinitivKern: "{w} ist ein Infinitiv, also der Kern des Akkusativs mit Infinitiv (AcI). Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern des ganzen Satzes. Welches Wort ist der Infinitiv?"
             zeit: "Die Endung des Infinitivs zeigt das Zeitverhältnis. Welche Endung hat er hier?"
             sonst: "Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv. Welche Regel passt zu {w}?"
@@ -213,16 +212,16 @@ blocks:
         options:
           - text: Flavia sucht Essen.
             correct: false
-            info: "Flāvia steht im Nominativ und gehört zum Kern audit. Wer tut im AcI etwas?"
+            info: "Flāvia steht im Nominativ und gehört zum Kern audit. Wer tut im Akkusativ mit Infinitiv (AcI) etwas?"
           - text: Der Mann sucht Essen.
             correct: true
-            info: "virum ist der Subjektsakkusativ, cibum das Akkusativobjekt im AcI."
-          - text: Das Essen sucht den Mann.
+            info: "virum ist der Subjektsakkusativ, cibum das Akkusativobjekt im Akkusativ mit Infinitiv (AcI)."
+          - text: Flavia und der Mann suchen Essen.
             correct: false
-            info: "Beide stehen im Akkusativ, also entscheidet der Sinn. Was kann suchen?"
+            info: "Flāvia gehört zum Kern audit: Sie hört etwas. Wer sucht im Akkusativ mit Infinitiv (AcI)?"
           - text: Der Mann sucht Flavia.
             correct: false
-            info: "Flāvia steht im Nominativ: Sie hört etwas. Was steht im AcI noch im Akkusativ?"
+            info: "Flāvia steht im Nominativ: Sie hört etwas. Was steht im Akkusativ mit Infinitiv (AcI) noch im Akkusativ?"
         explanation: "Flavia hört, dass der Mann Essen sucht."
       - type: ordering
         id: wtw-ordnen
@@ -269,7 +268,7 @@ blocks:
                 ]
             mistakes:
               - answer: "Aulus sieht, dass das Obst den Händler trägt."
-                message: "Der Subjektsakkusativ tut im AcI etwas. Was kann hier tragen?"
+                message: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas. Was kann hier tragen?"
               - answer: "Aulus sieht, dass den Händler Obst trägt."
                 message: "Der Subjektsakkusativ wird im dass-Satz zum Subjekt im Nominativ. Wer trägt?"
   - type: section

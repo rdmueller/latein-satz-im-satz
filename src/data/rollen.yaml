@@ -1,6 +1,6 @@
 # Die Rollen im Satz, wie im Satzbild von #532 (latein-saetze): Name, Kurzname, Frage, Farbe und Linie.
-# farbe: rot, blau, gruen, tuerkis, orange, violett, grau; linie: doppelt, einfach, gestrichelt, gepunktet,
-# strichpunktiert, gewellt, rahmen, keine. Immer Farbe und Linie zusammen.
+# farbe: rot, blau, gruen, tuerkis, orange, violett, magenta, grau; linie: doppelt, einfach, gestrichelt, gepunktet,
+# strichpunktiert, gewellt, rahmen, dick, keine. magenta/dick nur für das Partizip (Grün ist für #536 reserviert). Immer Farbe und Linie zusammen.
 - id: praedikat
   name: Kern (Prädikat)
   kurz: Kern
@@ -44,7 +44,7 @@
   farbe: rot
   linie: doppelt
 - id: aci
-  name: AcI (Akkusativ mit Infinitiv)
+  name: Akkusativ mit Infinitiv (AcI)
   kurz: AcI
   frage: Wen oder was?
   farbe: grau
@@ -55,3 +55,27 @@
   frage: gehört zu keinem Baustein
   farbe: grau
   linie: keine
+- id: attribut
+  name: Attribut
+  kurz: Attribut
+  frage: Was für ein …?
+  farbe: violett
+  linie: gewellt
+- id: partizip
+  name: Partizip (Kern eines Bausteins)
+  kurz: Kern des Partizips
+  frage: Was geschieht mit ihm, was tut er?
+  farbe: magenta
+  linie: dick
+- id: ablativsubjekt
+  name: Nomen im Ablativ
+  kurz: Nomen im Ablativ
+  frage: Von wem oder was handelt der Baustein?
+  farbe: blau
+  linie: einfach
+- id: praedikatsnomen
+  name: Prädikatsnomen
+  kurz: Prädikatsnomen
+  frage: Was oder wie ist es?
+  farbe: rot
+  linie: gestrichelt

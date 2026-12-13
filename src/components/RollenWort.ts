@@ -2,7 +2,7 @@
 // shows a colour and a line together, so that a mark never relies on colour alone.
 
 /** The colours of the roles in src/data/rollen.yaml. */
-export const FARBEN = ["rot", "blau", "gruen", "tuerkis", "orange", "violett", "grau"] as const;
+export const FARBEN = ["rot", "blau", "gruen", "tuerkis", "orange", "violett", "magenta", "grau"] as const;
 /** The lines of the roles in src/data/rollen.yaml. */
 export const LINIEN = [
   "doppelt",
@@ -12,6 +12,7 @@ export const LINIEN = [
   "strichpunktiert",
   "gewellt",
   "rahmen",
+  "dick",
   "keine",
 ] as const;
 

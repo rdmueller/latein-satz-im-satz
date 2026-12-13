@@ -4,9 +4,20 @@
 // building block, an indented box with a core of its own (the predicate infinitive) and its subject accusative. The
 // learner goes through it step by step: sentence, core, building blocks, inside the AcI, translation.
 import { computed, ref } from "vue";
+import BausteinKasten from "./BausteinKasten.vue";
 import RollenWort from "./RollenWort.vue";
 import { rolle as findeRolle } from "./RollenWort.ts";
-import { aciGruppen, aciKern, aciPosition, bausteine, fuellen, kern, LETZTER, markiert, sichtbar } from "./SatzBild.ts";
+import {
+  aciGruppen,
+  aciKern,
+  aciPosition,
+  eintraege as baueEintraege,
+  fuellen,
+  kern,
+  LETZTER,
+  markiert,
+  sichtbar,
+} from "./SatzBild.ts";
 
 defineOptions({ nojs: "caption" });
 
@@ -25,6 +36,12 @@ const props = defineProps<{
   zeiger?: string;
   /** What each of the five steps shows, one sentence each: sentence, core, building blocks, inside the AcI, translation. */
   schritte: string[];
+  /**
+   * The building block, when it is no AcI: the role of its core (e.g. partizip), the role with which it docks (its box
+   * takes that role's colour: akkobjekt, adverbiale, attribut), where it docks (kern, or bezug: inside the box of the
+   * word with index bezug in satz), and a label on the box, e.g. "hängt am Bezugswort: elephantum (Akk. Sg. m.)".
+   */
+  baustein?: { kernRolle: string; dockRolle: string; dock: string; bezug?: number; bezugText?: string };
   /** The texts of the controls and labels. */
   texte: {
     weiter: string;
@@ -43,18 +60,15 @@ const n = ref(0);
 const m = LETZTER + 1;
 const s = computed(() => sichtbar(n.value));
 const k = computed(() => kern(props.satz));
-const ak = computed(() => aciKern(props.satz));
+const kernRolle = computed(() => props.baustein?.kernRolle ?? "praedikatsinfinitiv");
+const dockRolle = computed(() => props.baustein?.dockRolle ?? "akkobjekt");
+const ak = computed(() => aciKern(props.satz, kernRolle.value));
 const aciRest = computed(() => aciGruppen(props.satz).filter((g) => g !== ak.value));
 const pos = computed(() => aciPosition(props.satz));
-// the building blocks of the main clause, with the AcI block where its first word stands
-const eintraege = computed(() => {
-  const list: { aci: boolean; g?: (typeof props.satz)[number] }[] = bausteine(props.satz).map((g) => ({
-    aci: false,
-    g,
-  }));
-  if (pos.value >= 0) list.splice(pos.value, 0, { aci: true });
-  return list;
-});
+// the building blocks of the main clause, with the block where its first word stands or inside its word's box
+const eintraege = computed(() =>
+  baueEintraege(props.satz, props.baustein?.dock === "bezug" ? "bezug" : "kern", props.baustein?.bezug),
+);
 const aciText = computed(() =>
   aciGruppen(props.satz)
     .map((g) => g.text)
@@ -63,6 +77,38 @@ const aciText = computed(() =>
 const r = (id: string) => findeRolle(props.rollen, id);
 const f = (id: string) => r(id)?.farbe ?? "grau";
 const l = (id: string) => r(id)?.linie ?? "keine";
+// what the box of the building block shows at the current step
+const kasten = computed(() => {
+  const k0 = ak.value;
+  const box: {
+    frage: string;
+    name: string;
+    farbe: string;
+    woerter: string;
+    offen: boolean;
+    kernName: string;
+    rest: { text: string; name: string; frage: string; farbe: string; linie: string }[];
+    etikett?: string;
+    kern?: { text: string; farbe: string; linie: string };
+  } = {
+    frage: props.aciFrage,
+    name: props.texte.aci,
+    farbe: f(dockRolle.value),
+    woerter: aciText.value,
+    offen: s.value.aci,
+    kernName: props.texte.aciKern,
+    rest: aciRest.value.map((a) => ({
+      text: a.text,
+      name: r(a.rolle)?.name ?? a.rolle,
+      frage: r(a.rolle)?.frage ?? "",
+      farbe: f(a.rolle),
+      linie: l(a.rolle),
+    })),
+  };
+  if (props.baustein?.bezugText) box.etikett = props.baustein.bezugText;
+  if (k0) box.kern = { text: k0.text, farbe: f(k0.rolle), linie: l(k0.rolle) };
+  return box;
+});
 // the sentence line in segments: runs of groups inside or outside the AcI
 const segmente = computed(() => {
   const out: { aci: boolean; gruppen: typeof props.satz }[] = [];
@@ -78,9 +124,12 @@ const legende = computed(() => {
   for (const g of props.satz) if (markiert(g, props.satz, n.value)) ids.add(g.rolle);
   if (s.value.bausteine && pos.value >= 0) {
     ids.add("aci");
-    ids.add("akkobjekt");
+    ids.add(dockRolle.value);
   }
-  return props.rollen.filter((x) => ids.has(x.id));
+  // the frame of a block that is no AcI carries the block's own name, e.g. "Partizip – ein Satz im Satz"
+  return props.rollen
+    .filter((x) => ids.has(x.id))
+    .map((x) => (x.id === "aci" && props.baustein ? { ...x, name: `${props.texte.aci} (Rahmen im Satz)` } : x));
 });
 const status = computed(() => `${fuellen(props.texte.schritt, n.value + 1, m)}: ${props.schritte[n.value] ?? ""}`);
 
@@ -120,31 +169,13 @@ function vorn(): void {
       </div>
       <ul v-if="s.bausteine" class="sb-liste">
         <template v-for="(e, i) in eintraege" :key="i">
-          <li v-if="e.aci" class="sb-kasten sb-aci">
-            <span class="sb-frage">{{ aciFrage }}</span>
-            <span class="sb-aci-name">{{ texte.aci }}</span>
-            <span v-if="!s.aci" lang="la" class="sb-aci-woerter">{{ aciText }}</span>
-            <template v-else>
-              <div v-if="ak" class="sb-kasten sb-kern sb-innen">
-                <span class="sb-etikett">{{ texte.aciKern }}:</span>
-                <RollenWort lang="la" :text="ak.text" :farbe="f(ak.rolle)" :linie="l(ak.rolle)" />
-              </div>
-              <ul v-if="aciRest.length" class="sb-liste sb-innen-liste">
-                <li
-                  v-for="(a, j) in aciRest"
-                  :key="j"
-                  class="sb-kasten"
-                  :class="`sb-rand-${r(a.rolle)?.farbe ?? 'grau'}`"
-                >
-                  <span class="sb-frage">{{ r(a.rolle)?.name }} – {{ r(a.rolle)?.frage }}</span>
-                  <RollenWort lang="la" :text="a.text" :farbe="f(a.rolle)" :linie="l(a.rolle)" />
-                </li>
-              </ul>
-            </template>
+          <li v-if="e.aci">
+            <BausteinKasten v-bind="kasten" />
           </li>
           <li v-else-if="e.g" class="sb-kasten" :class="`sb-rand-${r(e.g.rolle)?.farbe ?? 'grau'}`">
             <span class="sb-frage">{{ r(e.g.rolle)?.frage }}</span>
             <RollenWort lang="la" :text="e.g.text" :farbe="f(e.g.rolle)" :linie="l(e.g.rolle)" />
+            <BausteinKasten v-if="e.mitBaustein" v-bind="kasten" />
           </li>
         </template>
       </ul>
@@ -170,6 +201,13 @@ function vorn(): void {
       <span v-for="x in legende" :key="x.id" class="sb-legende-eintrag">
         <RollenWort text="Abc" :farbe="x.farbe" :linie="x.linie" /> {{ x.name }}
       </span>
+      <span v-if="baustein && s.bausteine" class="sb-legende-eintrag">
+        <span class="sb-mini" :class="`sb-mini-${f(dockRolle)}`" aria-hidden="true"></span>
+        {{ texte.aci }}: der ganze Baustein, gestrichelt in der Farbe von „{{ r(dockRolle)?.name }}“
+      </span>
+      <span v-if="baustein?.bezugText && s.bausteine" class="sb-legende-eintrag"
+        >▲ zeigt das Bezugswort (gleicher Fall, gleiche Zahl, gleiches Geschlecht: KNG)</span
+      >
     </p>
 
     <div class="sb-steuerung">
@@ -311,6 +349,23 @@ function vorn(): void {
   gap: 0.25rem 0.9rem;
   font-size: 0.9rem;
   color: var(--page-muted);
+}
+.sb-mini {
+  display: inline-block;
+  width: 1.6em;
+  height: 0.9em;
+  border: 2px dashed var(--sb-grau);
+  border-radius: 3px;
+  vertical-align: middle;
+}
+.sb-mini-orange {
+  border-color: var(--sb-orange);
+}
+.sb-mini-gruen {
+  border-color: var(--sb-gruen);
+}
+.sb-mini-violett {
+  border-color: var(--sb-violett);
 }
 .sb-legende-eintrag {
   color: var(--page-text);

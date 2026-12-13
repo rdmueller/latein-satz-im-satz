@@ -73,7 +73,7 @@ blocks:
           (vorzeitig), sē der Subjektsakkusativ, cibum das Akkusativobjekt und elephantō das Dativobjekt. sē zeigt aus
           dem AcI hinaus auf das Subjekt des ganzen Satzes, auf Aulus; übersetzt wird es mit „er“.
       - type: table
-        caption: Wohin zeigt das Pronomen im AcI?
+        caption: Wohin zeigt das Pronomen im Akkusativ mit Infinitiv (AcI)?
         header: [Pronomen, zeigt meist auf …]
         rows:
           - ["sē – er, sie (selbst)", das Subjekt des ganzen Satzes]
@@ -132,7 +132,7 @@ blocks:
     blocks:
       - type: true-false
         id: refl-wahr
-        text: "sē als Subjektsakkusativ im AcI übersetzt du mit „sich“."
+        text: "sē als Subjektsakkusativ im Akkusativ mit Infinitiv (AcI) übersetzt du mit „sich“."
         answer: false
         hint: Setz „sich“ in einen dass-Satz ein und lies ihn laut.
         explanation: "sē wird im dass-Satz zum Subjekt, also zu „er“ oder „sie“: „Aulus sagt, dass er …“."
@@ -182,7 +182,7 @@ blocks:
         options:
           - text: auf das Essen
             correct: false
-            info: "cibum ist das Akkusativobjekt im AcI: Es wurde zubereitet. Wer glaubt etwas?"
+            info: "cibum ist das Akkusativobjekt im Akkusativ mit Infinitiv (AcI): Es wurde zubereitet. Wer glaubt etwas?"
           - text: auf eine andere Person
             correct: false
             info: "Für eine andere Person stünde eum oder eam. Wohin zeigt sē?"
@@ -220,16 +220,15 @@ blocks:
                 message: "parāvisse ist ein Infinitiv Perfekt: vorzeitig. Welches Tempus passt nach „sagt“?"
   - type: section
     id: weiter
-    title: Am Brunnen
+    title: Wie es weitergeht
     blocks:
       - type: text
         text: |
           Da ruft Flavia: „Videō elephantum aquam bibere!“ – Ich sehe den Elefanten Wasser trinken! Er steht am
           Brunnen, wo alles anfing, und trinkt in Ruhe.
 
-          Damit kennst du den AcI: Er ist ein Satz im Satz, der als Akkusativobjekt am Kern andockt, mit
+          Damit kennst du den Akkusativ mit Infinitiv (AcI): Er ist ein Satz im Satz, der als Akkusativobjekt am Kern andockt, mit
           Subjektsakkusativ und Prädikatsinfinitiv. Die Zeitleiste zeigt dir, ob er gleichzeitig oder vorzeitig ist,
           und der Übersetzungsfächer, wie du ihn übersetzt. sē im AcI zeigt meist auf das Subjekt des ganzen Satzes.
 
-          Das war der AcI. In der nächsten Version dieser App kommen weitere Sätze im Satz dazu: die Partizipien und
-          die nd-Formen.
+          Im nächsten Kapitel lernst du einen weiteren Satz im Satz kennen: das Partizip Perfekt Passiv (PPP).

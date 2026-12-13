@@ -1,0 +1,248 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das zweite Doppelwesen
+description: "Das Partizip Präsens Aktiv (PPA) wie vocāns, vocantis aus dem Präsensstamm bilden und als Adjektiv der 3. Deklination erkennen."
+competencies: [partizip-praesens]
+blocks:
+  - type: section
+    id: einstieg
+    title: Rast am Wasser
+    blocks:
+      - type: text
+        text: |
+          In einem neuen Brief erzählt Aulus von einer Rast am Wasser: „Elephantum bibentem videō.“ Dabei heißt
+          *bibere* „trinken“ und *videō* „ich sehe“.
+
+          Nach dieser Seite kannst du ein Partizip wie *bibēns, bibentis* bilden und erkennen. Es ist das zweite
+          Doppelwesen nach dem [Partizip Perfekt Passiv (PPP)](/ppp-pc/ppp/); seine Endungen kennst du von *ingēns* aus der
+          [Wiederholung](/ppa/das-brauchst-du/).
+      - type: single-choice
+        id: ppa-einstieg
+        text: "„Elephantum bibentem videō.“ Was sagt bibentem über den Elefanten?"
+        options:
+          - text: Er hat vorher getrunken.
+            correct: false
+            info: "„Vorher“ zeigt das Partizip Perfekt Passiv (PPP). bibentem kommt vom Präsens: Wann trinkt der Elefant also?"
+          - text: Man bringt ihm etwas zu trinken.
+            correct: false
+            info: "Dann wäre der Elefant passiv. Wer tut hier etwas?"
+          - text: Er trinkt gerade, während Aulus ihn sieht.
+            correct: true
+            info: "Der Elefant tut selbst etwas, zur selben Zeit wie das Sehen."
+        explanation: "Aulus sieht den trinkenden Elefanten."
+  - type: section
+    id: erklaerung
+    title: Aktiv und gleichzeitig
+    blocks:
+      - type: text
+        text: |
+          *bibentem* ist ein **Partizip Präsens Aktiv (PPA)**. Wie das Partizip Perfekt Passiv (PPP) ist es ein **Doppelwesen**: Es kommt
+          von einem Verb und wird dekliniert wie ein Adjektiv. Du bildest es aus dem Präsensstamm, im Nominativ
+          Singular mit *-ns*, sonst meist mit *-nt-* und den Endungen von *ingēns*.
+      - type: table
+        caption: PPP und PPA im Vergleich
+        header: ["Partizip Perfekt Passiv (PPP)", "Partizip Präsens Aktiv (PPA)"]
+        rows:
+          - ["laudātus – gelobt (worden)", "laudāns – lobend"]
+          - ["von der vierten Stammform laudātum", "vom Präsensstamm laudā- mit -ns oder -nt-"]
+          - ["passiv: mit dem Bezugswort ist etwas geschehen", "aktiv: das Bezugswort tut selbst etwas"]
+          - ["vorzeitig: es ist vorher geschehen", "gleichzeitig: es geschieht zur selben Zeit wie der Kern"]
+          - ["Endungen wie bonus, -a, -um", "Endungen der 3. Deklination wie ingēns, ingentis"]
+      - type: definition
+        term: Partizip Präsens Aktiv (PPA)
+        explanation: "Ein Partizip aus dem Präsensstamm mit -ns oder -nt- (vocāns, vocantis): aktiv und gleichzeitig, dekliniert nach der 3. Deklination."
+      - type: table
+        caption: Vom Präsensstamm zum PPA
+        header: [Verb, "PPA: Nominativ, Genitiv"]
+        rows:
+          - ["laudāre – loben", "laudāns, laudantis – lobend"]
+          - ["monēre – mahnen", "monēns, monentis – mahnend"]
+          - ["regere – lenken", "regēns, regentis – lenkend"]
+          - ["capere – fangen", "capiēns, capientis – fangend"]
+          - ["audīre – hören", "audiēns, audientis – hörend"]
+      - type: text
+        text: "Bei regere steht *-e-* vor *ns* und *nt*, bei capere und audīre *-ie-*. Der Vokal vor *-ns* ist lang (*laudāns, monēns*), vor *-nt-* kurz (*laudantis, monentis*)."
+      - type: table
+        caption: "Das PPA laudāns: Endungen wie ingēns, außer im Ablativ Singular"
+        header: [Kasus, Form]
+        rows:
+          - ["Nom. Sg.", "laudāns (in allen drei Geschlechtern)"]
+          - ["Gen. Sg.", "laudantis"]
+          - ["Dat. Sg.", "laudantī"]
+          - ["Akk. Sg.", "laudantem; sächlich laudāns"]
+          - ["Abl. Sg.", "laudante"]
+          - ["Nom. und Akk. Pl.", "laudantēs; sächlich laudantia"]
+          - ["Gen. Pl.", "laudantium"]
+          - ["Dat. und Abl. Pl.", "laudantibus"]
+      - type: text
+        text: |
+          **Ablativ Singular:** Als Partizip endet das PPA auf *-e*: *cum puerō laudante* – mit dem lobenden Jungen. So
+          steht es in dieser App.
+
+          Eine zweite Form: Wird ein PPA wie ein reines Adjektiv gebraucht, endet der Ablativ Singular wie bei *ingēns*
+          auf *-ī* (*laudantī*).
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Partizip Präsens Aktiv (PPA) erkennst du an *-ns* oder *-nt-* nach dem Präsensstamm. Es ist aktiv
+              und gleichzeitig: „Der lobende Junge“ lobt selbst, und zwar zur selben Zeit. Als Partizip endet es im Ablativ
+              Singular auf *-e* (*laudante*).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k, v wie w (*vocāns* wie „wokans“). Vor -ns ist der Vokal lang, vor -nt- kurz."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: vocō
+            forms: [vocāre, vocāvī, vocātum]
+            source: rufen
+          - target: clāmō
+            forms: [clāmāre, clāmāvī, clāmātum]
+            source: rufen, schreien
+          - target: spectō
+            forms: [spectāre, spectāvī, spectātum]
+            source: anschauen, zuschauen
+          - target: terreō
+            forms: [terrēre, terruī, territum]
+            source: erschrecken
+          - target: mittō
+            forms: [mittere, mīsī, missum]
+            source: schicken
+          - target: dormiō
+            forms: [dormīre, dormīvī]
+            source: schlafen
+          - target: currō
+            forms: [currere, cucurrī]
+            source: laufen
+          - target: legō
+            forms: [legere, lēgī, lēctum]
+            source: lesen
+          - target: animal
+            forms: [animālis]
+            gender: n
+            source: das Tier
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge, der Knabe
+          - target: puella
+            forms: [puellae]
+            gender: f
+            source: das Mädchen
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
+          - target: elephantus
+            forms: [elephantī]
+            gender: m
+            source: der Elefant
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: ppa-erkennen
+        text: Welche Form ist ein Partizip Präsens Aktiv (PPA)?
+        options:
+          - text: currunt
+            correct: false
+            info: "currunt ist das Präsens: sie laufen. Welche Form hat nach -nt- eine Endung wie ingēns?"
+          - text: currere
+            correct: false
+            info: "currere ist der Infinitiv. Welche Form endet wie ingēns?"
+          - text: cucurrit
+            correct: false
+            info: "cucurrit ist das Perfekt. Welche Form endet wie ingēns?"
+          - text: currentem
+            correct: true
+            info: "Präsensstamm mit -nt- und Endung wie ingentem: laufend."
+        explanation: "currentem: Akkusativ Singular, „den laufenden …“."
+      - type: matching
+        id: ppa-zuordnen
+        text: Ordne jeder Form ihre Bedeutung zu.
+        pairs:
+          - { left: vocāns, right: rufend }
+          - { left: vocātus, right: gerufen (worden) }
+          - { left: terrēns, right: erschreckend }
+          - { left: territus, right: erschreckt (worden) }
+          - { left: mittēns, right: schickend }
+          - { left: missus, right: geschickt (worden) }
+        explanation: "Partizip Präsens Aktiv (PPA): aktiv. Partizip Perfekt Passiv (PPP): passiv."
+      - type: language-task
+        id: ppa-kng
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die Form des Partizips Präsens Aktiv (PPA), die zum Bezugswort passt.
+        items:
+          - source: "die schlafenden Mädchen (Nominativ)"
+            target: "puellae [dormientēs]"
+            distractors: [[dormientia, dormiēns]]
+            mistakes:
+              - answer: dormientia
+                message: "-ia ist die Endung sächlicher Formen im Plural. Welches Geschlecht (Genus) hat puella?"
+              - answer: dormiēns
+                message: "Das Partizip richtet sich in der Zahl (Numerus) nach seinem Bezugswort. Ist puellae hier Singular oder Plural?"
+          - source: "des lesenden Jungen (Genitiv)"
+            target: "puerī [legentis]"
+            distractors: [[legentī, legēns]]
+            mistakes:
+              - answer: legentī
+                message: "legentī ist Dativ. Wie endet der Genitiv Singular der 3. Deklination?"
+              - answer: legēns
+                message: "legēns ist Nominativ. In welchem Kasus steht puerī hier?"
+          - source: "die laufenden Tiere (Nominativ)"
+            target: "animālia [currentia]"
+            distractors: [[currentēs, currentium]]
+            mistakes:
+              - answer: currentēs
+                message: "Das Partizip richtet sich im Geschlecht (Genus) nach seinem Bezugswort. Welches Genus hat animal?"
+              - answer: currentium
+                message: "-ium ist die Endung des Genitiv Plural. In welchem Kasus steht animālia hier?"
+          - source: "der Brief der rufenden Mädchen (Genitiv Plural)"
+            target: "epistula puellārum [clāmantium]"
+            distractors: [[clāmantis, clāmantēs]]
+            mistakes:
+              - answer: clāmantis
+                message: "clāmantis ist Genitiv Singular. Ist puellārum Singular oder Plural?"
+              - answer: clāmantēs
+                message: "clāmantēs ist Nominativ oder Akkusativ. In welchem Kasus steht puellārum?"
+      - type: true-false
+        id: ppa-wahr
+        text: "„cum puerō clāmante“ – mit dem rufenden Jungen: Die Form clāmante ist falsch, im Ablativ Singular muss es clāmantī heißen."
+        answer: false
+        hint: Schau in der Tabelle der Endungen beim Ablativ Singular nach.
+        explanation: "Als Partizip endet das PPA im Ablativ Singular auf -e: clāmante ist richtig."
+      - type: language-task
+        id: ppa-bilden
+        languages: { source: de, target: la }
+        task: "Schreib das Bezugswort und das passende Partizip Präsens Aktiv (PPA) auf Latein. Längenstriche musst du nicht schreiben."
+        form: { accents: ok, case: hint }
+        items:
+          - source: "den schlafenden Elefanten (Akkusativ; dormīre)"
+            target: "elephantum dormientem"
+            mistakes:
+              - answer: elephantum dormentem
+                message: "dormīre gehört zur i-Konjugation wie audīre. Wie heißt dort der Teil vor -nt-?"
+              - answer: elephantum dormiens
+                message: "dormiēns ist Nominativ. Wie heißt der Akkusativ Singular, wie bei ingentem?"
+          - source: "die zuschauenden Jungen (Nominativ Plural; spectāre)"
+            target: "puerī spectantēs"
+            mistakes:
+              - answer: pueri spectati
+                message: "spectātī ist ein Partizip Perfekt Passiv (PPP), also passiv. Wie heißt die aktive Form?"
+              - answer: pueri spectantis
+                message: "spectantis ist Genitiv Singular. Wie heißt der Nominativ Plural, wie bei ingentēs?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt erkennst du das Partizip Präsens Aktiv (PPA) an -ns oder -nt- und seiner Endung. Im nächsten Brief steht ein PPA als Satz im
+          Satz: Dann geschieht zweierlei zur selben Zeit.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Partizip Präsens Aktiv
+summary: "Das Partizip Präsens Aktiv (PPA) wie vocāns, vocantis bilden und erkennen, das verbundene Partizip (Participium coniunctum) mit PPA bestimmen und als gleichzeitig übersetzen."
+pages: [das-brauchst-du, partizip-praesens, pc-gleichzeitig]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ppa/partizip-praesens/#ppa-erkennen
+        - /ppa/partizip-praesens/#ppa-kng
+    - exercises:
+        - /ppa/pc-gleichzeitig/#pcg-rollen
+        - /ppa/pc-gleichzeitig/#pcg-form

@@ -1,0 +1,348 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Übersetzungsfächer
+description: "Ein Partizip auf verschiedene Weisen übersetzen: wörtlich, als Relativsatz, als Adverbialsatz, mit Präposition oder beigeordnet."
+competencies: [partizip-uebersetzen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der vierte Brief
+    blocks:
+      - type: text
+        text: |
+          Im vierten Brief erzählt Aulus von einem Gewitter in der Nacht: „Elephantus territus tamen quiētus manet.“
+          Dabei heißt *tamen* „trotzdem“, *quiētus* „ruhig“ und *manet* „er bleibt“.
+
+          Nach dieser Seite kannst du für ein Partizip aus mehreren Übersetzungen die passende wählen. Auf den Seiten
+          davor hast du das Partizip am Kern und am Nomen kennengelernt.
+      - type: single-choice
+        id: pu-einstieg
+        text: "„Elephantus territus tamen quiētus manet.“ Welche Übersetzung passt am besten?"
+        options:
+          - text: "Weil der Elefant erschreckt worden ist, bleibt er ruhig."
+            correct: false
+            info: "„weil“ nennt einen Grund. Ist der Schreck ein Grund, ruhig zu bleiben? Worauf weist tamen hin?"
+          - text: "Nachdem der Elefant erschreckt worden ist, bleibt er trotzdem ruhig."
+            correct: false
+            info: "„nachdem“ nennt nur die Zeit. Das Wort tamen zeigt mehr. Welche Subjunktion passt zu „trotzdem“?"
+          - text: "Obwohl der Elefant erschreckt worden ist, bleibt er ruhig."
+            correct: true
+            info: "tamen (trotzdem) zeigt einen Gegengrund: obwohl."
+        explanation: "Der Schreck spricht gegen das Ruhigbleiben. Das Signalwort tamen zeigt das; darum passt „obwohl“."
+  - type: section
+    id: erklaerung
+    title: Ein Fächer voller Übersetzungen
+    blocks:
+      - type: text
+        text: |
+          Ein Partizip-Baustein antwortet je nach Sinn auf eine andere Frage: Wann? Warum? Trotz was? Diese
+          **Sinnrichtung** zeigt dir der Zusammenhang, manchmal ein Signalwort wie *tamen*. Danach wählst du aus dem
+          **Übersetzungsfächer**. Geh das Satzbild durch; im letzten Schritt öffnet sich der ganze Fächer.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Elephantus, rolle: subjekt }
+            - { text: territus, rolle: partizip, imAci: true }
+            - { text: tamen, rolle: anderes }
+            - { text: quiētus, rolle: praedikatsnomen }
+            - { text: manet, rolle: praedikat }
+          aciFrage: "Hier: Trotz was? – ein ganzer Satz als adverbiale Bestimmung"
+          baustein:
+            kernRolle: partizip
+            dockRolle: adverbiale
+            dock: kern
+            bezugText: "hängt am Bezugswort: Elephantus (Nom. Sg. m.)"
+          deutsch: Obwohl der Elefant erschreckt worden ist, bleibt er ruhig.
+          faecher:
+            - { name: "wörtlich:", text: "Der erschreckte Elefant bleibt trotzdem ruhig." }
+            - { name: "Relativsatz:", text: "Der Elefant, der erschreckt worden ist, bleibt trotzdem ruhig." }
+            - { name: "Präpositionalausdruck:", text: "Trotz des Schreckens bleibt der Elefant ruhig." }
+            - { name: "Beiordnung:", text: "Der Elefant ist erschreckt worden, bleibt aber ruhig." }
+          schritte:
+            - "Der Satz: Elephantus territus tamen quiētus manet."
+            - "Der Kern ist manet (er bleibt), dazu das Prädikatsnomen quiētus (ruhig)."
+            - "Am Kern docken an: Elephantus (Wer?) und der Partizip-Baustein. Er hängt an Elephantus: gleicher Fall, gleiche Zahl, gleiches Geschlecht (KNG). tamen (trotzdem) zeigt: Er antwortet hier auf „Trotz was?“."
+            - "Im Baustein ist territus der Kern: ein PPP, passiv und vorzeitig (erschreckt worden)."
+            - "Übersetzung als Adverbialsatz mit „obwohl“: Gegengrund (konzessiv). Der Fächer zeigt die anderen Möglichkeiten."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "Partizip – ein Satz im Satz"
+            aciKern: Kern des Partizips
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Elephantus territus tamen quiētus manet.“ Kern ist manet mit dem Prädikatsnomen quiētus. Am Kern
+          docken an: Elephantus (Subjekt) und der Partizip-Baustein mit territus (adverbiale Bestimmung, hier: Trotz
+          was?), der in Fall, Zahl und Geschlecht (KNG) zu Elephantus passt. tamen (trotzdem) zeigt die Sinnrichtung Gegengrund (konzessiv).
+          Übersetzungsfächer: Adverbialsatz „Obwohl der Elefant erschreckt worden ist, bleibt er ruhig.“; wörtlich
+          „Der erschreckte Elefant bleibt trotzdem ruhig.“; Relativsatz „Der Elefant, der erschreckt worden ist, bleibt
+          trotzdem ruhig.“; Präpositionalausdruck „Trotz des Schreckens bleibt der Elefant ruhig.“; Beiordnung „Der
+          Elefant ist erschreckt worden, bleibt aber ruhig.“
+      - type: definition
+        term: Sinnrichtung
+        explanation: "Auf welche Frage ein Baustein im Zusammenhang antwortet: zeitlich (temporal), Grund (kausal), Gegengrund (konzessiv) oder Art und Weise (modal)."
+      - type: definition
+        term: Übersetzungsfächer
+        explanation: "Die Wege, einen Satz im Satz zu übersetzen: wörtlich, als Relativsatz, als Adverbialsatz, als Präpositionalausdruck (trotz des Schreckens) oder in Beiordnung (… und …)."
+      - type: table
+        caption: Sinnrichtung und Fächer
+        header: [Sinnrichtung, so übersetzt du]
+        rows:
+          - ["zeitlich (temporal): Wann?", "nachdem …; nach …; … und dann"]
+          - ["Grund (kausal): Warum?", "weil …, da …; wegen …; … und deshalb"]
+          - ["Gegengrund (konzessiv): Trotz was?", "obwohl …; trotz …; …, aber trotzdem"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Wörtlich oder mit Relativsatz kannst du ein verbundenes Partizip (Participium coniunctum) fast immer übersetzen; oft klingt
+              das aber holprig. Probier die Sinnrichtungen aus und nimm die, die im Zusammenhang am besten passt.
+              Mehrere Übersetzungen können richtig sein.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: qu wie „kw“ (*quiētus* wie „kwi-etus“), ae wie „ai“, v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: fugiō
+            forms: [fugere, fūgī]
+            source: fliehen
+          - target: labōrō
+            forms: [labōrāre, labōrāvī]
+            source: arbeiten
+          - target: maneō
+            forms: [manēre, mānsī]
+            source: bleiben
+          - target: tamen
+            source: trotzdem, dennoch
+          - target: magnus
+            forms: [magna, magnum]
+            source: groß
+          - target: laudō
+            forms: [laudāre, laudāvī, laudātum]
+            source: loben
+          - target: terreō
+            forms: [terrēre, terruī, territum]
+            source: erschrecken
+          - target: servus
+            forms: [servī]
+            gender: m
+            source: der Sklave, der Diener
+          - target: puer
+            forms: [puerī]
+            gender: m
+            source: der Junge, der Knabe
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: pu-faecher
+        text: "„Servus vocātus venit.“ Ordne jeder Übersetzung ihren Platz im Übersetzungsfächer zu."
+        pairs:
+          - { left: "Der Sklave, der gerufen worden ist, kommt.", right: Relativsatz }
+          - { left: "Nachdem der Sklave gerufen worden ist, kommt er.", right: Adverbialsatz }
+          - { left: "Nach dem Ruf kommt der Sklave.", right: Präpositionalausdruck }
+          - { left: "Der Sklave ist gerufen worden und kommt dann.", right: Beiordnung }
+        explanation: "Alle vier sind richtig: Der Fächer zeigt verschiedene Wege für denselben Satz."
+      - type: single-choice
+        id: pu-sinn
+        text: "„Puer elephantum magnum videt. Puer territus fugit.“ Welche Sinnrichtung passt im zweiten Satz am besten?"
+        options:
+          - text: Gegengrund (obwohl)
+            correct: false
+            info: "Gegengrund (konzessiv) hieße: Er flieht, obwohl er erschreckt worden ist. Spricht der Schreck gegen das Fliehen?"
+          - text: Grund (weil)
+            correct: true
+            info: "Der Schreck ist der Grund für die Flucht: weil er erschreckt worden ist."
+          - text: zeitlich (nachdem)
+            correct: false
+            info: "„nachdem“ nennt nur die Zeit. Der erste Satz zeigt mehr: Warum flieht der Junge?"
+        explanation: "Der Junge sieht den großen Elefanten; der Schreck ist der Grund, warum er flieht."
+      - type: true-false
+        id: pu-wahr
+        text: "Für ein verbundenes Partizip (Participium coniunctum) gibt es genau eine richtige Übersetzung."
+        answer: false
+        hint: Denk an den Übersetzungsfächer im Satzbild.
+        explanation: "Meist passen mehrere Übersetzungen; der Zusammenhang zeigt, welche am besten klingt."
+      - type: single-choice
+        id: pu-bester
+        text: "„Servus laudātus tamen trīstis est.“ (trīstis: traurig) Welche Übersetzung passt am besten?"
+        options:
+          - text: "Weil der Sklave gelobt worden ist, ist er traurig."
+            correct: false
+            info: "Ein Lob ist kein Grund, traurig zu sein. Welches Signalwort steht im Satz?"
+          - text: "Obwohl der Sklave gelobt worden ist, ist er traurig."
+            correct: true
+            info: "tamen (trotzdem) zeigt den Gegengrund: obwohl."
+          - text: "Nachdem der Sklave gelobt worden ist, ist er traurig."
+            correct: false
+            info: "„nachdem“ nennt nur die Zeit. Welches Signalwort steht im Satz, und was zeigt es?"
+        explanation: "Das Lob spricht gegen die Traurigkeit; tamen zeigt das. Darum passt „obwohl“."
+      - type: language-task
+        id: pu-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche und wähle eine passende Sinnrichtung. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Servus territus tamen labōrat.
+            source: "Obwohl der Sklave erschreckt worden ist, arbeitet er trotzdem."
+            accepted:
+              - "Obwohl der Sklave erschreckt worden ist, arbeitet er."
+              - "Obwohl der Sklave erschreckt worden ist, arbeitet er dennoch."
+              - "Obwohl der Sklave erschreckt wurde, arbeitet er trotzdem."
+              - "Obwohl der Sklave erschreckt wurde, arbeitet er."
+              - "Obwohl der Sklave erschreckt wurde, arbeitet er dennoch."
+              - "Obwohl der Diener erschreckt worden ist, arbeitet er trotzdem."
+              - "Obwohl der Diener erschreckt worden ist, arbeitet er."
+              - "Obwohl der Diener erschreckt worden ist, arbeitet er dennoch."
+              - "Obwohl der Diener erschreckt wurde, arbeitet er trotzdem."
+              - "Obwohl der Diener erschreckt wurde, arbeitet er."
+              - "Obwohl der Diener erschreckt wurde, arbeitet er dennoch."
+              - "Obgleich der Sklave erschreckt worden ist, arbeitet er trotzdem."
+              - "Obgleich der Sklave erschreckt worden ist, arbeitet er."
+              - "Obgleich der Sklave erschreckt worden ist, arbeitet er dennoch."
+              - "Obgleich der Sklave erschreckt wurde, arbeitet er trotzdem."
+              - "Obgleich der Sklave erschreckt wurde, arbeitet er."
+              - "Obgleich der Sklave erschreckt wurde, arbeitet er dennoch."
+              - "Obgleich der Diener erschreckt worden ist, arbeitet er trotzdem."
+              - "Obgleich der Diener erschreckt worden ist, arbeitet er."
+              - "Obgleich der Diener erschreckt worden ist, arbeitet er dennoch."
+              - "Obgleich der Diener erschreckt wurde, arbeitet er trotzdem."
+              - "Obgleich der Diener erschreckt wurde, arbeitet er."
+              - "Obgleich der Diener erschreckt wurde, arbeitet er dennoch."
+              - "Der Sklave arbeitet trotzdem, obwohl er erschreckt worden ist."
+              - "Der Sklave arbeitet trotzdem, obwohl er erschreckt wurde."
+              - "Der Sklave arbeitet, obwohl er erschreckt worden ist."
+              - "Der Sklave arbeitet, obwohl er erschreckt wurde."
+              - "Der Sklave arbeitet dennoch, obwohl er erschreckt worden ist."
+              - "Der Sklave arbeitet dennoch, obwohl er erschreckt wurde."
+              - "Der Diener arbeitet trotzdem, obwohl er erschreckt worden ist."
+              - "Der Diener arbeitet trotzdem, obwohl er erschreckt wurde."
+              - "Der Diener arbeitet, obwohl er erschreckt worden ist."
+              - "Der Diener arbeitet, obwohl er erschreckt wurde."
+              - "Der Diener arbeitet dennoch, obwohl er erschreckt worden ist."
+              - "Der Diener arbeitet dennoch, obwohl er erschreckt wurde."
+              - "Der erschreckte Sklave arbeitet trotzdem."
+              - "Der erschreckte Sklave arbeitet dennoch."
+              - "Der erschreckte Diener arbeitet trotzdem."
+              - "Der erschreckte Diener arbeitet dennoch."
+              - "Der erschrockene Sklave arbeitet trotzdem."
+              - "Der erschrockene Sklave arbeitet dennoch."
+              - "Der erschrockene Diener arbeitet trotzdem."
+              - "Der erschrockene Diener arbeitet dennoch."
+              - "Der Sklave, der erschreckt worden ist, arbeitet trotzdem."
+              - "Der Sklave, der erschreckt worden ist, arbeitet dennoch."
+              - "Der Sklave, der erschreckt wurde, arbeitet trotzdem."
+              - "Der Sklave, der erschreckt wurde, arbeitet dennoch."
+              - "Der Diener, der erschreckt worden ist, arbeitet trotzdem."
+              - "Der Diener, der erschreckt worden ist, arbeitet dennoch."
+              - "Der Diener, der erschreckt wurde, arbeitet trotzdem."
+              - "Der Diener, der erschreckt wurde, arbeitet dennoch."
+              - "Der Sklave ist erschreckt worden, arbeitet aber trotzdem."
+              - "Der Sklave ist erschreckt worden, arbeitet aber."
+              - "Der Sklave ist erschreckt worden, arbeitet aber dennoch."
+              - "Der Diener ist erschreckt worden, arbeitet aber trotzdem."
+              - "Der Diener ist erschreckt worden, arbeitet aber."
+              - "Der Diener ist erschreckt worden, arbeitet aber dennoch."
+              - "Der Sklave wurde erschreckt, arbeitet aber trotzdem."
+              - "Der Sklave wurde erschreckt, arbeitet aber."
+              - "Der Sklave wurde erschreckt, arbeitet aber dennoch."
+              - "Der Diener wurde erschreckt, arbeitet aber trotzdem."
+              - "Der Diener wurde erschreckt, arbeitet aber."
+              - "Der Diener wurde erschreckt, arbeitet aber dennoch."
+              - "Trotz des Schreckens arbeitet der Sklave trotzdem."
+              - "Trotz des Schreckens arbeitet der Sklave."
+              - "Trotz des Schreckens arbeitet der Sklave dennoch."
+              - "Trotz des Schreckens arbeitet der Diener trotzdem."
+              - "Trotz des Schreckens arbeitet der Diener."
+              - "Trotz des Schreckens arbeitet der Diener dennoch."
+              - "Der Sklave arbeitet trotz des Schreckens."
+              - "Der Diener arbeitet trotz des Schreckens."
+            examples:
+              accepted:
+                [
+                  "Obwohl der Diener erschreckt worden ist, arbeitet er trotzdem",
+                  "Der erschreckte Sklave arbeitet trotzdem.",
+                ]
+            mistakes:
+              - answer: "Weil der Sklave erschreckt worden ist, arbeitet er trotzdem."
+                message: "„weil“ und „trotzdem“ passen nicht zusammen. Welche Sinnrichtung zeigt tamen?"
+              - answer: "Obwohl der Sklave erschreckt hat, arbeitet er trotzdem."
+                message: "territus ist passiv: Mit dem Sklaven ist etwas geschehen. Wie heißt das mit „worden“?"
+          - target: Puer territus fugit.
+            source: "Weil der Junge erschreckt worden ist, flieht er."
+            accepted:
+              - "Nachdem der Junge erschreckt worden ist, flieht er."
+              - "Nachdem der Knabe erschreckt worden ist, flieht er."
+              - "Weil der Junge erschreckt wurde, flieht er."
+              - "Weil der Knabe erschreckt worden ist, flieht er."
+              - "Weil der Knabe erschreckt wurde, flieht er."
+              - "Da der Junge erschreckt worden ist, flieht er."
+              - "Da der Junge erschreckt wurde, flieht er."
+              - "Da der Knabe erschreckt worden ist, flieht er."
+              - "Da der Knabe erschreckt wurde, flieht er."
+              - "Der Junge flieht, nachdem er erschreckt worden ist."
+              - "Der Knabe flieht, nachdem er erschreckt worden ist."
+              - "Der Junge flieht, weil er erschreckt worden ist."
+              - "Der Junge flieht, weil er erschreckt wurde."
+              - "Der Junge flieht, da er erschreckt worden ist."
+              - "Der Junge flieht, da er erschreckt wurde."
+              - "Der Knabe flieht, weil er erschreckt worden ist."
+              - "Der Knabe flieht, weil er erschreckt wurde."
+              - "Der Knabe flieht, da er erschreckt worden ist."
+              - "Der Knabe flieht, da er erschreckt wurde."
+              - "Der Junge flieht, weil er erschrocken ist."
+              - "Der Junge flieht, da er erschrocken ist."
+              - "Der Knabe flieht, weil er erschrocken ist."
+              - "Der Knabe flieht, da er erschrocken ist."
+              - "Weil der Junge erschrocken ist, flieht er."
+              - "Weil der Knabe erschrocken ist, flieht er."
+              - "Da der Junge erschrocken ist, flieht er."
+              - "Da der Knabe erschrocken ist, flieht er."
+              - "Der erschreckte Junge flieht."
+              - "Der erschreckte Knabe flieht."
+              - "Der erschrockene Junge flieht."
+              - "Der erschrockene Knabe flieht."
+              - "Der Junge, der erschreckt worden ist, flieht."
+              - "Der Junge, der erschreckt wurde, flieht."
+              - "Der Knabe, der erschreckt worden ist, flieht."
+              - "Der Knabe, der erschreckt wurde, flieht."
+              - "Der Junge ist erschreckt worden und flieht deshalb."
+              - "Der Junge ist erschreckt worden und flieht."
+              - "Der Knabe ist erschreckt worden und flieht deshalb."
+              - "Der Knabe ist erschreckt worden und flieht."
+              - "Der Junge wurde erschreckt und flieht deshalb."
+              - "Der Junge wurde erschreckt und flieht."
+              - "Der Knabe wurde erschreckt und flieht deshalb."
+              - "Der Knabe wurde erschreckt und flieht."
+              - "Aus Schreck flieht der Junge."
+              - "Aus Schreck flieht der Knabe."
+              - "Der Junge flieht erschrocken."
+              - "Der Knabe flieht erschrocken."
+            examples:
+              accepted: ["Weil der Junge erschreckt wurde, flieht er", "Der Junge, der erschreckt worden ist, flieht."]
+            mistakes:
+              - answer: "Nachdem der (Junge|Knabe) erschreckt wurde, flieht er."
+                message: "Im Alltag hört man das oft. Der Kern fugit steht im Präsens: Was vorher geschah, steht dann im Perfekt. Wie heißt das mit „worden“?"
+              - answer: "Weil der Junge erschreckt, flieht er."
+                message: "territus ist passiv und vorzeitig: Der Junge ist erschreckt worden. Wie heißt das?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt kennst du den ganzen Übersetzungsfächer für das Partizip Perfekt Passiv (PPP). Im nächsten Kapitel lernst du ein Partizip kennen, das
+          zur selben Zeit geschieht wie der Kern: das Partizip Präsens Aktiv.

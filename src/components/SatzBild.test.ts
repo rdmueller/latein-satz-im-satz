@@ -1,5 +1,16 @@
 import { expect, test } from "vite-plus/test";
-import { aciGruppen, aciKern, aciPosition, bausteine, fuellen, kern, LETZTER, markiert, sichtbar } from "./SatzBild.ts";
+import {
+  aciGruppen,
+  aciKern,
+  aciPosition,
+  bausteine,
+  eintraege,
+  fuellen,
+  kern,
+  LETZTER,
+  markiert,
+  sichtbar,
+} from "./SatzBild.ts";
 
 const satz = [
   { text: "Mercātor", rolle: "subjekt" },
@@ -36,4 +47,18 @@ test("an AcI before the core stands first among the building blocks", () => {
   expect(aciPosition(vorn)).toBe(0);
   expect(aciPosition([{ text: "venit", rolle: "praedikat" }])).toBe(-1);
   expect(fuellen("Schritt {n} von {m}", 2, 5)).toBe("Schritt 2 von 5");
+});
+
+test("a participle block docks onto the core, or inside the box of its word", () => {
+  const pc = [
+    { text: "Aulus", rolle: "subjekt" },
+    { text: "elephantum", rolle: "akkobjekt" },
+    { text: "captum", rolle: "partizip", imAci: true },
+    { text: "videt", rolle: "praedikat" },
+  ];
+  expect(aciKern(pc, "partizip")?.text).toBe("captum");
+  expect(eintraege(pc).map((e) => (e.aci ? "[Baustein]" : e.g?.text))).toEqual(["Aulus", "elephantum", "[Baustein]"]);
+  const attr = eintraege(pc, "bezug", 1);
+  expect(attr.map((e) => (e.aci ? "[Baustein]" : e.g?.text))).toEqual(["Aulus", "elephantum"]);
+  expect(attr[1]?.mitBaustein).toBe(true);
 });

@@ -5,7 +5,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-„Satz im Satz: der AcI“ (lernapps/apps#534; der Titel wächst mit den Inkrementen zu „Satz im Satz: AcI, Partizipien und nd-Formen“). Einheiten-App `subject: latein`
+„Satz im Satz: AcI und Partizipien“ (lernapps/apps#534; Titel ab Inkrement 7-8, wächst mit 9-10 zu „Satz im Satz: AcI, Partizipien und nd-Formen“). Einheiten-App `subject: latein`
 (Karte `explainerFocus: competency`), kein `strand`. Erste Version: nur Kapitel 1 „Der AcI“ (Richtstufe 5-6).
 Kapitel 2–4 (7-8) und 5–6 (9-10) folgen als Inkremente `increment/7-8` und `increment/9-10`.
 
@@ -31,7 +31,74 @@ Kapitel `aci` „Der AcI“ (`src/aci/`):
 | `aci/wer-tut-was.yaml` | `aci-gleichzeitig` | (wie oben; Schwerpunkt zwei Akkusative, Übersetzungsfächer) |
 | `aci/vorher-geschehen.yaml` | `aci-vorzeitig` | Ich kann einen AcI mit Infinitiv Perfekt erkennen und die Vorzeitigkeit richtig übersetzen. |
 | `aci/gestern-gemeldet.yaml` | `aci-vorzeitig` | (wie oben; Schwerpunkt Kern in der Vergangenheit) |
-| `aci/sich-im-aci.yaml` | `reflexiv-im-aci` | Ich kann erklären, auf wen sich se oder suus in einem AcI bezieht (indirekt reflexiv). |
+| `aci/sich-im-aci.yaml` | `reflexiv-im-aci` | Ich kann erklären, auf wen sich sē oder suus in einem AcI bezieht (indirekt reflexiv). |
+
+Kapitel `ppp-pc` „Das Partizip Perfekt Passiv“ (`src/ppp-pc/`, Richtstufe 7-8, Inkrement 7-8):
+
+| Datei | Kompetenz | Übungen |
+|---|---|---|
+| `ppp-pc/das-brauchst-du.yaml` | recap: stammformen, adjektive-a-o-deklination, kng-kongruenz, attribut, adverbialsaetze-indikativ | `rec2-kng`, `rec2-stammform` |
+| `ppp-pc/ppp.yaml` | `ppp` | `ppp-einstieg`, `ppp-erkennen`, `ppp-zuordnen`, `ppp-kng` (choice), `ppp-wahr`, `ppp-bilden` (write) |
+| `ppp-pc/participium-coniunctum.yaml` | `participium-coniunctum` | `pc-einstieg`, `pc-bezug`, `pc-rollen` (SatzRollen mit `partizip`), `pc-kng` (choice, lateinische Form), `pc-zuordnen`, `pc-uebersetzen` |
+| `ppp-pc/attributives-partizip.yaml` | `attributives-partizip` | `attr-einstieg`, `attr-erkennen`, `attr-zuordnen`, `attr-wahr`, `attr-luecke` (choice, lateinische Form), `attr-uebersetzen` |
+| `ppp-pc/partizip-uebersetzen.yaml` | `partizip-uebersetzen` | `pu-einstieg`, `pu-faecher` (matching), `pu-sinn`, `pu-wahr`, `pu-bester`, `pu-uebersetzen` |
+
+Geschichte ab Kap. 2 (Creator): ein Jahr später; Aulus (13) begleitet den Wächter, der den Elefanten auf eine Reise
+bringt, und schreibt Flavia (12) Briefe auf Wachstafeln, ein Brief je Seite. Ort und Ziel bleiben neutral; nichts
+gegen Kap. 1, keine erfundenen Details zu Spielen oder Städten. custōs heißt weiter „Wächter“.
+
+Partizip-Regeln: Das PPP kommt von der vierten Stammform, Endungen wie bonus; passiv und vorzeitig (nie „immer“:
+Deponentien und zeitlose PPP kommen später). Ein PPP mit passiver Bedeutung bilden in der Regel Verben, die ein Akkusativobjekt haben können (kein PPP aus currere; Deponentien und unpersönliche Formen kommen später). Die Frage des PC-Bausteins hängt vom Sinn ab (Wann? Warum? Trotz was?).
+Kern Präsens + PPP → „nachdem … worden ist“ oder „… wurde“; Kern Vergangenheit → „nachdem … worden war“. Akzeptiert:
+wörtlich, Relativsatz, nachdem/weil/da, Beiordnung. Partizip und Bezugswort in Übungen auch getrennt stellen, damit
+KNG und nicht die Stellung entscheidet. In SatzRollen heißt die Rolle „Partizip (Kern eines Bausteins)“; die
+Aufgabe sagt das.
+
+Kapitel `ppa` „Das Partizip Präsens Aktiv“ (`src/ppa/`, Richtstufe 7-8, Inkrement 7-8):
+
+| Datei | Kompetenz | Übungen |
+|---|---|---|
+| `ppa/das-brauchst-du.yaml` | recap: adjektive-dritte-deklination, praesens-konsonantische-und-i-konjugation | `rec3-adjektiv`, `rec3-praesens` |
+| `ppa/partizip-praesens.yaml` | `partizip-praesens` | `ppa-einstieg`, `ppa-erkennen`, `ppa-zuordnen`, `ppa-kng` (choice, lateinische Form), `ppa-wahr`, `ppa-bilden` (write lateinisch) |
+| `ppa/pc-gleichzeitig.yaml` | `pc-gleichzeitig` | `pcg-einstieg`, `pcg-bezug`, `pcg-rollen` (SatzRollen, PPP und PPA gemischt), `pcg-form` (choice), `pcg-zuordnen`, `pcg-uebersetzen` |
+
+PPA-Regeln: Präsensstamm + -ns bzw. -nt- (laudāns, laudantis; regēns; capiēns, audiēns mit -ie-); Vokal vor -ns lang,
+vor -nt- kurz; Deklination wie ingēns (Gen. Pl. -ium, Nom./Akk. Pl. n. -ia). Abl. Sg. in der App -e (laudante);
+getrennt davon als zweite Konvention -ī, wenn das PPA wie ein reines Adjektiv gebraucht wird. Aktiv und gleichzeitig,
+kann ein eigenes Akkusativobjekt haben. Kern Präsens → „während er führt“, Kern Vergangenheit → „während er führte“.
+Fächer: wörtlich, Relativsatz, während/als, weil/da, obwohl, indem/wobei (modal), Beiordnung.
+
+Kapitel `abl-abs` „Der Ablativus absolutus“ (`src/abl-abs/`, Richtstufe 7-8, Inkrement 7-8):
+
+| Datei | Kompetenz | Übungen |
+|---|---|---|
+| `abl-abs/das-brauchst-du.yaml` | recap: ablativ-funktionen | `rec4-funktion`, `rec4-grund` |
+| `abl-abs/ablativus-absolutus.yaml` | `ablativus-absolutus` | `aa-einstieg`, `aa-erkennen` (multiple), `aa-rollen` (SatzRollen mit `ablativsubjekt`, `partizip`, Zeit), `aa-endung` (choice), `aa-sinn` (single), `aa-uebersetzen` |
+| `abl-abs/nominaler-ablativus-absolutus.yaml` | `nominaler-ablativus-absolutus` | `naa-einstieg`, `naa-erkennen`, `naa-rollen` (SatzRollen mit `ablativsubjekt`, `praedikatsnomen`), `naa-endung` (choice), `naa-uebersetzen` |
+
+Losgelöster Ablativ (Ablativus absolutus): Baustein aus Nomen im Ablativ (`ablativsubjekt`) und Partizip (`partizip`),
+beim nominalen Abl. abs. Prädikatsnomen (`praedikatsnomen`); SatzBild `baustein { kernRolle, dockRolle: adverbiale,
+dock: kern }` ohne bezugText. PPP passiv und vorzeitig, PPA gleichzeitig (Abl. Sg. -e). Fächer: Adverbialsatz,
+Präposition (nach, bei, wegen, trotz), Beiordnung; kein Relativsatz. Nominal: „sein“ im Tempus des Kerns ergänzen.
+
+Regeln 97–99 (Creator, ab Inkrement 7-8, gelten für alle Seiten): Fachbegriff in Regeln, Meldungen und Aufgaben zuerst
+deutsch, der Fachbegriff in Klammern („verbundenes Partizip (Participium coniunctum)“, „Akkusativ mit Infinitiv
+(AcI)“); zeigt das einzige Beispiel einen Sonderfall, kommt ein allgemeines dazu; zwei gültige Konventionen optisch
+getrennt, zuerst die der App, keine Tabelle mischt beide. Regel 96: Aufgaben der Selbsteinschätzung ohne Wortblock,
+Glossen und Übersetzung der Seite lösbar.
+
+Feste Begriffe (Konsistenzprüfung 7-8):
+- KNG: einmal je Seite „Fall, Zahl und Geschlecht (KNG)“, danach „KNG“; Legende „▲ zeigt das Bezugswort (gleicher
+  Fall, gleiche Zahl, gleiches Geschlecht: KNG)“. „Kasus“ allein in Meldungen ist erlaubt.
+- Plätze im Übersetzungsfächer (`faecher[].name`): „wörtlich:“, „Relativsatz:“, „Adverbialsatz …:“,
+  „Präpositionalausdruck:“, „Beiordnung:“; `texte.deutsch` immer „Deutsch:“. Beim losgelösten Ablativ kein
+  Relativsatz-Platz; das steht im Schritt-Text.
+- Sinnrichtungen: „zeitlich (temporal)“, „Grund (kausal)“, „Gegengrund (konzessiv)“, „Art und Weise (modal)“.
+- Konjunktiv der indirekten Rede nie im Fächer, nur als eigene Notiz „Auch richtig“ (satz-im-satz, gestern-gemeldet).
+- Wortbedeutungen gleich auf allen Seiten: monēre „mahnen, ermahnen“, portāre „tragen, bringen“, spectāre
+  „anschauen, zuschauen“, ambulāre „spazieren gehen“, puer „der Junge, der Knabe“, per viam „die Straße entlang“;
+  dormīre ohne vierte Stammform (kein PPP).
+- Beispielsätze mit Ablativ: Ablativ ≠ Dativ wählen (puellā, epistulā, clāmōre), damit nur eine Lesart bleibt.
 
 Je zwei Seiten für `aci-gleichzeitig` und `aci-vorzeitig`: Erkennen/dass-Satz und zwei Akkusative sind getrennte
 Prüfaussagen, ebenso Vorzeitigkeit und das deutsche Tempus nach einem Kern in der Vergangenheit.
@@ -63,7 +130,8 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   2. `erklaerung` – `SatzBild` (bzw. `ZeitLeiste`), kurzer Text, ggf. Tabelle (≤ 2 Spalten), `note` „Merke“.
   3. `woerter` – „Wörter für die Übungen“: Aussprachehinweis als `text` davor, dann `vocabulary`. Keine Notiz
      verrät eine Übung. Übungswörter ≠ Erklärwörter.
-  4. `uebung` – mind. 4 Übungen (eine davon `SatzRollen`), leicht → schwer, Mischung wechselt von Seite zu Seite.
+  4. `uebung` – mind. 4 Übungen (eine davon `SatzRollen`, außer auf Seiten, die nur Formen bilden oder nur den
+     Fächer üben: ppp, attributives-partizip, partizip-uebersetzen, partizip-praesens), leicht → schwer, Mischung wechselt von Seite zu Seite.
   5. `weiter` – 1–2 Sätze: was jetzt kannst, wie die Geschichte weitergeht (endet dort, wo die nächste Seite beginnt).
 - Höchstens 350 Wörter Erklärtext, 350 in Aufgaben und Rückmeldungen.
 - Geschichte (erfunden, im `intro` von `src/app.yaml` als erfunden gekennzeichnet): Rom, 1. Jh. n. Chr. Flavia (11)
@@ -71,7 +139,7 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   (kein Ort genannt – nicht belegt). Alle Nachrichten kommen als „jemand sagt / glaubt / hört …“, also als AcI.
   Weitere Personen ohne Namen: ein Händler (mercātor), ein Wächter (custōs), Leute am Brunnen. Seite 1: am Brunnen
   hören sie das Gerücht; 2: Leute erzählen, was der Elefant tut; 3: der Wächter meldet, wo er schon war; 4: am
-  nächsten Tag lesen sie die Meldungen von gestern; 5: wer hat ihn wirklich gesehen? – Schluss: der Elefant steht
+  nächsten Tag lesen sie die Meldungen von gestern; 5: Wer hat ihn gefüttert? – Schluss: der Elefant steht
   am Brunnen und trinkt. Flavia und Aulus werden nur auf Seite 1 mit Alter eingeführt.
 
 ## Terminology
@@ -130,6 +198,8 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   Akk.-Objekt, grauer Rahmen in der Satzzeile) mit eigenem Kern (Prädikatsinfinitiv) und Subjektsakkusativ; unten
   Übersetzung, ggf. Übersetzungsfächer und Zeiger, Legende. Schritte per „Nächster Schritt“ / „Von vorn“ (Tastatur,
   `aria-live`); nojs-Text bleibt als gefaltete Beschreibung.
+- `SatzBild`-Prop `baustein` (ab Kap. 2): `{ kernRolle, dockRolle, dock: kern | bezug, bezug, bezugText }`. Ohne Prop gilt der AcI (kernRolle praedikatsinfinitiv, dockRolle akkobjekt, dock kern). PC: kernRolle partizip, dockRolle adverbiale, dock kern, bezugText „hängt am Bezugswort: …“. Attributives Partizip: dockRolle attribut, dock bezug, bezug = Index des Nomens. Abl. abs.: dockRolle adverbiale, Gruppen ablativsubjekt + partizip. Der Kasten ist `BausteinKasten.vue`.
+- `SatzRollen`-Prop `eigeneMeldungen` (ab Kap. 2): `[{ soll, ist, text }]`, vor den eingebauten Meldungen geprüft.
 - `ZeitLeiste` (`src/components/ZeitLeiste.vue`, Anzeige): Pfeil früher → später, rote Marke = Zeit des Kerns, die
   Handlung des AcI davor (vorzeitig) oder darauf (gleichzeitig), „nachher“ grau leer. Mehrere Leisten untereinander
   (Kern heute / gestern), mit dem deutschen Tempus an jeder Handlung.
@@ -147,6 +217,10 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   | Prädikatsinfinitiv (`praedikatsinfinitiv`) | rot | doppelt |
   | AcI-Baustein (`aci`) | grau | Rahmen |
   | anderes (`anderes`) | grau | keine |
+  | Attribut (`attribut`) | violett | gewellt |
+  | Partizip (`partizip`) | magenta | dick (nicht Grün: für #536 reserviert) |
+  | Nomen im Ablativ (`ablativsubjekt`, Abl. abs.) | blau | einfach |
+  | Prädikatsnomen (`praedikatsnomen`, nominaler Abl. abs.) | rot | gestrichelt |
 
   Immer Farbe **und** Linie; jede Markierung in der Legende. Farben im Dunkelmodus heller.
 - Bei 360 px alles untereinander, Schrift groß; unten ≥ 50 px frei. Keine Szenenbilder (guess).
@@ -165,7 +239,14 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   terruī; timēre, timeō, timuī; ambulāre; intrāre; via; forum; vir, virī; amīcus; amīca; herī; stabulum; nunc; iam;
   cibus; parāre; fugere, fugiō, fūgī; currere, currō, cucurrī; saepe; ibi; subitō; tuba; canere; lavāre, lavō, lāvī;
   magnus; fessus; laetus; timidus; accūsātīvus; īnfīnītīvus; adesse, adsum; Iūlia; epistula; laudāre; nauta; tum; vocāre,
-  vocō, vocāvī; suus; is (eum, eam, eius); herī (Wiktionary: herī̆, hier herī).
+  vocō, vocāvī; suus; is (eum, eam, eius); herī (Wiktionary: herī̆, hier herī); Kap. 2: vinciō, vīnxī, vīnctum; moneō,
+  monuī, monitum; capiō, cēpī, captum; mittō, mīsī, missum; dūcō; līberō; currō, cucurrī, cursum; custōdiō; servō;
+  spectō; dominus; servus; agricola; bonus; legō, lēgī, lēctum; colligō, collēgī, collēctum; emō, ēmī, ēmptum; scrībō,
+  scrīpsī, scrīptum; inveniō, invēnī, inventum; dōnum; edō, ēdī, ēsum; quiētus; maneō, mānsī; tamen; labōrō; fugiō,
+  fūgī; trīstis. Kap. 3: ingēns, ingentis; regō, rēxī, rēctum; rīdeō, rīsī; homō, hominis; animal, animālis; bibō; PPA
+  laudāns, monēns, regēns, capiēns, audiēns, vocāns, spectāns, dūcēns, bibēns, legēns, dormiēns, currēns, clāmāns,
+  rīdēns, terrēns, mittēns, līberāns. Kap. 4: Cicerō, -ōnis; cōnsul, -is; dux, ducis; Caesar, -aris; comes, comitis;
+  vīvus; invītus; īrātus; timor, -ōris; cūra; locus; tūtus; nox, noctis.
 
 ## Adding a chapter or round
 

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Partizip Perfekt Passiv
+summary: "Das Partizip Perfekt Passiv (PPP) bilden und als Doppelwesen erkennen, das verbundene Partizip (Participium coniunctum) und das attributive Partizip bestimmen und mit dem Übersetzungsfächer übersetzen."
+pages: [das-brauchst-du, ppp, participium-coniunctum, attributives-partizip, partizip-uebersetzen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ppp-pc/ppp/#ppp-erkennen
+        - /ppp-pc/ppp/#ppp-kng
+        - /ppp-pc/participium-coniunctum/#pc-rollen
+    - exercises:
+        - /ppp-pc/participium-coniunctum/#pc-kng
+        - /ppp-pc/attributives-partizip/#attr-zuordnen
+        - /ppp-pc/attributives-partizip/#attr-luecke
+    - exercises:
+        - /ppp-pc/partizip-uebersetzen/#pu-faecher
+        - /ppp-pc/partizip-uebersetzen/#pu-wahr

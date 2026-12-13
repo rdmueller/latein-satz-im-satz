@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: partizipien
@@ -184,7 +184,7 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Komponenten erweitern (selbst): SatzBild mit allgemeinem Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern/Bezugswort, Bezugswort-Etikett), SatzRollen mit eigenen Meldungen je Fehlpaar, neue Rollen (partizip, attribut, ablativ-subjekt) in rollen.yaml; Tests; alte Seiten unverändert
-- [ ] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
+- [x] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
 - [ ] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
 - [ ] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
 - [ ] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)

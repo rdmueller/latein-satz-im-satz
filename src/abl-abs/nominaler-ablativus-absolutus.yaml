@@ -1,0 +1,337 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Baustein ohne Partizip
+description: "Den losgelösten Ablativ ohne Partizip (nominaler Ablativus absolutus) wie Cicerōne cōnsule erkennen und mit „sein“ oder einer Präposition übersetzen."
+competencies: [nominaler-ablativus-absolutus]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brief von unterwegs
+    blocks:
+      - type: text
+        text: |
+          Aulus schreibt von unterwegs: „Mē invītō elephantus in viam currit.“ Dabei heißt *mē* „ich, mich“ (hier im
+          Ablativ), *invītus* „unwillig“ und *in viam* „auf die Straße“.
+
+          Nach dieser Seite kannst du einen Baustein im Ablativ übersetzen, in dem gar kein Partizip steht. Auf der Seite
+          davor hast du den losgelösten Ablativ mit Partizip kennengelernt.
+      - type: single-choice
+        id: naa-einstieg
+        text: "„Mē invītō elephantus in viam currit.“ Was meint Aulus mit mē invītō?"
+        options:
+          - text: Der Elefant ist unwillig.
+            correct: false
+            info: "elephantus steht im Nominativ, invītō im Ablativ. Zu welchem Wort im Ablativ passt invītō?"
+          - text: Der Elefant läuft mit Aulus zusammen.
+            correct: false
+            info: "„Mit mir“ hieße mēcum. Hier stehen zwei Wörter im Ablativ ohne Präposition. Was sagt invītō über Aulus?"
+          - text: Aulus will es nicht.
+            correct: true
+            info: "mē und invītō stehen beide im Ablativ: Aulus ist unwillig, der Elefant läuft trotzdem."
+        explanation: "Gegen Aulus' Willen läuft der Elefant auf die Straße: obwohl Aulus es nicht will."
+  - type: section
+    id: erklaerung
+    title: Nomen und Nomen im Ablativ
+    blocks:
+      - type: text
+        text: |
+          *mē invītō* ist ein losgelöster Ablativ, aber ohne Partizip: ein **losgelöster Ablativ ohne Partizip
+          (nominaler Ablativus absolutus)**. Zwei Wörter im Ablativ gehören zusammen: ein Nomen und ein zweites Nomen
+          oder ein Adjektiv. Das zweite sagt, was oder wie das erste ist; es ist der Kern des Bausteins, das
+          **Prädikatsnomen**. Ein Partizip von *esse* gibt es im klassischen Latein nicht; darum ergänzt du im Deutschen
+          „sein“. Der Baustein dockt als adverbiale Bestimmung an den Kern an und ist gleichzeitig mit ihm.
+      - type: vue-component
+        component: SatzBild
+        props:
+          rollen: { data: rollen }
+          satz:
+            - { text: Custōde, rolle: ablativsubjekt, imAci: true }
+            - { text: duce, rolle: praedikatsnomen, imAci: true }
+            - { text: elephantus, rolle: subjekt }
+            - { text: per viam, rolle: adverbiale }
+            - { text: ambulat, rolle: praedikat }
+          aciFrage: "Hier: Wie? (je nach Sinn auch Wann? oder Warum?) – ein ganzer Satz als adverbiale Bestimmung"
+          baustein:
+            kernRolle: praedikatsnomen
+            dockRolle: adverbiale
+            dock: kern
+          deutsch: Unter der Führung des Wächters geht der Elefant über die Straße.
+          faecher:
+            - { name: "mit „sein“:", text: "Während der Wächter Anführer ist, geht der Elefant über die Straße." }
+            - { name: "mit „als“:", text: "Mit dem Wächter als Anführer geht der Elefant über die Straße." }
+            - {
+                name: "kein Relativsatz:",
+                text: "Im Hauptsatz steht kein Bezugswort, an das ein „der …“ anschließen könnte.",
+              }
+          schritte:
+            - "Der Satz: Custōde duce elephantus per viam ambulat."
+            - "Der Kern ist ambulat (er geht)."
+            - "Am Kern docken an: elephantus (Wer?), per viam (Wo?) und der Baustein im Ablativ (hier: Wie?)."
+            - "Im Baustein ist duce der Kern: ein Nomen, das sagt, was der Wächter ist (Prädikatsnomen). Custōde ist das Nomen im Ablativ."
+            - "Übersetzung mit Präposition: unter der Führung des Wächters. Mit „sein“: während der Wächter Anführer ist."
+          texte:
+            weiter: Nächster Schritt ▶
+            vorn: Von vorn
+            schritt: Schritt {n} von {m}
+            kern: Kern
+            aci: "losgelöster Ablativ ohne Partizip – ein Satz im Satz"
+            aciKern: Kern des Bausteins
+            deutsch: "Deutsch:"
+            faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
+            legende: "Legende:"
+        nojs: |
+          Satzbild zu „Custōde duce elephantus per viam ambulat.“ (Unter der Führung des Wächters geht der Elefant über
+          die Straße.) Kern ist ambulat. Am Kern docken an: elephantus (Subjekt), per viam (adverbiale Bestimmung) und
+          der Baustein Custōde duce (adverbiale Bestimmung, hier: Wie?). Im Baustein ist duce der Kern, ein
+          Prädikatsnomen (rot, gestrichelt), Custōde das Nomen im Ablativ (blau). Übersetzungsfächer: mit „sein“
+          „Während der Wächter Anführer ist, …“, mit „als“ „Mit dem Wächter als Anführer …“; kein Relativsatz.
+      - type: definition
+        term: nominaler Ablativus absolutus
+        explanation: "Losgelöster Ablativ ohne Partizip: ein Nomen und ein Prädikatsnomen (Nomen oder Adjektiv) im Ablativ; im Deutschen ergänzt man „sein“."
+      - type: table
+        caption: "Losgelöster Ablativ ohne Partizip: Beispiele"
+        header: [Latein, Deutsch]
+        rows:
+          - ["*Cicerōne cōnsule* (Nomen + Nomen)", "als Cicero Konsul war; unter dem Konsulat Ciceros"]
+          - ["*Caesare duce* (Nomen + Nomen)", "als Caesar Anführer war; unter der Führung Caesars"]
+          - ["*puerō vīvō* (Nomen + Adjektiv)", "als der Junge noch lebte; zu Lebzeiten des Jungen"]
+          - ["*mē invītō* (Pronomen + Adjektiv)", "obwohl ich nicht wollte; gegen meinen Willen"]
+      - type: text
+        text: |
+          Die Römer nannten ein Jahr oft nach den Konsuln, die damals regierten: *Cicerōne cōnsule* meint das Jahr
+          63 v. Chr., in dem Cicero Konsul war.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Zwei Wörter im Ablativ ohne Präposition und ohne Partizip, von denen das zweite sagt, was oder wie das
+              erste ist: Das ist ein losgelöster Ablativ ohne Partizip (nominaler Ablativus absolutus). Im Deutschen
+              ergänzt du „sein“ im Tempus des Kerns („als Cicero Konsul war“) oder nimmst eine Präposition („unter“,
+              „gegen“, „mit … als“).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (*comite* wie „komite“, *duce* wie „duke“), v wie w (*vīvō* wie „wiwo“)."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: dux
+            forms: [ducis]
+            gender: m
+            source: der Anführer, der Führer
+          - target: comes
+            forms: [comitis]
+            gender: m
+            source: der Begleiter
+          - target: invītus
+            forms: [invīta, invītum]
+            source: unwillig
+          - target: īrātus
+            forms: [īrāta, īrātum]
+            source: zornig
+          - target: quaerō
+            forms: [quaerere, quaesīvī]
+            source: suchen
+          - target: dūcō
+            forms: [dūcere, dūxī, ductum]
+            source: führen
+          - target: ambulō
+            forms: [ambulāre, ambulāvī]
+            source: gehen, spazieren
+          - target: via
+            forms: [viae]
+            gender: f
+            source: der Weg, die Straße
+          - target: stabulum
+            forms: [stabulī]
+            gender: n
+            source: der Stall
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: naa-erkennen
+        text: In welchem Satz steht ein losgelöster Ablativ ohne Partizip (nominaler Ablativus absolutus)?
+        options:
+          - text: Servō vocātō puerī ad stabulum ambulant.
+            correct: false
+            info: "vocātō ist ein Partizip Perfekt Passiv (PPP). Welcher Satz hat zwei Ablative ganz ohne Partizip?"
+          - text: Servus dux puerōrum est.
+            correct: false
+            info: "Hier stehen servus und dux im Nominativ, und est steht da. Welcher Satz hat dafür zwei Ablative?"
+          - text: Servō duce puerī ad stabulum ambulant.
+            correct: true
+            info: "servō und duce: zwei Nomen im Ablativ ohne Präposition, das zweite sagt, was der Sklave ist."
+          - text: Cum servō puerī ad stabulum ambulant.
+            correct: false
+            info: "servō steht nach cum und gehört so zum Hauptsatz. Wo stehen zwei Ablative ohne Präposition?"
+        explanation: "Servō duce: Unter der Führung des Sklaven gehen die Jungen zum Stall."
+      - type: vue-component
+        component: SatzRollen
+        id: naa-rollen
+        props:
+          rollen: { data: rollen }
+          auswahl: [subjekt, praedikat, akkobjekt, adverbiale, ablativsubjekt, praedikatsnomen]
+          saetze:
+            - gruppen:
+                - { text: Aulō, rolle: ablativsubjekt }
+                - { text: comite, rolle: praedikatsnomen }
+                - { text: custōs, rolle: subjekt }
+                - { text: elephantum, rolle: akkobjekt }
+                - { text: dūcit, rolle: praedikat }
+              deutsch: Mit Aulus als Begleiter führt der Wächter den Elefanten.
+            - gruppen:
+                - { text: Custōs, rolle: subjekt }
+                - { text: dominō, rolle: ablativsubjekt }
+                - { text: invītō, rolle: praedikatsnomen }
+                - { text: elephantum, rolle: akkobjekt }
+                - { text: līberat, rolle: praedikat }
+              deutsch: Gegen den Willen des Herrn befreit der Wächter den Elefanten.
+            - gruppen:
+                - { text: Īrātō, rolle: praedikatsnomen }
+                - { text: custōde, rolle: ablativsubjekt }
+                - { text: puerī, rolle: subjekt }
+                - { text: ad stabulum, rolle: adverbiale }
+                - { text: currunt, rolle: praedikat }
+              deutsch: Weil der Wächter zornig ist, laufen die Jungen zum Stall.
+            - gruppen:
+                - { text: Puellā, rolle: ablativsubjekt }
+                - { text: duce, rolle: praedikatsnomen }
+                - { text: puerī, rolle: subjekt }
+                - { text: elephantum, rolle: akkobjekt }
+                - { text: quaerunt, rolle: praedikat }
+              deutsch: Unter der Führung des Mädchens suchen die Jungen den Elefanten.
+          aufgabe: "Gib jedem Wort seine Rolle. Im Baustein ohne Partizip ist das Wort, das sagt, was oder wie jemand ist, der Kern (Rolle „Prädikatsnomen“); das Nomen, von dem es das sagt, hat die Rolle „Nomen im Ablativ“."
+          gruppe: Rolle von {w}
+          eigeneMeldungen:
+            - {
+                soll: ablativsubjekt,
+                ist: praedikatsnomen,
+                text: "Über {w} sagt das andere Wort im Ablativ etwas. Welche Rolle hat {w} dann?",
+              }
+            - {
+                soll: praedikatsnomen,
+                ist: ablativsubjekt,
+                text: "{w} sagt, was oder wie jemand ist. Welche Rolle hat so ein Wort im Baustein?",
+              }
+            - {
+                soll: ablativsubjekt,
+                ist: adverbiale,
+                text: "Zu {w} gehört ein zweites Wort im Ablativ. Welche Rolle hat das Nomen darin?",
+              }
+            - {
+                soll: praedikatsnomen,
+                ist: adverbiale,
+                text: "Der ganze Baustein ist die adverbiale Bestimmung. Welche Rolle hat {w} darin?",
+              }
+            - { soll: ablativsubjekt, ist: subjekt, text: "{w} steht im Ablativ. Welches Wort steht im Nominativ?" }
+          meldungen:
+            vertauscht: "Prüf die Kasus noch einmal. Welches Wort steht im Akkusativ?"
+            nominativ: "{w} steht im Nominativ. Welche Rolle hat der Nominativ?"
+            akkObjekt: "{w} steht im Akkusativ. Auf welche Frage antwortet {w}?"
+            akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
+            infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
+            kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
+            zeit: "Die Rollen stimmen. Welches Zeitverhältnis hat der Baustein?"
+            sonst: "Welchen Kasus hat {w}, und hat es eine Personalendung?"
+        examples:
+          accepted:
+            - { answer: { rollen: [ablativsubjekt, praedikatsnomen, subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { rollen: [praedikatsnomen, ablativsubjekt, subjekt, adverbiale, praedikat] }, seed: 3 }
+          rejected:
+            - { answer: { rollen: [praedikatsnomen, ablativsubjekt, subjekt, akkobjekt, praedikat] }, seed: 1 }
+            - { answer: { rollen: [ablativsubjekt, praedikatsnomen, subjekt, adverbiale, praedikat] }, seed: 3 }
+      - type: language-task
+        id: naa-endung
+        languages: { source: de, target: la }
+        mode: choice
+        task: Wähle die lateinische Form, die zum deutschen Satz passt.
+        items:
+          - source: "Unter der Führung des Sklaven gehen die Mädchen zum Stall."
+            target: "Servō [duce] puellae ad stabulum ambulant."
+            distractors: [[dux, ducem]]
+            mistakes:
+              - answer: dux
+                message: "dux ist Nominativ, das Subjekt ist aber puellae. Welchen Kasus hat servō?"
+              - answer: ducem
+                message: "ducem ist Akkusativ. Welchen Kasus hat servō?"
+          - source: "Gegen den Willen des Herrn ruft das Mädchen den Elefanten."
+            target: "Dominō [invītō] puella elephantum vocat."
+            distractors: [[invītum, invītus]]
+            mistakes:
+              - answer: invītum
+                message: "Dann wäre der Elefant unwillig. Wer will es nicht?"
+              - answer: invītus
+                message: "invītus ist Nominativ. Welchen Kasus hat dominō?"
+          - source: "Mit dem Jungen als Begleiter geht der Wächter über die Straße."
+            target: "[Puerō] comite custōs per viam ambulat."
+            distractors: [[Puer, Puerum]]
+            mistakes:
+              - answer: Puer
+                message: "Dann hätte der Satz zwei Subjekte. Welchen Kasus hat comite?"
+              - answer: Puerum
+                message: "Puerum ist Akkusativ. Welchen Kasus hat comite?"
+      - type: language-task
+        id: naa-uebersetzen
+        languages: { source: de, target: la }
+        direction: to-source
+        task: Übersetze ins Deutsche. Satzzeichen musst du nicht genau setzen.
+        form: { punctuation: ok, case: hint, accents: ok }
+        items:
+          - target: Aulō comite custōs elephantum dūcit.
+            source: "Mit Aulus als (Begleiter|Gefährten) führt (der|ein) Wächter den Elefanten."
+            accepted:
+              - "In Begleitung von Aulus führt der Wächter den Elefanten."
+              - "In Begleitung des Aulus führt der Wächter den Elefanten."
+              - "Der Wächter führt den Elefanten mit Aulus als Begleiter."
+              - "Der Wächter führt den Elefanten in Begleitung von Aulus."
+              - "Während Aulus Begleiter ist, führt der Wächter den Elefanten."
+              - "Aulus ist Begleiter, und der Wächter führt den Elefanten."
+              - "Aulus ist der Begleiter, und der Wächter führt den Elefanten."
+            examples:
+              accepted:
+                [
+                  "Mit Aulus als Gefährten führt ein Wächter den Elefanten.",
+                  "in Begleitung von Aulus führt der Wächter den Elefanten",
+                ]
+            mistakes:
+              - answer: "Aulus führt als Begleiter den Elefanten."
+                message: "Aulō steht im Ablativ und ist nicht das Subjekt. Wer führt den Elefanten?"
+              - answer: "Der Wächter führt den Elefanten zu Aulus."
+                message: "Vor Aulō steht keine Präposition: Zwei Ablative bilden einen Baustein. Was ist Aulus hier?"
+          - target: Custōde īrātō puellae nōn clāmant.
+            source: "(Weil|Da|Während|Solange) der Wächter (zornig|wütend) ist, (schreien|rufen) die Mädchen nicht."
+            accepted:
+              - "Die Mädchen schreien nicht, weil der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, während der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, solange der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, weil der Wächter wütend ist."
+              - "Wegen des Zorns des Wächters schreien die Mädchen nicht."
+              - "Wegen des zornigen Wächters schreien die Mädchen nicht."
+              - "Der Wächter ist zornig, und die Mädchen schreien nicht."
+              - "Der Wächter ist zornig, und deshalb schreien die Mädchen nicht."
+            examples:
+              accepted:
+                [
+                  "Da der Wächter wütend ist, rufen die Mädchen nicht.",
+                  "Der Wächter ist zornig und deshalb schreien die Mädchen nicht",
+                ]
+            mistakes:
+              - answer: "Der zornige Wächter schreit die Mädchen nicht an."
+                message: "custōde steht im Ablativ und ist nicht das Subjekt. Wer schreit nicht?"
+              - answer: "Weil der Wächter zornig war, schreien die Mädchen nicht."
+                message: "Der Baustein ist gleichzeitig, und der Kern clāmant steht im Präsens. Welche Form von „sein“ passt?"
+              - answer: "Weil der Wächter zornig, schreien die Mädchen nicht."
+                message: "Im Nebensatz fehlt ein Verb. Welches Verb ergänzt du beim Baustein ohne Partizip?"
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Jetzt übersetzt du einen losgelösten Ablativ auch ohne Partizip. Damit kennst du alle Bausteine dieses
+          Kapitels; wie die Reise weitergeht, erzählt Aulus in späteren Briefen.

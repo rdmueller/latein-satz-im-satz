@@ -81,7 +81,7 @@ blocks:
           Relativsatz oder wörtlich: „die gesammelten Früchte“.
       - type: table
         caption: Wo dockt das Partizip an?
-        header: [Participium coniunctum, Attribut]
+        header: [verbundenes Partizip (Participium coniunctum), Attribut]
         rows:
           - ["dockt am Kern an: Wann? Warum? Trotz was?", "dockt am Nomen an: Was für …?"]
           - [
@@ -95,7 +95,7 @@ blocks:
           - type: text
             text: |
               Frag, was das Partizip sagt: Beschreibt es nur sein Nomen („Was für …?“), ist es ein Attribut. Sagt es,
-              wann oder warum das Geschehen am Kern passiert, ist es ein Participium coniunctum. Oft passen beide
+              wann oder warum das Geschehen am Kern passiert, ist es ein verbundenes Partizip (Participium coniunctum). Oft passen beide
               Lesarten; dann entscheidet der Sinn, und beide Übersetzungen können richtig sein.
   - type: section
     id: woerter
@@ -214,7 +214,7 @@ blocks:
                 ]
             mistakes:
               - answer: "Aulus gibt dem Elefanten die Geschenke, die er gekauft hat."
-                message: "Das ist schon fast richtig, aber das PPP ist passiv: Mit den Geschenken ist etwas geschehen. Wie heißt das mit „worden“?"
+                message: "Das ist schon fast richtig, aber das Partizip Perfekt Passiv (PPP) ist passiv: Mit den Geschenken ist etwas geschehen. Wie heißt das mit „worden“?"
               - answer: "Aulus gibt dem gekauften Elefanten die Geschenke."
                 message: "ēmpta hat die Endung von dōna (Akk. Pl. n.), nicht von elephantō. Welches Wort beschreibt das Partizip?"
   - type: section

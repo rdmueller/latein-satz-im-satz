@@ -39,7 +39,7 @@ blocks:
           Lateinischen steckt dieser Satz als **ein Baustein** im großen Satz. Er dockt an den **Kern** *dīcit* an, so
           wie ein Akkusativobjekt: Wen oder was sagt der Händler?
 
-          Geh das Satzbild Schritt für Schritt durch und überleg vor jedem Klick, was als Nächstes kommt.
+          Geh das Satzbild Schritt für Schritt durch.
       - type: vue-component
         component: SatzBild
         props:
@@ -82,17 +82,17 @@ blocks:
         explanation: "Akkusativ mit Infinitiv (lateinisch accūsātīvus cum īnfīnītīvō): ein Satz im Satz aus einem Akkusativ und einem Infinitiv. Er dockt wie ein Akkusativobjekt an den Kern an."
       - type: definition
         term: Subjektsakkusativ
-        explanation: "Der Akkusativ im AcI, der etwas tut: das „Subjekt“ des AcI (elephantum)."
+        explanation: "Der Akkusativ im Akkusativ mit Infinitiv (AcI), der etwas tut: das „Subjekt“ des AcI (elephantum)."
       - type: definition
         term: Prädikatsinfinitiv
-        explanation: "Der Infinitiv im AcI: das „Prädikat“ und der Kern des AcI (venīre)."
+        explanation: "Der Infinitiv im Akkusativ mit Infinitiv (AcI): das „Prädikat“ und der Kern des AcI (venīre)."
       - type: text
         text: |
           Im dass-Satz wird der Subjektsakkusativ zum Subjekt (Nominativ) und der Prädikatsinfinitiv zum Prädikat mit
           Personalendung. Der Infinitiv Präsens zeigt: Beides geschieht zur selben Zeit. Steht der Kern im Präsens,
           steht also auch der dass-Satz im Präsens.
       - type: table
-        caption: Nach diesen Verben kann ein AcI stehen
+        caption: Nach diesen Verben kann ein Akkusativ mit Infinitiv (AcI) stehen
         header: [Verben …, Beispiele]
         rows:
           - [des Sagens, "dīcere – sagen, nūntiāre – melden"]
@@ -172,21 +172,21 @@ blocks:
     blocks:
       - type: single-choice
         id: sis-erkennen
-        text: In welchem Satz steckt ein AcI?
+        text: In welchem Satz steckt ein Akkusativ mit Infinitiv (AcI)?
         options:
           - text: Custōs puerum videt.
             correct: false
-            info: "Ein Akkusativ allein ist ein Akkusativobjekt, so wie in „Puella virum audit“ (Das Mädchen hört den Mann). Was fehlt hier zum AcI?"
+            info: "Ein Akkusativ allein ist ein Akkusativobjekt, so wie in „Puella virum audit“ (Das Mädchen hört den Mann). Was fehlt hier zum Akkusativ mit Infinitiv (AcI)?"
           - text: Puer clāmāre potest.
             correct: false
-            info: "Ein Infinitiv bei potest (er kann) ist kein AcI, so wie in „Vir dormīre potest“ (Der Mann kann schlafen). Welcher Kasus fehlt hier?"
+            info: "Ein Infinitiv bei potest (er kann) ist kein Akkusativ mit Infinitiv (AcI), so wie in „Vir dormīre potest“ (Der Mann kann schlafen). Welcher Kasus fehlt hier?"
           - text: Puella audit custōdem clāmāre.
             correct: true
-            info: "audit ist ein Verb des Wahrnehmens. custōdem (Akkusativ) und clāmāre (Infinitiv) bilden den AcI: Das Mädchen hört, dass der Wächter schreit."
+            info: "audit ist ein Verb des Wahrnehmens. custōdem (Akkusativ) und clāmāre (Infinitiv) bilden den Akkusativ mit Infinitiv (AcI): Das Mädchen hört, dass der Wächter schreit."
           - text: Custōs clāmat.
             correct: false
-            info: "Ohne Akkusativ und Infinitiv gibt es keinen AcI, so wie in „Vir dormit“ (Der Mann schläft). Welche zwei Formen suchst du?"
-        explanation: "Ein AcI braucht einen Akkusativ, der etwas tut, einen Infinitiv und einen passenden Kern."
+            info: "Ohne Akkusativ und Infinitiv gibt es keinen Akkusativ mit Infinitiv (AcI), so wie in „Vir dormit“ (Der Mann schläft). Welche zwei Formen suchst du?"
+        explanation: "Ein Akkusativ mit Infinitiv (AcI) braucht einen Akkusativ, der etwas tut, einen Infinitiv und einen passenden Kern."
       - type: vue-component
         component: SatzRollen
         id: sis-rollen
@@ -223,14 +223,14 @@ blocks:
                 - { text: clāmāre, rolle: praedikatsinfinitiv }
                 - { text: audit, rolle: praedikat }
               deutsch: Der Wächter hört, dass die Jungen schreien.
-          aufgabe: Gib jedem Wort seine Rolle im Satz. Nicht in jedem Satz steckt ein AcI.
+          aufgabe: Gib jedem Wort seine Rolle im Satz. Nicht in jedem Satz steckt ein Akkusativ mit Infinitiv (AcI).
           gruppe: Rolle von {w}
           meldungen:
-            vertauscht: "Der Subjektsakkusativ tut im AcI etwas, ein Akkusativobjekt wird behandelt, so wie elephantum in „Mercātor dīcit elephantum venīre“ etwas tut. Wer tut in deinem Satz etwas?"
+            vertauscht: "Der Subjektsakkusativ tut im Akkusativ mit Infinitiv (AcI) etwas, ein Akkusativobjekt wird behandelt, so wie elephantum in „Mercātor dīcit elephantum venīre“ etwas tut. Wer tut in deinem Satz etwas?"
             nominativ: "{w} steht im Nominativ. Das Wort im Nominativ ist das Subjekt des ganzen Satzes, so wie mercātor in „Mercātor dīcit elephantum venīre“. Welches Wort steht im Akkusativ und gehört zum Infinitiv?"
-            akkObjekt: "{w} ist ein Akkusativ, und ein Infinitiv gehört dazu. Zusammen sind sie ein Satz im Satz, so wie elephantum venīre (der Elefant kommt). Welche Rolle hat ein Akkusativ, der im AcI etwas tut?"
-            akkSubjekt: "{w} steht im Akkusativ. Das Subjekt des ganzen Satzes steht im Nominativ, so wie mercātor. Welche Rolle hat ein Akkusativ, der im AcI etwas tut?"
-            infinitivKern: "{w} ist ein Infinitiv. Im AcI ist der Infinitiv der Kern des AcI, nicht der Kern des ganzen Satzes, so wie venīre in „Mercātor dīcit elephantum venīre“. Welches Verb hat eine Personalendung?"
+            akkObjekt: "{w} ist ein Akkusativ, und ein Infinitiv gehört dazu. Zusammen sind sie ein Satz im Satz, so wie elephantum venīre (der Elefant kommt). Welche Rolle hat ein Akkusativ, der im Akkusativ mit Infinitiv (AcI) etwas tut?"
+            akkSubjekt: "{w} steht im Akkusativ. Das Subjekt des ganzen Satzes steht im Nominativ, so wie mercātor. Welche Rolle hat ein Akkusativ, der im Akkusativ mit Infinitiv (AcI) etwas tut?"
+            infinitivKern: "{w} ist ein Infinitiv. Im Akkusativ mit Infinitiv (AcI) ist der Infinitiv der Kern des AcI, nicht der Kern des ganzen Satzes, so wie venīre in „Mercātor dīcit elephantum venīre“. Welches Verb hat eine Personalendung?"
             kernInfinitiv: "{w} hat eine Personalendung: -t heißt „er, sie, es“. Ein Verb mit Personalendung ist der Kern des ganzen Satzes, so wie dīcit. Welches Wort ist der Infinitiv?"
             zeit: "Schau auf die Endung des Infinitivs: -re heißt „zur selben Zeit wie der Kern“, -isse heißt „vorher“. Welche Endung hat der Infinitiv hier?"
             sonst: "Prüf {w} mit diesen Regeln: Wort im Nominativ = Subjekt, Verb mit Personalendung = Kern, Akkusativ allein = Akkusativobjekt, Akkusativ mit Infinitiv = Subjektsakkusativ und Prädikatsinfinitiv, so wie in „Mercātor dīcit elephantum venīre“. Welche Regel passt zu {w}?"

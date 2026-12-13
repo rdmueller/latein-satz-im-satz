@@ -95,7 +95,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Wörtlich oder mit Relativsatz kannst du ein Participium coniunctum fast immer übersetzen; oft klingt
+              Wörtlich oder mit Relativsatz kannst du ein verbundenes Partizip (Participium coniunctum) fast immer übersetzen; oft klingt
               das aber holprig. Probier die Sinnrichtungen aus und nimm die, die im Zusammenhang am besten passt.
               Mehrere Übersetzungen können richtig sein.
   - type: section
@@ -165,7 +165,7 @@ blocks:
         explanation: "Der Junge sieht den großen Elefanten; der Schreck ist der Grund, warum er flieht."
       - type: true-false
         id: pu-wahr
-        text: "Für ein Participium coniunctum gibt es genau eine richtige Übersetzung."
+        text: "Für ein verbundenes Partizip (Participium coniunctum) gibt es genau eine richtige Übersetzung."
         answer: false
         hint: Denk an den Übersetzungsfächer im Satzbild.
         explanation: "Meist passen mehrere Übersetzungen; der Zusammenhang zeigt, welche am besten klingt."
@@ -234,5 +234,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt kennst du den ganzen Übersetzungsfächer für das PPP. Im nächsten Kapitel lernt Aulus ein Partizip, das
+          Jetzt kennst du den ganzen Übersetzungsfächer für das Partizip Perfekt Passiv (PPP). Im nächsten Kapitel lernt Aulus ein Partizip, das
           zur selben Zeit geschieht wie der Kern: das Partizip Präsens Aktiv.

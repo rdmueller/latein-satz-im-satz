@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein Partizip mit Bezugswort
-description: "Das Participium coniunctum mit PPP erkennen, sein Bezugswort über KNG finden und es vorzeitig übersetzen."
+description: "Das verbundene Partizip (Participium coniunctum) mit Partizip Perfekt Passiv (PPP) erkennen, sein Bezugswort über KNG finden und es vorzeitig übersetzen."
 competencies: [participium-coniunctum]
 blocks:
   - type: section
@@ -13,7 +13,7 @@ blocks:
           *ad custōdem* „zum Wächter“ und *venit* „er kommt“.
 
           Nach dieser Seite kannst du ein Partizip als Satz im Satz erkennen, sein Bezugswort finden und es
-          übersetzen. Auf der Seite davor hast du das PPP gebildet.
+          übersetzen. Auf der Seite davor hast du das Partizip Perfekt Passiv (PPP) gebildet.
       - type: single-choice
         id: pc-einstieg
         text: "„Elephantus vocātus ad custōdem venit.“ Wer ist gerufen worden?"
@@ -79,7 +79,7 @@ blocks:
           (Nominativ Singular männlich). Kern des Bausteins ist das PPP vocātus (magenta, dick unterstrichen): passiv
           und vorzeitig. Übersetzungsfächer: wörtlich „Der gerufene Elefant kommt zum Wächter.“ oder mit „nachdem“.
       - type: definition
-        term: Participium coniunctum
+        term: verbundenes Partizip (Participium coniunctum)
         explanation: "„Verbundenes Partizip“: ein Partizip, das über KNG an einem Bezugswort im Satz hängt und zugleich als adverbiale Bestimmung zum Kern gehört; darum kann man es wie einen eigenen Satz übersetzen."
       - type: vue-component
         component: ZeitLeiste
@@ -111,14 +111,14 @@ blocks:
           - type: text
             text: |
               Such zum Partizip das Bezugswort mit gleichem Kasus, Numerus und Genus, nicht einfach das nächste
-              Nomen. Das PPP ist passiv und vorzeitig: Steht der Kern im Präsens, heißt es „nachdem … worden ist“,
+              Nomen. Das Partizip Perfekt Passiv (PPP) ist passiv und vorzeitig: Steht der Kern im Präsens, heißt es „nachdem … worden ist“,
               steht er in der Vergangenheit, „nachdem … worden war“.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k (*currit* wie „kurrit“), v wie w. Aus der vierten Stammform bildest du das PPP."
+        text: "Aussprache: c wie k (*currit* wie „kurrit“), v wie w. Aus der vierten Stammform bildest du das Partizip Perfekt Passiv (PPP)."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -261,7 +261,7 @@ blocks:
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
             infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
-            zeit: "Das PPP ist vorzeitig. Welches Zeitverhältnis passt?"
+            zeit: "Das Partizip Perfekt Passiv (PPP) ist vorzeitig. Welches Zeitverhältnis passt?"
             sonst: "Nominativ = Subjekt, Akkusativ = Akkusativobjekt, Personalendung = Kern, vierte Stammform mit Endung wie bonus = Partizip. Welche Regel passt zu {w}?"
         examples:
           accepted:
@@ -347,9 +347,9 @@ blocks:
                 ["Der erschrockene Junge läuft zum Herrn.", "weil der Junge erschreckt worden ist läuft er zum Herrn"]
             mistakes:
               - answer: "Nachdem der Junge erschreckt hat, läuft er zum Herrn."
-                message: "Das PPP ist passiv: Mit dem Jungen ist etwas geschehen. Wie heißt das mit „worden“?"
+                message: "Das Partizip Perfekt Passiv (PPP) ist passiv: Mit dem Jungen ist etwas geschehen. Wie heißt das mit „worden“?"
               - answer: "Während der Junge erschreckt wird, läuft er zum Herrn."
-                message: "Das PPP ist vorzeitig: Das Erschrecken lag vorher. Welche Subjunktion zeigt „vorher“?"
+                message: "Das Partizip Perfekt Passiv (PPP) ist vorzeitig: Das Erschrecken lag vorher. Welche Subjunktion zeigt „vorher“?"
           - target: Custōs servum līberātum laudāvit.
             source: "(Der|Ein) Wächter lobte den (Sklaven|Diener), nachdem (dieser|er) befreit worden war."
             accepted:

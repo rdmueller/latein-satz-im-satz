@@ -28,6 +28,7 @@ const cls = computed(() => (props.blank ? [] : klassen(props.farbe, props.linie)
   --rw-tuerkis: #0b7f86;
   --rw-orange: #b65a00;
   --rw-violett: #7a3fb0;
+  --rw-magenta: #b0177a;
   --rw-grau: #6b6b6b;
   text-underline-offset: 0.3em;
   text-decoration-thickness: 2px;
@@ -42,6 +43,7 @@ const cls = computed(() => (props.blank ? [] : klassen(props.farbe, props.linie)
     --rw-tuerkis: #6fd6dc;
     --rw-orange: #ffb766;
     --rw-violett: #c9a2ff;
+    --rw-magenta: #ff8ad0;
     --rw-grau: #b0b0b0;
   }
 }
@@ -62,6 +64,9 @@ const cls = computed(() => (props.blank ? [] : klassen(props.farbe, props.linie)
 }
 .rw-farbe-violett {
   --rw-c: var(--rw-violett);
+}
+.rw-farbe-magenta {
+  --rw-c: var(--rw-magenta);
 }
 .rw-farbe-grau {
   --rw-c: var(--rw-grau);
@@ -95,6 +100,11 @@ const cls = computed(() => (props.blank ? [] : klassen(props.farbe, props.linie)
   background-size: 100% 2px;
   background-position: 0 100%;
   background-repeat: no-repeat;
+}
+.rw-linie-dick {
+  text-decoration: underline solid var(--rw-c);
+  text-decoration-thickness: 5px;
+  font-weight: 700;
 }
 .rw-linie-rahmen {
   border: 2px solid var(--rw-c);

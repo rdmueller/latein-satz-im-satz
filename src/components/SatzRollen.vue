@@ -35,6 +35,8 @@ const props = defineProps<{
     zeit: string;
     sonst: string;
   };
+  /** The app's own messages for a group with role soll given role ist, checked first; {w} is the group. */
+  eigeneMeldungen?: { soll: string; ist: string; text: string }[];
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer shown now. */

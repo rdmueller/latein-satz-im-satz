@@ -40,9 +40,30 @@ export function aciGruppen(satz: readonly Gruppe[]): Gruppe[] {
   return satz.filter((g) => g.imAci);
 }
 
-/** The core of the AcI (the predicate infinitive). */
-export function aciKern(satz: readonly Gruppe[]): Gruppe | undefined {
-  return aciGruppen(satz).find((g) => g.rolle === "praedikatsinfinitiv");
+/** The core of the building block: the group with the role kernRolle (the predicate infinitive of the AcI, the participle). */
+export function aciKern(satz: readonly Gruppe[], kernRolle = "praedikatsinfinitiv"): Gruppe | undefined {
+  return aciGruppen(satz).find((g) => g.rolle === kernRolle);
+}
+
+/** Where the building block docks: onto the core (AcI, participium coniunctum, ablative absolute) or onto the word it belongs to (attributive participle). */
+export type Andocken = "kern" | "bezug";
+
+/**
+ * The building blocks of the main clause as entries, with the block itself: at the place of its first word when it
+ * docks onto the core, or inside the entry of its word (index bezug in satz) when it docks there.
+ */
+export function eintraege(satz: readonly Gruppe[], dock: Andocken = "kern", bezug?: number) {
+  const list: { aci: boolean; g?: Gruppe; mitBaustein?: boolean }[] = bausteine(satz).map((g) => ({ aci: false, g }));
+  if (dock === "bezug" && bezug !== undefined) {
+    const ziel = list.find((e) => e.g === satz[bezug]);
+    if (ziel) {
+      ziel.mitBaustein = true;
+      return list;
+    }
+  }
+  const pos = aciPosition(satz);
+  if (pos >= 0) list.splice(pos, 0, { aci: true });
+  return list;
 }
 
 /** The index of the AcI block among the building blocks of the main clause: where its first word stands. */

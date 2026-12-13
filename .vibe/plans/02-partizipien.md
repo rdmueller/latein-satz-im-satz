@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -35,8 +35,13 @@ Lernende erkennen Partizipien als „Doppelwesen“ (Verbseite und Adjektivseite
 - Zuerst `lernapps update` (Creator): tooling 0.21.1 → 0.26.2, app-templates 0.36.0 → 0.41.1; `lernapps check` danach ohne neue Befunde. Neu im README: Tabellen scrollen seitlich, Bildquellen mit `author` – für dieses Inkrement ohne Folgen.
 - Je Kapitel eine eigene Wiederholungsseite „Das brauchst du hier“ (die Voraussetzungen unterscheiden sich je Kapitel) (guess).
 - Komponenten erweitern statt neu bauen: `SatzBild` bekommt einen allgemeinen Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern oder Bezugswort), `SatzRollen` eigene Meldungen je Fehlpaar (soll/ist). Alte Seiten bleiben unverändert (guess).
-- Geschichte: dieselben Figuren, für Kl. 7-8 als Briefe (Wachstafeln) von Aulus an Flavia (guess, Frage im Checkpoint).
-- grades im Katalogeintrag danach [6, 7, 8, 9] (Creator). Titel wächst zu „Satz im Satz: AcI und Partizipien“ (guess, nd-Formen erst mit 9-10).
+- Geschichte (Creator): Aulus (13), Flavia (12), ein Jahr später, Briefe auf Wachstafeln, Ort neutral; nichts gegen Kap. 1 (Elefanten bei Laurentum gehalten), keine erfundenen Details zu Spielen oder Städten.
+- Rolle `partizip`: Farbe magenta, Linie dick (nicht Grün – für #536 reserviert –, keine Farbe von #532); `ablativsubjekt` blau einfach, im Text „Nomen im Ablativ“ (Creator).
+- Übersetzungsfächer: beim Abl. abs. kein Relativsatz (kein Bezugswort im Hauptsatz), der Fächer zeigt das; beim PPA zusätzlich modal („indem, wobei“) (Creator).
+- PPA-Formen: laudāns, -antis; monēns; regēns; capiēns; audiēns, -ientis; Abl. Sg. -e als Partizip, -ī als Adjektiv; Gen. Pl. -ium; Nom./Akk. Pl. n. -ia – beides nennen (Creator).
+- Regel 96: Selbsteinschätzungs-Aufgaben ohne Wortblock, Glossen und Übersetzung der Seite lösbar. Neue Regel `exercise-needs-the-page` (keine absurden Ablenker, keine Lösung aus dem Alltag) – auch die AcI-Seiten darauf prüfen (guess: absurde Optionen wie „Das Wasser trinkt den Elefanten“ ersetzen).
+- Nach dem Merge der Kapitel: ein Prüfer über alle Seiten auf gleiche Begriffe, Rollenfarben und Fächer (Creator).
+- grades im Katalogeintrag danach [6, 7, 8, 9] (Creator). Titel „Satz im Satz: AcI und Partizipien“ (Creator: einverstanden).
 
 ## Notes
 
@@ -114,8 +119,9 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Go für Recherche und Plan: Geschichte einverstanden (Aulus 13, Flavia 12, ein Jahr später, Briefe auf Wachstafeln, Ort neutral, nichts gegen Kap. 1, keine erfundenen Details zu Spielen oder Städten). Zuschnitt 11 Seiten, drei Wiederholungsseiten, Sub-Agents für Kap. 3 und 4, alles in diesem Inkrement; danach ein Prüfer über alle Seiten auf gleiche Begriffe, Rollenfarben und Fächer. PPA-Formen und Abl./Gen./Nom.-Akk.-Endungen beide nennen; beim Abl. abs. kein Relativsatz im Fächer; beim PPA modal; im Text ‚Nomen im Ablativ‘; Partizip-Farbe nicht Grün und keine #532-Farbe; Titel einverstanden; Regel 96 und exercise-needs-the-page einhalten.
 
 ### Answers
 
@@ -133,16 +139,17 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Go für Recherche und Plan, mit diesen Hinweisen (siehe Antwort zur Recherche).
 
 ### Content method
 
@@ -166,17 +173,17 @@ Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammforme
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Komponenten erweitern (selbst): SatzBild mit allgemeinem Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern/Bezugswort, Bezugswort-Etikett), SatzRollen mit eigenen Meldungen je Fehlpaar, neue Rollen (partizip, attribut, ablativ-subjekt) in rollen.yaml; Tests; alte Seiten unverändert
+- [x] Komponenten erweitern (selbst): SatzBild mit allgemeinem Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern/Bezugswort, Bezugswort-Etikett), SatzRollen mit eigenen Meldungen je Fehlpaar, neue Rollen (partizip, attribut, ablativ-subjekt) in rollen.yaml; Tests; alte Seiten unverändert
 - [ ] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
 - [ ] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
 - [ ] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)

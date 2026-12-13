@@ -130,6 +130,8 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   Akk.-Objekt, grauer Rahmen in der Satzzeile) mit eigenem Kern (Prädikatsinfinitiv) und Subjektsakkusativ; unten
   Übersetzung, ggf. Übersetzungsfächer und Zeiger, Legende. Schritte per „Nächster Schritt“ / „Von vorn“ (Tastatur,
   `aria-live`); nojs-Text bleibt als gefaltete Beschreibung.
+- `SatzBild`-Prop `baustein` (ab Kap. 2): `{ kernRolle, dockRolle, dock: kern | bezug, bezug, bezugText }`. Ohne Prop gilt der AcI (kernRolle praedikatsinfinitiv, dockRolle akkobjekt, dock kern). PC: kernRolle partizip, dockRolle adverbiale, dock kern, bezugText „hängt am Bezugswort: …“. Attributives Partizip: dockRolle attribut, dock bezug, bezug = Index des Nomens. Abl. abs.: dockRolle adverbiale, Gruppen ablativsubjekt + partizip. Der Kasten ist `BausteinKasten.vue`.
+- `SatzRollen`-Prop `eigeneMeldungen` (ab Kap. 2): `[{ soll, ist, text }]`, vor den eingebauten Meldungen geprüft.
 - `ZeitLeiste` (`src/components/ZeitLeiste.vue`, Anzeige): Pfeil früher → später, rote Marke = Zeit des Kerns, die
   Handlung des AcI davor (vorzeitig) oder darauf (gleichzeitig), „nachher“ grau leer. Mehrere Leisten untereinander
   (Kern heute / gestern), mit dem deutschen Tempus an jeder Handlung.
@@ -147,6 +149,9 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   | Prädikatsinfinitiv (`praedikatsinfinitiv`) | rot | doppelt |
   | AcI-Baustein (`aci`) | grau | Rahmen |
   | anderes (`anderes`) | grau | keine |
+  | Attribut (`attribut`) | violett | gewellt |
+  | Partizip (`partizip`) | magenta | dick (nicht Grün: für #536 reserviert) |
+  | Nomen im Ablativ (`ablativsubjekt`, Abl. abs.) | blau | einfach |
 
   Immer Farbe **und** Linie; jede Markierung in der Legende. Farben im Dunkelmodus heller.
 - Bei 360 px alles untereinander, Schrift groß; unten ≥ 50 px frei. Keine Szenenbilder (guess).

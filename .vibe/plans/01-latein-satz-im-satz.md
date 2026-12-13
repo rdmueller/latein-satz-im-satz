@@ -279,18 +279,20 @@ Jede Seite: Einstiegsaufgabe → SatzBild Schritt für Schritt → „Wörter f�
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Ja, darf online. Titel geprüft. Fund 3 bleibt offen (lernapps/app-templates#262). PR #1 geht an den Menschen zum Squash-Merge. Danach: Live-Prüfung, Plan-PR auf main-Basis, main-SHA an mich für den Eintrag.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -325,12 +327,18 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche + Plan (gemeinsam), Musterseite und Veröffentlichen bestätigt; PR #1 gemergt (Merge-Commit 0375f31, nicht Squash), Pages-Lauf grün, App live unter https://rdmueller.github.io/latein-satz-im-satz/ (bei 360 px ohne seitliches Scrollen geprüft). Katalogeintrag im Fork bereit (commit 0375f31), Listing-Prüfung bestanden; den Listing-PR öffnet der Mensch.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+4: (1) Musterseite freigegeben, Meldungen auf den Seiten 2–5 knapper; (2) Veröffentlichen fast frei, Titel auf „Satz im Satz: der AcI“ ändern; (3) Veröffentlichen freigegeben; (4) nach dem Merge: Live-Prüfung, Plan-PR, Checkpoint „list“.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Seitenzuschnitt: je zwei Seiten für aci-gleichzeitig und aci-vorzeitig (im Plan begründet, bestätigt).
+- Geschichte (Flavia, Aulus, Elefant aus einem Gehege für die Spiele), Sprache nur Deutsch, Suchbegriffe.
+- Drei Komponenten statt Blöcken (kein Block zeichnet ein Satzbild oder prüft Rollen); Farben und Linien von #532 übernommen, Rollen-Daten nach dem Content-Guide von #532 (Quellcode von #532 nicht lesbar, add_repo verweigert).
+- Konjunktiv der indirekten Rede für Kl. 6 als „wie in einer Nachricht“ benannt.
+- Lücken: `accepted` expandiert keine Varianten (erst im Lernenden-Check gefunden); Ablenker für Tempus über den lateinischen Infinitiv statt über deutsche Formen, weil deutsche Tempusformen grammatisch bleiben.
+- Hook-Konflikt: Der Stop-Hook verlangte Pushes nach dem Veröffentlichen-Checkpoint; ich habe nicht gepusht, um den übergebenen PR-Kopf nicht zu verschieben.
+- Versehentlich eingecheckte Wiktionary-Auszüge (Hilfsskript im Repo-Ordner ausgeführt); vor dem Merge entfernt, durch den Merge-Commit aber in der Historie von main.

@@ -27,15 +27,71 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners can do after this increment. -->
+Lernende erkennen Partizipien als „Doppelwesen“ (Verbseite und Adjektivseite) und als weiteren Satz im Satz: Sie bilden PPP und PPA, finden beim Participium coniunctum das Bezugswort (KNG), bestimmen das Zeitverhältnis (PPP vorzeitig, PPA gleichzeitig), erkennen den Ablativus absolutus (auch nominal) und wählen aus dem Übersetzungsfächer eine passende Übersetzung.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+- Inkrement 7-8 = Kapitel 2–4 aus #534 (Auftrag des Creators); Branch `increment/7-8` (vom Creator vorgegeben statt `increment/<NN>-…`).
+- Zuerst `lernapps update` (Creator): tooling 0.21.1 → 0.26.2, app-templates 0.36.0 → 0.41.1; `lernapps check` danach ohne neue Befunde. Neu im README: Tabellen scrollen seitlich, Bildquellen mit `author` – für dieses Inkrement ohne Folgen.
+- Je Kapitel eine eigene Wiederholungsseite „Das brauchst du hier“ (die Voraussetzungen unterscheiden sich je Kapitel) (guess).
+- Komponenten erweitern statt neu bauen: `SatzBild` bekommt einen allgemeinen Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern oder Bezugswort), `SatzRollen` eigene Meldungen je Fehlpaar (soll/ist). Alte Seiten bleiben unverändert (guess).
+- Geschichte: dieselben Figuren, für Kl. 7-8 als Briefe (Wachstafeln) von Aulus an Flavia (guess, Frage im Checkpoint).
+- grades im Katalogeintrag danach [6, 7, 8, 9] (Creator). Titel wächst zu „Satz im Satz: AcI und Partizipien“ (guess, nd-Formen erst mit 9-10).
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+### Kompetenzen (Karte `map/latein.yaml`, gelesen 2026-12-13, unverändert)
+
+- Kap. 2 „Das Partizip Perfekt Passiv“ (`ppp-pc`):
+  - `ppp` (formenlehre) – „Ich kann das Partizip Perfekt Passiv (PPP) bilden und als Adjektiv der a- und o-Deklination erkennen, zum Beispiel vocatus, -a, -um.“ req stammformen, adjektive-a-o-deklination.
+  - `participium-coniunctum` – „… ein Participium coniunctum mit PPP erkennen, sein Bezugswort finden und es als vorzeitig übersetzen.“ req ppp, kng-kongruenz.
+  - `attributives-partizip` – „… ein Partizip als Attribut erkennen und mit einem Relativsatz übersetzen.“ req ppp, attribut.
+  - `partizip-uebersetzen` – „… ein Partizip auf verschiedene Weisen übersetzen: wörtlich, als Relativsatz, als Adverbialsatz, mit Präposition oder beigeordnet.“ req participium-coniunctum, adverbialsaetze-indikativ.
+- Kap. 3 „Das Partizip Präsens Aktiv“ (`ppa`):
+  - `partizip-praesens` (formenlehre) – „… das PPA wie vocans, vocantis bilden und erkennen.“ req adjektive-dritte-deklination, praesens-konsonantische-und-i-konjugation.
+  - `pc-gleichzeitig` – „… ein Participium coniunctum mit PPA erkennen und als gleichzeitig übersetzen.“ req participium-coniunctum, partizip-praesens.
+- Kap. 4 „Der Ablativus absolutus“ (`abl-abs`):
+  - `ablativus-absolutus` – „… erkennen, das Zeitverhältnis bestimmen und ihn mit einem Nebensatz oder einer Präposition übersetzen.“ req partizip-uebersetzen, pc-gleichzeitig, ablativ-funktionen.
+  - `nominaler-ablativus-absolutus` – „… wie Cicerone consule erkennen und übersetzen.“ req ablativus-absolutus.
+
+### Seitenplan (11 neue Seiten)
+
+| Kap. | Datei | Kompetenz |
+|---|---|---|
+| 2 | `ppp-pc/das-brauchst-du` | recap: latein/stammformen, latein/adjektive-a-o-deklination, latein/kng-kongruenz, latein/attribut, latein/adverbialsaetze-indikativ |
+| 2 | `ppp-pc/ppp` | `ppp` |
+| 2 | `ppp-pc/participium-coniunctum` | `participium-coniunctum` |
+| 2 | `ppp-pc/attributives-partizip` | `attributives-partizip` |
+| 2 | `ppp-pc/partizip-uebersetzen` | `partizip-uebersetzen` |
+| 3 | `ppa/das-brauchst-du` | recap: latein/adjektive-dritte-deklination, latein/praesens-konsonantische-und-i-konjugation |
+| 3 | `ppa/partizip-praesens` | `partizip-praesens` |
+| 3 | `ppa/pc-gleichzeitig` | `pc-gleichzeitig` |
+| 4 | `abl-abs/das-brauchst-du` | recap: latein/ablativ-funktionen |
+| 4 | `abl-abs/ablativus-absolutus` | `ablativus-absolutus` |
+| 4 | `abl-abs/nominaler-ablativus-absolutus` | `nominaler-ablativus-absolutus` |
+
+Voraussetzungen live geübt in: #531 latein-konjugation (`stammformen/stammformen`, Präsens), #529 latein-deklination (`stamm-und-endung/adjektive-a-o-deklination`, `adjektive-und-adverbien/adjektive-dritte-deklination`), #532 latein-saetze (`zusammen/attribut`, `zusammen/kng-kongruenz`, `satz-im-satz/adverbialsaetze-indikativ`), #533 latein-faelle (`kasus/ablativ-funktionen`).
+
+### Didaktik
+
+- „Doppelwesen“: Das Partizip hat eine Verbseite (Stamm, Zeit, Aktiv/Passiv, eigene Objekte) und eine Adjektivseite (Endung nach KNG wie bonus bzw. wie ingens). Bild: eine Karte mit zwei Hälften.
+- Satz im Satz: Das PC ist ein Baustein mit eigenem Kern (dem Partizip), der als adverbiale Bestimmung an den Kern andockt, aber über KNG an seinem Bezugswort hängt (im SatzBild: Pfeil/Etikett „hängt an …“). Das attributive Partizip dockt am Nomen an (Attribut). Der Abl. abs. ist ein Baustein mit eigenem „Subjekt“ (Nomen im Ablativ) und eigenem „Prädikat“ (Partizip), ohne Bezugswort im Hauptsatz.
+- Zeitleiste wächst: PPP vorzeitig, PPA gleichzeitig (wie Inf. Perfekt/Präsens im AcI); „nachher“ bleibt grau bis Kap. 5.
+- Übersetzungsfächer wächst: wörtlich, Relativsatz, Adverbialsatz (nachdem/weil/obwohl bzw. während/als), Präpositionalausdruck (nach, wegen, trotz, bei), Beiordnung (und dann/und deshalb).
+- Fehler, die die Rückmeldungen abfangen: PPP aktiv übersetzen („der gerufen habende“ statt „gerufen worden“); Partizip auf das nächste Nomen statt aufs KNG-Bezugswort beziehen; PPP gleichzeitig übersetzen; Abl. abs. als Mittel/Grund-Ablativ eines Einzelworts lesen; im Abl. abs. ein Bezugswort im Hauptsatz suchen; Sinnrichtung (temporal/kausal/konzessiv) gegen den Zusammenhang wählen.
+
+### Umfang
+
+- Drin: PPP und PPA (alle Konjugationen, PPA-Deklination wie ingens, Abl. Sg. -e beim Partizip im Abl. abs.), PC, attributives Partizip, Übersetzungsfächer, Abl. abs. mit PPP und PPA, nominaler Abl. abs. (Cicerōne cōnsule; mit Substantiv oder Adjektiv).
+- Nicht drin: Perfekt Passiv (PPP + esse, #531 Passiv), PFA und Nachzeitigkeit (Kap. 5, 9-10), nd-Formen (Kap. 6), Deponentien, substantiviertes Partizip (nur als Hinweis, guess).
+- Formen nur aus #529 (bis Kap. 3), #530 Kap. 1, #531 (bis Kap. 4), #532, #533; neue Vokabeln mit Bedeutung; Makrons; Längen in Wiktionary prüfen.
+
+### Quellen
+
+- Karte `map/latein.yaml` (lernapps/apps), gelesen.
+- Schwester-Apps live: latein-deklination, latein-konjugation, latein-saetze, latein-faelle (Seitenliste geprüft).
+- Zweitquellen beim Schreiben: Wikipedia „Participium coniunctum“, „Ablativus absolutus“ (de) – unchecked.
+- Längen: Wiktionary je Lemma – beim Schreiben, unchecked.
 
 ## Explore
 
@@ -46,24 +102,27 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
+- [x] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
       Tell the creator what is new, if it matters for this increment.
-- [ ] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
+- [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
 - [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
 
 ### Answers
 
-<!-- The creator's answers, in their words, one bullet each. -->
+- „Go für das Inkrement 7-8 … Inhalt: die 7-8-Kompetenzen der Lernlandkarte, die #534 zugeordnet sind (Partizipien u. a.) … schlage mir den Zuschnitt am Checkpoint Recherche/Plan vor.“
+- „Gemeinsame Regeln gelten weiter (inkl. Regel 96: Selbsteinschätzung ohne Wortblock lösbar; Schulregel ‚v wie w‘). grades danach [6,7,8,9].“
+- „Checkpoints wie gehabt: Plan, Musterseite, Veröffentlichen. Merge macht der Mensch.“
+- Aus #534: „Partizipien sind ‚Doppelwesen‘ (Verbseite und Adjektivseite)“; „Zeitleiste … und Übersetzungsfächer (dass-Satz, Relativsatz, Adverbialsatz, Beiordnung, Präpositionalausdruck) wachsen mit“; Kap. 2–4 mit den Bausteinen wie oben.
 
 ## Plan
 
@@ -87,11 +146,14 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Seitenaufbau, Muster und Meldungsstil wie im Content-Guide (einstieg → erklaerung → woerter → uebung → weiter; Meldung = Regel + Frage; `(dass |)`-Technik entsprechend für Varianten in `source`; Schreibaufgaben `accents: ok`).
+- `SatzBild` (erweitert): Prop `baustein` { name, frage, kernRolle, dockt: kern | bezug, bezug (Index des Bezugsworts), bezugText }. PC: Kasten „Partizip – ein Satz im Satz“ dockt als adverbiale Bestimmung (orange) an den Kern; über dem Kasten „hängt am Bezugswort: Aulus (Nom. Sg. m.)“; Kern des Kastens = Partizip (rot doppelt). Attributives Partizip: Kasten dockt am Nomen an (Attribut, violett gewellt). Abl. abs.: Kasten mit eigenem „Subjekt“ (Nomen im Ablativ, blau) und Kern (Partizip), dockt als Adverbiale an, kein Bezugswort. Lernhandlung: Schritt für Schritt – Kern, Bausteine, Partizip und Bezugswort (KNG prüfen), Übersetzung mit Fächer.
+- `ZeitLeiste`: unverändert; PPP vorzeitig, PPA gleichzeitig; im Abl. abs. beides.
+- `SatzRollen` (erweitert): neue Rollen `partizip`, `attribut`, `ablativsubjekt`; eigene Meldungen je Fehlpaar (soll/ist), z. B. Partizip als Kern, Bezugswort falsch. Zeitfrage wie im AcI.
+- Neu als Muster (mit Beispiel in den Guide): „Doppelwesen-Karte“ als Tabelle (Verbseite | Adjektivseite) statt Komponente; „Bezugswort finden“ als single-choice mit Begründung über KNG; „Sinnrichtung wählen“ (temporal/kausal/konzessiv) als matching oder language-task choice auf der deutschen Seite (Subjunktion nachdem/weil/obwohl – Ablenker nur wo im Deutschen falsch, sonst über Lateinisches).
+- Voraussetzungen ohne eigene Seite: je Kapitel eine Wiederholungsseite (siehe Notes), ohne Setting.
+- Geschichte (guess): Ein Jahr später; Aulus (jetzt 13) begleitet den Wärter, der den Elefanten zu Spielen in eine andere Stadt bringt, und schreibt Flavia (12) Briefe auf Wachstafeln. Jede Seite: ein Brief; Ort neutral („eine Stadt im Süden“).
+- Kap. 3 und 4 schreiben Sub-Agents nach der freigegebenen Musterseite, je in eigenem Worktree und Kapitelordner, mit dem Slice-Brief, Guide und Musterseite als Vorlage; ich merge, ergänze die gemeinsamen Dateien und lasse beide Prüfer laufen.
 
 ## Code
 
@@ -114,7 +176,15 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Komponenten erweitern (selbst): SatzBild mit allgemeinem Baustein (Name, Frage, Kern-Rolle, Andockstelle Kern/Bezugswort, Bezugswort-Etikett), SatzRollen mit eigenen Meldungen je Fehlpaar, neue Rollen (partizip, attribut, ablativ-subjekt) in rollen.yaml; Tests; alte Seiten unverändert
+- [ ] Kap. 2 Wiederholungsseite ppp-pc/das-brauchst-du (selbst)
+- [ ] Slice participium-coniunctum: Musterseite ppp-pc/participium-coniunctum (selbst; vorher ppp-pc/ppp, weil die Musterseite das PPP braucht)
+- [ ] Slice ppp: Seite ppp-pc/ppp (selbst, vor der Musterseite)
+- [ ] Slice attributives-partizip: Seite ppp-pc/attributives-partizip (selbst)
+- [ ] Slice partizip-uebersetzen: Seite ppp-pc/partizip-uebersetzen mit Übersetzungsfächer (selbst)
+- [ ] Kap. 3 (Wiederholung, partizip-praesens, pc-gleichzeitig): Sub-Agent A in eigenem Worktree, Kapitelordner src/ppa/ allein; ich ergänze app.yaml und rollen.yaml
+- [ ] Kap. 4 (Wiederholung, ablativus-absolutus, nominaler-ablativus-absolutus): Sub-Agent B in eigenem Worktree, Kapitelordner src/abl-abs/ allein; nach Kap. 3 gemergt
+<!-- tasks: slices (8 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.

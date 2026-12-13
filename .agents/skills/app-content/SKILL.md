@@ -31,7 +31,7 @@ Kapitel `aci` „Der AcI“ (`src/aci/`):
 | `aci/wer-tut-was.yaml` | `aci-gleichzeitig` | (wie oben; Schwerpunkt zwei Akkusative, Übersetzungsfächer) |
 | `aci/vorher-geschehen.yaml` | `aci-vorzeitig` | Ich kann einen AcI mit Infinitiv Perfekt erkennen und die Vorzeitigkeit richtig übersetzen. |
 | `aci/gestern-gemeldet.yaml` | `aci-vorzeitig` | (wie oben; Schwerpunkt Kern in der Vergangenheit) |
-| `aci/sich-im-aci.yaml` | `reflexiv-im-aci` | Ich kann erklären, auf wen sich se oder suus in einem AcI bezieht (indirekt reflexiv). |
+| `aci/sich-im-aci.yaml` | `reflexiv-im-aci` | Ich kann erklären, auf wen sich sē oder suus in einem AcI bezieht (indirekt reflexiv). |
 
 Kapitel `ppp-pc` „Das Partizip Perfekt Passiv“ (`src/ppp-pc/`, Richtstufe 7-8, Inkrement 7-8):
 
@@ -87,6 +87,19 @@ deutsch, der Fachbegriff in Klammern („verbundenes Partizip (Participium coniu
 getrennt, zuerst die der App, keine Tabelle mischt beide. Regel 96: Aufgaben der Selbsteinschätzung ohne Wortblock,
 Glossen und Übersetzung der Seite lösbar.
 
+Feste Begriffe (Konsistenzprüfung 7-8):
+- KNG: einmal je Seite „Fall, Zahl und Geschlecht (KNG)“, danach „KNG“; Legende „▲ zeigt das Bezugswort (gleicher
+  Fall, gleiche Zahl, gleiches Geschlecht: KNG)“. „Kasus“ allein in Meldungen ist erlaubt.
+- Plätze im Übersetzungsfächer (`faecher[].name`): „wörtlich:“, „Relativsatz:“, „Adverbialsatz …:“,
+  „Präpositionalausdruck:“, „Beiordnung:“; `texte.deutsch` immer „Deutsch:“. Beim losgelösten Ablativ kein
+  Relativsatz-Platz; das steht im Schritt-Text.
+- Sinnrichtungen: „zeitlich (temporal)“, „Grund (kausal)“, „Gegengrund (konzessiv)“, „Art und Weise (modal)“.
+- Konjunktiv der indirekten Rede nie im Fächer, nur als eigene Notiz „Auch richtig“ (satz-im-satz, gestern-gemeldet).
+- Wortbedeutungen gleich auf allen Seiten: monēre „mahnen, ermahnen“, portāre „tragen, bringen“, spectāre
+  „anschauen, zuschauen“, ambulāre „spazieren gehen“, puer „der Junge, der Knabe“, per viam „die Straße entlang“;
+  dormīre ohne vierte Stammform (kein PPP).
+- Beispielsätze mit Ablativ: Ablativ ≠ Dativ wählen (puellā, epistulā, clāmōre), damit nur eine Lesart bleibt.
+
 Je zwei Seiten für `aci-gleichzeitig` und `aci-vorzeitig`: Erkennen/dass-Satz und zwei Akkusative sind getrennte
 Prüfaussagen, ebenso Vorzeitigkeit und das deutsche Tempus nach einem Kern in der Vergangenheit.
 Übungs-Ids tragen ein Seitenkürzel: `sis-` (satz-im-satz), `wtw-`, `vg-`, `gg-`, `refl-`, `rec-`.
@@ -117,7 +130,8 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   2. `erklaerung` – `SatzBild` (bzw. `ZeitLeiste`), kurzer Text, ggf. Tabelle (≤ 2 Spalten), `note` „Merke“.
   3. `woerter` – „Wörter für die Übungen“: Aussprachehinweis als `text` davor, dann `vocabulary`. Keine Notiz
      verrät eine Übung. Übungswörter ≠ Erklärwörter.
-  4. `uebung` – mind. 4 Übungen (eine davon `SatzRollen`), leicht → schwer, Mischung wechselt von Seite zu Seite.
+  4. `uebung` – mind. 4 Übungen (eine davon `SatzRollen`, außer auf Seiten, die nur Formen bilden oder nur den
+     Fächer üben: ppp, attributives-partizip, partizip-uebersetzen, partizip-praesens), leicht → schwer, Mischung wechselt von Seite zu Seite.
   5. `weiter` – 1–2 Sätze: was jetzt kannst, wie die Geschichte weitergeht (endet dort, wo die nächste Seite beginnt).
 - Höchstens 350 Wörter Erklärtext, 350 in Aufgaben und Rückmeldungen.
 - Geschichte (erfunden, im `intro` von `src/app.yaml` als erfunden gekennzeichnet): Rom, 1. Jh. n. Chr. Flavia (11)
@@ -125,7 +139,7 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   (kein Ort genannt – nicht belegt). Alle Nachrichten kommen als „jemand sagt / glaubt / hört …“, also als AcI.
   Weitere Personen ohne Namen: ein Händler (mercātor), ein Wächter (custōs), Leute am Brunnen. Seite 1: am Brunnen
   hören sie das Gerücht; 2: Leute erzählen, was der Elefant tut; 3: der Wächter meldet, wo er schon war; 4: am
-  nächsten Tag lesen sie die Meldungen von gestern; 5: wer hat ihn wirklich gesehen? – Schluss: der Elefant steht
+  nächsten Tag lesen sie die Meldungen von gestern; 5: Wer hat ihn gefüttert? – Schluss: der Elefant steht
   am Brunnen und trinkt. Flavia und Aulus werden nur auf Seite 1 mit Alter eingeführt.
 
 ## Terminology
@@ -206,6 +220,7 @@ Später: Kap. 2 `ppp`, `participium-coniunctum`, `attributives-partizip`, `parti
   | Attribut (`attribut`) | violett | gewellt |
   | Partizip (`partizip`) | magenta | dick (nicht Grün: für #536 reserviert) |
   | Nomen im Ablativ (`ablativsubjekt`, Abl. abs.) | blau | einfach |
+  | Prädikatsnomen (`praedikatsnomen`, nominaler Abl. abs.) | rot | gestrichelt |
 
   Immer Farbe **und** Linie; jede Markierung in der Legende. Farben im Dunkelmodus heller.
 - Bei 360 px alles untereinander, Schrift groß; unten ≥ 50 px frei. Keine Szenenbilder (guess).

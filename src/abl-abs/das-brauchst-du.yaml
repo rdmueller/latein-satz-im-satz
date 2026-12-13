@@ -36,7 +36,7 @@ blocks:
     blocks:
       - type: single-choice
         id: rec4-funktion
-        text: "„Custōs elephantum aquā lavat.“ Welche Aufgabe hat aquā?"
+        text: "„Servus mēnsam aquā lavat.“ (mēnsa: der Tisch) Welche Aufgabe hat aquā?"
         options:
           - text: Ort – Wo wäscht er ihn?
             correct: false
@@ -46,8 +46,8 @@ blocks:
             info: "Ein Zeit-Ablativ nennt eine Zeit wie nocte. Ist Wasser eine Zeit?"
           - text: Mittel – Womit wäscht er ihn?
             correct: true
-            info: "Das Wasser ist das Mittel: Der Wächter wäscht den Elefanten mit Wasser."
-        explanation: "aquā ist ein Ablativ ohne Präposition und nennt das Mittel: Der Wächter wäscht den Elefanten mit Wasser."
+            info: "Das Wasser ist das Mittel: Der Sklave wäscht den Tisch mit Wasser."
+        explanation: "aquā ist ein Ablativ ohne Präposition und nennt das Mittel: Der Sklave wäscht den Tisch mit Wasser."
       - type: single-choice
         id: rec4-grund
         text: "„Puer timōre ad dominum currit.“ Welche Aufgabe hat timōre (timor, timōris – die Angst)?"

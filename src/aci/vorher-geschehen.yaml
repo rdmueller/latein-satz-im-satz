@@ -202,7 +202,7 @@ blocks:
               deutsch: Der Mann meldet, dass die Jungen Angst gehabt haben.
           aufgabe: Gib jedem Wort seine Rolle im Satz und bestimme das Zeitverhältnis.
           gruppe: Rolle von {w}
-          zeitFrage: "Zeitverhältnis des AcI:"
+          zeitFrage: "Zeitverhältnis des Akkusativs mit Infinitiv (AcI):"
           gleichzeitig: gleichzeitig
           vorzeitig: vorzeitig
           meldungen:

@@ -50,7 +50,6 @@ blocks:
           deutsch: Das Mädchen sagt, dass der Elefant Wasser trinkt.
           faecher:
             - { name: "ohne „dass“:", text: "Das Mädchen sagt, der Elefant trinkt Wasser." }
-            - { name: "wie in einer Nachricht:", text: "Das Mädchen sagt, der Elefant trinke Wasser." }
           schritte:
             - "Der Satz: Puella dīcit elephantum aquam bibere."
             - "Der Kern ist dīcit (sie sagt)."
@@ -72,7 +71,7 @@ blocks:
           ist dīcit. Am Kern docken an: Puella (Subjekt) und der AcI „elephantum aquam bibere“ (Wen oder was sagt das
           Mädchen?). Im AcI ist bibere der Kern (Prädikatsinfinitiv); elephantum ist der Subjektsakkusativ (wer
           trinkt), aquam das Akkusativobjekt im AcI (was er trinkt). So kannst du auch übersetzen: „Das Mädchen sagt,
-          der Elefant trinkt Wasser.“ oder „… der Elefant trinke Wasser.“
+          der Elefant trinkt Wasser.“
       - type: note
         title: "Stolperstein: Wer sieht wen?"
         blocks:

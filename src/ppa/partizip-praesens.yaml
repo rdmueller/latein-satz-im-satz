@@ -62,7 +62,7 @@ blocks:
       - type: text
         text: "Bei regere steht *-e-* vor *ns* und *nt*, bei capere und audīre *-ie-*. Der Vokal vor *-ns* ist lang (*laudāns, monēns*), vor *-nt-* kurz (*laudantis, monentis*)."
       - type: table
-        caption: "Das PPA laudāns: Endungen wie ingēns"
+        caption: "Das PPA laudāns: Endungen wie ingēns, außer im Ablativ Singular"
         header: [Kasus, Form]
         rows:
           - ["Nom. Sg.", "laudāns (in allen drei Geschlechtern)"]
@@ -86,8 +86,8 @@ blocks:
           - type: text
             text: |
               Das Partizip Präsens Aktiv (PPA) erkennst du an *-ns* oder *-nt-* nach dem Präsensstamm. Es ist aktiv
-              und gleichzeitig: „Der lobende Junge“ lobt selbst, und zwar zur selben Zeit. Im Ablativ Singular endet
-              es auf *-e* (*laudante*).
+              und gleichzeitig: „Der lobende Junge“ lobt selbst, und zwar zur selben Zeit. Als Partizip endet es im Ablativ
+              Singular auf *-e* (*laudante*).
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -129,7 +129,7 @@ blocks:
           - target: puer
             forms: [puerī]
             gender: m
-            source: der Junge
+            source: der Junge, der Knabe
           - target: puella
             forms: [puellae]
             gender: f
@@ -193,7 +193,7 @@ blocks:
             distractors: [[legentī, legēns]]
             mistakes:
               - answer: legentī
-                message: "legentī ist Dativ oder Ablativ. Wie endet der Genitiv Singular der 3. Deklination?"
+                message: "legentī ist Dativ. Wie endet der Genitiv Singular der 3. Deklination?"
               - answer: legēns
                 message: "legēns ist Nominativ. In welchem Kasus steht puerī hier?"
           - source: "die laufenden Tiere (Nominativ)"

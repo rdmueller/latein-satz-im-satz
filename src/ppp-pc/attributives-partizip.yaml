@@ -17,7 +17,7 @@ blocks:
           Relativsatz übersetzen. Auf der Seite davor hat das Partizip am Kern angedockt.
       - type: single-choice
         id: attr-einstieg
-        text: "„Custōs elephantō pōma collēcta dat.“ Was sagt collēcta?"
+        text: "„Custōs elephantō pōma collēcta dat.“ Was sagt collēcta hier am ehesten?"
         options:
           - text: wann der Wächter gibt
             correct: false
@@ -35,8 +35,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Hier ist das Partizip ein **Attribut**: Es beantwortet „Was für …?“ und dockt nicht an den Kern an,
-          sondern an sein Bezugswort *pōma*. Im Satzbild steckt der Baustein darum im Kasten von *pōma*.
+          Auch in *collēcta* steckt ein kleiner Satz (Die Früchte sind gesammelt worden). Aber hier ist das Partizip
+          ein **Attribut**: Es beantwortet „Was für …?“ und dockt nicht an den Kern an, sondern an sein Bezugswort
+          *pōma*. Im Satzbild steckt der Baustein darum im Kasten von *pōma*.
       - type: vue-component
         component: SatzBild
         props:
@@ -68,7 +69,7 @@ blocks:
             vorn: Von vorn
             schritt: Schritt {n} von {m}
             kern: Kern
-            aci: "Partizip – ein Satz im Satz"
+            aci: "Partizip als Attribut – ein Satz im Satz am Nomen"
             aciKern: Kern des Partizips
             deutsch: "Deutsch:"
             faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
@@ -76,9 +77,12 @@ blocks:
         nojs: |
           Satzbild zu „Custōs elephantō pōma collēcta dat.“ (Der Wächter gibt dem Elefanten die Früchte, die gesammelt
           worden sind.) Kern ist dat. Am Kern docken an: Custōs (Subjekt), elephantō (Dativobjekt) und pōma
-          (Akkusativobjekt). Im Kasten von pōma steckt der Baustein mit dem Partizip collēcta (violett gestrichelt:
+          (Akkusativobjekt). Im Kasten von pōma steckt der Baustein mit dem Partizip collēcta (violett gewellt:
           Attribut, Was für Früchte?). Kern des Bausteins ist das PPP collēcta: passiv und vorzeitig. Übersetzung mit
           Relativsatz oder wörtlich: „die gesammelten Früchte“.
+      - type: definition
+        term: attributives Partizip
+        explanation: "Ein Partizip als Attribut: Es dockt an seinem Bezugswort an und beantwortet „Was für …?“ (pōma collēcta – die gesammelten Früchte)."
       - type: table
         caption: Wo dockt das Partizip an?
         header: [verbundenes Partizip (Participium coniunctum), Attribut]
@@ -88,7 +92,7 @@ blocks:
               "Servus vocātus venit. – Nachdem der Sklave gerufen worden ist, kommt er.",
               "Puella elephantum vīnctum videt. – Das Mädchen sieht den Elefanten, der gefesselt worden ist.",
             ]
-          - ["Übersetzung mit Nebensatz: nachdem, weil, obwohl", "Übersetzung mit Relativsatz oder wörtlich"]
+          - ["meist als Adverbialsatz: nachdem, weil, obwohl", "meist als Relativsatz oder wörtlich"]
       - type: note
         title: Merke
         blocks:
@@ -143,7 +147,7 @@ blocks:
     blocks:
       - type: single-choice
         id: attr-erkennen
-        text: In welchem Satz bestimmt das Partizip nur ein Nomen näher?
+        text: In welchem Satz bestimmt das Partizip am ehesten nur ein Nomen näher?
         options:
           - text: Puer territus ad dominum currit.
             correct: false
@@ -202,10 +206,17 @@ blocks:
           - target: Aulus dōna ēmpta elephantō dat.
             source: "Aulus gibt dem Elefanten die Geschenke, die gekauft worden sind."
             accepted:
-              - "Aulus gibt dem Elefanten die gekauften Geschenke."
-              - "Aulus gibt die gekauften Geschenke dem Elefanten."
-              - "Aulus gibt die Geschenke, die gekauft worden sind, dem Elefanten."
+              - "Aulus gibt dem Elefanten Geschenke, die gekauft worden sind."
               - "Aulus gibt dem Elefanten die Geschenke, die gekauft wurden."
+              - "Aulus gibt dem Elefanten Geschenke, die gekauft wurden."
+              - "Aulus gibt dem Elefanten die gekauften Geschenke."
+              - "Aulus gibt dem Elefanten gekaufte Geschenke."
+              - "Aulus gibt die gekauften Geschenke dem Elefanten."
+              - "Aulus gibt gekauften Geschenke dem Elefanten."
+              - "Aulus gibt die Geschenke, die gekauft worden sind, dem Elefanten."
+              - "Aulus gibt Geschenke, die gekauft worden sind, dem Elefanten."
+              - "Aulus gibt dem Elefanten die Geschenke, die gekauft worden waren."
+              - "Aulus gibt dem Elefanten Geschenke, die gekauft worden waren."
             examples:
               accepted:
                 [
@@ -223,5 +234,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt unterscheidest du ein Partizip am Nomen von einem Partizip am Kern. Im nächsten Brief findet Aulus für
-          jedes Partizip die passende Übersetzung: den ganzen Übersetzungsfächer.
+          Jetzt unterscheidest du ein Partizip am Nomen von einem Partizip am Kern. Auf der nächsten Seite findest du
+          für jedes Partizip die passende Übersetzung: mit dem ganzen Übersetzungsfächer.

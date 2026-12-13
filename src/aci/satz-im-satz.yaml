@@ -53,7 +53,6 @@ blocks:
           deutsch: Der Händler sagt, dass der Elefant kommt.
           faecher:
             - { name: "ohne „dass“:", text: "Der Händler sagt, der Elefant kommt." }
-            - { name: "wie in einer Nachricht:", text: "Der Händler sagt, der Elefant komme." }
           schritte:
             - "Der Satz: Mercātor dīcit elephantum venīre."
             - "Der Kern ist dīcit (er sagt), ein Verb des Sagens. Er ist doppelt rot unterstrichen."
@@ -76,10 +75,10 @@ blocks:
           „elephantum venīre“ (grauer Rahmen, Wen oder was sagt der Händler?). Der AcI hat einen eigenen Kern: den
           Prädikatsinfinitiv venīre (rot). Dazu gehört der Subjektsakkusativ elephantum (blau): Er sagt, wer kommt. Übersetzung: Der Subjektsakkusativ wird
           zum Subjekt im Nominativ, der Prädikatsinfinitiv zum Prädikat mit Personalendung. So kannst du auch
-          übersetzen: „Der Händler sagt, der Elefant kommt.“ oder „Der Händler sagt, der Elefant komme.“
+          übersetzen: „Der Händler sagt, der Elefant kommt.“
       - type: definition
-        term: AcI
-        explanation: "Akkusativ mit Infinitiv (lateinisch accūsātīvus cum īnfīnītīvō): ein Satz im Satz aus einem Akkusativ und einem Infinitiv. Er dockt wie ein Akkusativobjekt an den Kern an."
+        term: Akkusativ mit Infinitiv (AcI)
+        explanation: "Lateinisch accūsātīvus cum īnfīnītīvō: ein Satz im Satz aus einem Akkusativ und einem Infinitiv. Er dockt wie ein Akkusativobjekt an den Kern an."
       - type: definition
         term: Subjektsakkusativ
         explanation: "Der Akkusativ im Akkusativ mit Infinitiv (AcI), der etwas tut: das „Subjekt“ des AcI (elephantum)."
@@ -89,8 +88,13 @@ blocks:
       - type: text
         text: |
           Im dass-Satz wird der Subjektsakkusativ zum Subjekt (Nominativ) und der Prädikatsinfinitiv zum Prädikat mit
-          Personalendung. Der Infinitiv Präsens zeigt: Beides geschieht zur selben Zeit. Steht der Kern im Präsens,
-          steht also auch der dass-Satz im Präsens.
+          Personalendung. Der Infinitiv Präsens zeigt: Beides geschieht zur selben Zeit.
+      - type: note
+        title: Auch richtig
+        blocks:
+          - type: text
+            text: |
+              Wie in einer Nachricht (Konjunktiv): „Der Händler sagt, der Elefant komme.“
       - type: table
         caption: Nach diesen Verben kann ein Akkusativ mit Infinitiv (AcI) stehen
         header: [Verben …, Beispiele]
@@ -103,7 +107,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              So findest du einen AcI: Ist der Kern ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens? Gehören ein
+              So findest du einen Akkusativ mit Infinitiv (AcI): Ist der Kern ein Verb des Sagens, Meinens, Wissens oder Wahrnehmens? Gehören ein
               Akkusativ und ein Infinitiv zusammen? Dann ist das der AcI. Ein Infinitiv allein, etwa bei *potest*
               (er kann), ist noch kein AcI. Übersetze mit „dass“; auch ohne „dass“ ist richtig. Nach hören und sehen
               geht es wie im Deutschen: „Ich höre den Wächter rufen.“ Die Endung zeigt die Rolle, nicht die Stellung: Der

@@ -54,20 +54,22 @@ blocks:
             kernRolle: praedikatsnomen
             dockRolle: adverbiale
             dock: kern
-          deutsch: Unter der Führung des Wächters geht der Elefant über die Straße.
+          deutsch: Unter der Führung des Wächters geht der Elefant die Straße entlang.
           faecher:
-            - { name: "mit „sein“:", text: "Während der Wächter Anführer ist, geht der Elefant über die Straße." }
-            - { name: "mit „als“:", text: "Mit dem Wächter als Anführer geht der Elefant über die Straße." }
             - {
-                name: "kein Relativsatz:",
-                text: "Im Hauptsatz steht kein Bezugswort, an das ein „der …“ anschließen könnte.",
+                name: "Adverbialsatz mit „sein“:",
+                text: "Während der Wächter der Anführer ist, geht der Elefant die Straße entlang.",
+              }
+            - {
+                name: "Präpositionalausdruck:",
+                text: "Mit dem Wächter als Anführer geht der Elefant die Straße entlang.",
               }
           schritte:
             - "Der Satz: Custōde duce elephantus per viam ambulat."
             - "Der Kern ist ambulat (er geht)."
-            - "Am Kern docken an: elephantus (Wer?), per viam (Wo?) und der Baustein im Ablativ (hier: Wie?)."
+            - "Am Kern docken an: elephantus (Wer?), per viam (Wo entlang?) und der Baustein im Ablativ (hier: Wie?)."
             - "Im Baustein ist duce der Kern: ein Nomen, das sagt, was der Wächter ist (Prädikatsnomen). Custōde ist das Nomen im Ablativ."
-            - "Übersetzung mit Präposition: unter der Führung des Wächters. Mit „sein“: während der Wächter Anführer ist."
+            - "Übersetzung mit Präposition: unter der Führung des Wächters. Mit „sein“: während der Wächter Anführer ist. Einen Relativsatz gibt es hier nicht: Im Hauptsatz steht kein Bezugswort."
           texte:
             weiter: Nächster Schritt ▶
             vorn: Von vorn
@@ -79,13 +81,16 @@ blocks:
             faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
-          Satzbild zu „Custōde duce elephantus per viam ambulat.“ (Unter der Führung des Wächters geht der Elefant über
-          die Straße.) Kern ist ambulat. Am Kern docken an: elephantus (Subjekt), per viam (adverbiale Bestimmung) und
+          Satzbild zu „Custōde duce elephantus per viam ambulat.“ (Unter der Führung des Wächters geht der Elefant die Straße
+          entlang.) Kern ist ambulat. Am Kern docken an: elephantus (Subjekt), per viam (adverbiale Bestimmung) und
           der Baustein Custōde duce (adverbiale Bestimmung, hier: Wie?). Im Baustein ist duce der Kern, ein
           Prädikatsnomen (rot, gestrichelt), Custōde das Nomen im Ablativ (blau). Übersetzungsfächer: mit „sein“
-          „Während der Wächter Anführer ist, …“, mit „als“ „Mit dem Wächter als Anführer …“; kein Relativsatz.
+          „Während der Wächter Anführer ist, …“, mit „als“ „Mit dem Wächter als Anführer …“. Einen Relativsatz gibt es hier nicht.
       - type: definition
-        term: nominaler Ablativus absolutus
+        term: Prädikatsnomen
+        explanation: "Ein Nomen oder Adjektiv, das sagt, was oder wie jemand ist (Cicerō cōnsul est – Cicero ist Konsul). Im losgelösten Ablativ ohne Partizip ist es der Kern des Bausteins (rot, gestrichelt)."
+      - type: definition
+        term: losgelöster Ablativ ohne Partizip (nominaler Ablativus absolutus)
         explanation: "Losgelöster Ablativ ohne Partizip: ein Nomen und ein Prädikatsnomen (Nomen oder Adjektiv) im Ablativ; im Deutschen ergänzt man „sein“."
       - type: table
         caption: "Losgelöster Ablativ ohne Partizip: Beispiele"
@@ -97,8 +102,8 @@ blocks:
           - ["*mē invītō* (Pronomen + Adjektiv)", "obwohl ich nicht wollte; gegen meinen Willen"]
       - type: text
         text: |
-          Die Römer nannten ein Jahr oft nach den Konsuln, die damals regierten: *Cicerōne cōnsule* meint das Jahr
-          63 v. Chr., in dem Cicero Konsul war.
+          Die Römer nannten ein Jahr oft nach den Konsuln, die in diesem Jahr im Amt waren: *Cicerōne cōnsule* meint
+          das Jahr 63 v. Chr., in dem Cicero einer der beiden Konsuln war.
       - type: note
         title: Merke
         blocks:
@@ -140,7 +145,7 @@ blocks:
             source: führen
           - target: ambulō
             forms: [ambulāre, ambulāvī]
-            source: gehen, spazieren
+            source: spazieren gehen
           - target: via
             forms: [viae]
             gender: f
@@ -186,11 +191,11 @@ blocks:
               deutsch: Mit Aulus als Begleiter führt der Wächter den Elefanten.
             - gruppen:
                 - { text: Custōs, rolle: subjekt }
-                - { text: dominō, rolle: ablativsubjekt }
-                - { text: invītō, rolle: praedikatsnomen }
+                - { text: Flāviā, rolle: ablativsubjekt }
+                - { text: invītā, rolle: praedikatsnomen }
                 - { text: elephantum, rolle: akkobjekt }
                 - { text: līberat, rolle: praedikat }
-              deutsch: Gegen den Willen des Herrn befreit der Wächter den Elefanten.
+              deutsch: Gegen den Willen Flavias befreit der Wächter den Elefanten.
             - gruppen:
                 - { text: Īrātō, rolle: praedikatsnomen }
                 - { text: custōde, rolle: ablativsubjekt }
@@ -237,7 +242,7 @@ blocks:
             infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
             zeit: "Die Rollen stimmen. Welches Zeitverhältnis hat der Baustein?"
-            sonst: "Welchen Kasus hat {w}, und hat es eine Personalendung?"
+            sonst: "Nominativ = Subjekt, Akkusativ ohne Präposition = Akkusativobjekt, Personalendung = Kern, zwei Wörter im Ablativ = Baustein. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - { answer: { rollen: [ablativsubjekt, praedikatsnomen, subjekt, akkobjekt, praedikat] }, seed: 1 }
@@ -267,7 +272,7 @@ blocks:
                 message: "Dann wäre der Elefant unwillig. Wer will es nicht?"
               - answer: invītus
                 message: "invītus ist Nominativ. Welchen Kasus hat dominō?"
-          - source: "Mit dem Jungen als Begleiter geht der Wächter über die Straße."
+          - source: "Mit dem Jungen als Begleiter geht der Wächter die Straße entlang."
             target: "[Puerō] comite custōs per viam ambulat."
             distractors: [[Puer, Puerum]]
             mistakes:
@@ -283,15 +288,51 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Aulō comite custōs elephantum dūcit.
-            source: "Mit Aulus als (Begleiter|Gefährten) führt (der|ein) Wächter den Elefanten."
+            source: "Mit Aulus als Begleiter führt der Wächter den Elefanten."
             accepted:
+              - "Mit Aulus als Begleiter führt ein Wächter den Elefanten."
+              - "Mit Aulus als Gefährten führt der Wächter den Elefanten."
+              - "Mit Aulus als Gefährten führt ein Wächter den Elefanten."
               - "In Begleitung von Aulus führt der Wächter den Elefanten."
+              - "In Begleitung von Aulus führt ein Wächter den Elefanten."
               - "In Begleitung des Aulus führt der Wächter den Elefanten."
+              - "In Begleitung des Aulus führt ein Wächter den Elefanten."
+              - "In Aulus' Begleitung führt der Wächter den Elefanten."
+              - "In Aulus' Begleitung führt ein Wächter den Elefanten."
               - "Der Wächter führt den Elefanten mit Aulus als Begleiter."
+              - "Der Wächter führt den Elefanten mit Aulus als Gefährten."
               - "Der Wächter führt den Elefanten in Begleitung von Aulus."
+              - "Der Wächter führt den Elefanten in Begleitung des Aulus."
+              - "Während Aulus ihn begleitet, führt der Wächter den Elefanten."
               - "Während Aulus Begleiter ist, führt der Wächter den Elefanten."
+              - "Während Aulus der Begleiter ist, führt der Wächter den Elefanten."
+              - "Während Aulus sein Begleiter ist, führt der Wächter den Elefanten."
+              - "Weil Aulus ihn begleitet, führt der Wächter den Elefanten."
+              - "Weil Aulus Begleiter ist, führt der Wächter den Elefanten."
+              - "Weil Aulus der Begleiter ist, führt der Wächter den Elefanten."
+              - "Weil Aulus sein Begleiter ist, führt der Wächter den Elefanten."
+              - "Da Aulus ihn begleitet, führt der Wächter den Elefanten."
+              - "Da Aulus Begleiter ist, führt der Wächter den Elefanten."
+              - "Da Aulus der Begleiter ist, führt der Wächter den Elefanten."
+              - "Da Aulus sein Begleiter ist, führt der Wächter den Elefanten."
+              - "Der Wächter führt den Elefanten, während Aulus ihn begleitet."
+              - "Der Wächter führt den Elefanten, während Aulus Begleiter ist."
+              - "Der Wächter führt den Elefanten, während Aulus der Begleiter ist."
+              - "Der Wächter führt den Elefanten, während Aulus sein Begleiter ist."
+              - "Der Wächter führt den Elefanten, weil Aulus ihn begleitet."
+              - "Der Wächter führt den Elefanten, weil Aulus Begleiter ist."
+              - "Der Wächter führt den Elefanten, weil Aulus der Begleiter ist."
+              - "Der Wächter führt den Elefanten, weil Aulus sein Begleiter ist."
+              - "Der Wächter führt den Elefanten, da Aulus ihn begleitet."
+              - "Der Wächter führt den Elefanten, da Aulus Begleiter ist."
+              - "Der Wächter führt den Elefanten, da Aulus der Begleiter ist."
+              - "Der Wächter führt den Elefanten, da Aulus sein Begleiter ist."
               - "Aulus ist Begleiter, und der Wächter führt den Elefanten."
               - "Aulus ist der Begleiter, und der Wächter führt den Elefanten."
+              - "Aulus begleitet den Wächter, während dieser den Elefanten führt."
+              - "Aulus begleitet den Wächter, während er den Elefanten führt."
+              - "Aulus begleitet den Wächter, und dieser führt den Elefanten."
+              - "Aulus begleitet den Wächter, und er führt den Elefanten."
             examples:
               accepted:
                 [
@@ -304,16 +345,57 @@ blocks:
               - answer: "Der Wächter führt den Elefanten zu Aulus."
                 message: "Vor Aulō steht keine Präposition: Zwei Ablative bilden einen Baustein. Was ist Aulus hier?"
           - target: Custōde īrātō puellae nōn clāmant.
-            source: "(Weil|Da|Während|Solange) der Wächter (zornig|wütend) ist, (schreien|rufen) die Mädchen nicht."
+            source: "Weil der Wächter zornig ist, schreien die Mädchen nicht."
             accepted:
+              - "Weil der Wächter zornig ist, rufen die Mädchen nicht."
+              - "Weil der Wächter wütend ist, schreien die Mädchen nicht."
+              - "Weil der Wächter wütend ist, rufen die Mädchen nicht."
+              - "Da der Wächter zornig ist, schreien die Mädchen nicht."
+              - "Da der Wächter zornig ist, rufen die Mädchen nicht."
+              - "Da der Wächter wütend ist, schreien die Mädchen nicht."
+              - "Da der Wächter wütend ist, rufen die Mädchen nicht."
+              - "Während der Wächter zornig ist, schreien die Mädchen nicht."
+              - "Während der Wächter zornig ist, rufen die Mädchen nicht."
+              - "Während der Wächter wütend ist, schreien die Mädchen nicht."
+              - "Während der Wächter wütend ist, rufen die Mädchen nicht."
+              - "Solange der Wächter zornig ist, schreien die Mädchen nicht."
+              - "Solange der Wächter zornig ist, rufen die Mädchen nicht."
+              - "Solange der Wächter wütend ist, schreien die Mädchen nicht."
+              - "Solange der Wächter wütend ist, rufen die Mädchen nicht."
               - "Die Mädchen schreien nicht, weil der Wächter zornig ist."
-              - "Die Mädchen schreien nicht, während der Wächter zornig ist."
-              - "Die Mädchen schreien nicht, solange der Wächter zornig ist."
               - "Die Mädchen schreien nicht, weil der Wächter wütend ist."
+              - "Die Mädchen schreien nicht, da der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, da der Wächter wütend ist."
+              - "Die Mädchen schreien nicht, während der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, während der Wächter wütend ist."
+              - "Die Mädchen schreien nicht, solange der Wächter zornig ist."
+              - "Die Mädchen schreien nicht, solange der Wächter wütend ist."
+              - "Die Mädchen rufen nicht, weil der Wächter zornig ist."
+              - "Die Mädchen rufen nicht, weil der Wächter wütend ist."
+              - "Die Mädchen rufen nicht, da der Wächter zornig ist."
+              - "Die Mädchen rufen nicht, da der Wächter wütend ist."
+              - "Die Mädchen rufen nicht, während der Wächter zornig ist."
+              - "Die Mädchen rufen nicht, während der Wächter wütend ist."
+              - "Die Mädchen rufen nicht, solange der Wächter zornig ist."
+              - "Die Mädchen rufen nicht, solange der Wächter wütend ist."
               - "Wegen des Zorns des Wächters schreien die Mädchen nicht."
+              - "Wegen des Zorns des Wächters rufen die Mädchen nicht."
               - "Wegen des zornigen Wächters schreien die Mädchen nicht."
-              - "Der Wächter ist zornig, und die Mädchen schreien nicht."
+              - "Wegen des zornigen Wächters rufen die Mädchen nicht."
+              - "Wegen des wütenden Wächters schreien die Mädchen nicht."
+              - "Wegen des wütenden Wächters rufen die Mädchen nicht."
               - "Der Wächter ist zornig, und deshalb schreien die Mädchen nicht."
+              - "Der Wächter ist zornig, und deshalb rufen die Mädchen nicht."
+              - "Der Wächter ist zornig, und darum schreien die Mädchen nicht."
+              - "Der Wächter ist zornig, und darum rufen die Mädchen nicht."
+              - "Der Wächter ist wütend, und deshalb schreien die Mädchen nicht."
+              - "Der Wächter ist wütend, und deshalb rufen die Mädchen nicht."
+              - "Der Wächter ist wütend, und darum schreien die Mädchen nicht."
+              - "Der Wächter ist wütend, und darum rufen die Mädchen nicht."
+              - "Der Wächter ist zornig, und die Mädchen schreien nicht."
+              - "Der Wächter ist zornig, und die Mädchen rufen nicht."
+              - "Der Wächter ist wütend, und die Mädchen schreien nicht."
+              - "Der Wächter ist wütend, und die Mädchen rufen nicht."
             examples:
               accepted:
                 [

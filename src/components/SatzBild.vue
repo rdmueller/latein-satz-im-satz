@@ -205,7 +205,9 @@ function vorn(): void {
         <span class="sb-mini" :class="`sb-mini-${f(dockRolle)}`" aria-hidden="true"></span>
         {{ texte.aci }}: der ganze Baustein, gestrichelt in der Farbe von „{{ r(dockRolle)?.name }}“
       </span>
-      <span v-if="baustein?.bezugText && s.bausteine" class="sb-legende-eintrag">▲ zeigt das Bezugswort (KNG)</span>
+      <span v-if="baustein?.bezugText && s.bausteine" class="sb-legende-eintrag"
+        >▲ zeigt das Bezugswort (gleicher Fall, gleiche Zahl, gleiches Geschlecht: KNG)</span
+      >
     </p>
 
     <div class="sb-steuerung">

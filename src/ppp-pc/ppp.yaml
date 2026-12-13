@@ -11,7 +11,7 @@ blocks:
         text: |
           Ein Jahr ist vergangen. Aulus ist jetzt 13 und begleitet den Wächter, der den Elefanten auf eine Reise bringt.
           Seiner Cousine Flavia (12) schreibt er Briefe auf Wachstafeln. Im ersten steht: „Custōs elephantum vīnctum
-          dūcit.“ Dabei heißt *vincīre, vinciō, vīnxī, vīnctum* „fesseln“ und *dūcit* „er führt“.
+          dūcit.“ Dabei heißt *vinciō, vincīre, vīnxī, vīnctum* „fesseln“ und *dūcit* „er führt“.
 
           Nach dieser Seite kannst du ein Partizip wie *vīnctus* bilden und erkennen. Du brauchst dafür die vierte
           Stammform und die Adjektive wie bonus aus der [Wiederholung](/ppp-pc/das-brauchst-du/).
@@ -38,6 +38,12 @@ blocks:
           *vīnctum* ist ein **Partizip Perfekt Passiv**, kurz PPP. Ein Partizip ist ein **Doppelwesen**: Es kommt von
           einem Verb und wird dekliniert wie ein Adjektiv. Du bildest es aus der vierten Stammform: *-um* weg, die
           Endungen von bonus, bona, bonum dran.
+      - type: definition
+        term: Partizip Perfekt Passiv (PPP)
+        explanation: "Ein Partizip aus der vierten Stammform (vīnctum → vīnctus, -a, -um): passiv und vorzeitig, dekliniert wie bonus, -a, -um."
+      - type: definition
+        term: Doppelwesen
+        explanation: "So nennt diese App das Partizip: Es kommt von einem Verb und wird wie ein Adjektiv dekliniert."
       - type: table
         caption: Das Doppelwesen Partizip Perfekt Passiv (PPP) am Beispiel vīnctus
         header: [Verbseite, Adjektivseite]
@@ -45,7 +51,7 @@ blocks:
           - ["kommt von vincīre (vierte Stammform vīnctum)", "Endungen wie bonus, -a, -um"]
           - [
               "Passiv: mit dem Bezugswort ist etwas geschehen",
-              "richtet sich in Kasus, Numerus und Genus nach seinem Bezugswort, z. B. elephantum vīnctum (Akk. Sg. m.), puellae vocātae (z. B. Nom. Pl. f.)",
+              "richtet sich in Fall, Zahl und Geschlecht (KNG) nach seinem Bezugswort, z. B. elephantum vīnctum (Akk. Sg. m.), puellae vocātae (z. B. Nom. Pl. f.)",
             ]
           - ["vorzeitig: es ist vorher geschehen", "dekliniert wie bonus, bona, bonum"]
           - ["Übersetzung: „gefesselt (worden)“", "Übersetzung wie ein Adjektiv: „der gefesselte Elefant“"]
@@ -136,7 +142,7 @@ blocks:
         id: ppp-kng
         languages: { source: de, target: la }
         mode: choice
-        task: Wähle die Form des PPP, die zum Bezugswort passt.
+        task: Wähle die Form des Partizips Perfekt Passiv (PPP), die zum Bezugswort passt.
         items:
           - source: "der befreite Sklave (Nominativ)"
             target: "servus [līberātus]"
@@ -175,12 +181,12 @@ blocks:
         form: { accents: ok, case: hint }
         items:
           - source: "das gerufene Mädchen (Akkusativ; vocāre, vocātum)"
-            target: "puellam vocātam"
+            target: "(puellam vocātam|vocātam puellam)"
             mistakes:
               - answer: puellam vocatum
                 message: "Genus wie das Bezugswort! Welches Genus hat puella?"
           - source: "die gesehenen Sklaven (Akkusativ; vidēre, vīsum)"
-            target: "servōs vīsōs"
+            target: "(servōs vīsōs|vīsōs servōs)"
             mistakes:
               - answer: servos visus
                 message: "Kasus und Numerus wie das Bezugswort! In welchem Kasus und Numerus steht servōs?"

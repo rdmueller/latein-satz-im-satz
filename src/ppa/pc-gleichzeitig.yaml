@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Zur selben Zeit
-description: "Das verbundene Partizip (Participium coniunctum) mit PPA erkennen, sein Bezugswort finden und es gleichzeitig übersetzen."
+description: "Das verbundene Partizip (Participium coniunctum) mit Partizip Präsens Aktiv (PPA) erkennen, sein Bezugswort finden und es gleichzeitig übersetzen."
 competencies: [pc-gleichzeitig]
 blocks:
   - type: section
@@ -57,16 +57,16 @@ blocks:
           deutsch: Während der Wächter den Elefanten führt, geht er die Straße entlang.
           faecher:
             - { name: "wörtlich:", text: "Den Elefanten führend geht der Wächter die Straße entlang." }
-            - { name: "mit Relativsatz:", text: "Der Wächter, der den Elefanten führt, geht die Straße entlang." }
+            - { name: "Relativsatz:", text: "Der Wächter, der den Elefanten führt, geht die Straße entlang." }
             - {
-                name: "Art und Weise (modal):",
+                name: "Adverbialsatz mit „wobei“:",
                 text: "Der Wächter geht die Straße entlang, wobei er den Elefanten führt.",
               }
-            - { name: "beigeordnet:", text: "Der Wächter führt den Elefanten und geht die Straße entlang." }
+            - { name: "Beiordnung:", text: "Der Wächter führt den Elefanten und geht die Straße entlang." }
           schritte:
             - "Der Satz: Custōs elephantum dūcēns per viam ambulat."
             - "Der Kern ist ambulat (er geht)."
-            - "Am Kern docken an: Custōs (Wer geht?), per viam (Wo entlang?) und der Baustein mit dem Partizip (hier: Wann? oder Wie?). Er hängt über KNG am Bezugswort Custōs."
+            - "Am Kern docken an: Custōs (Wer geht?), per viam (Wo entlang?) und der Baustein mit dem Partizip (hier: Wann? oder Wie?). Er hängt über Fall, Zahl und Geschlecht (KNG) am Bezugswort Custōs."
             - "Im Baustein ist dūcēns der Kern: ein PPA, also aktiv und gleichzeitig (führend). elephantum ist sein Akkusativobjekt."
             - "Übersetzung mit „während“: Das Bezugswort wird das Subjekt des Nebensatzes (der Wächter), das Partizip sein Prädikat (führt). Der Kern steht im Präsens, also auch der Nebensatz."
           texte:
@@ -85,10 +85,10 @@ blocks:
           der Baustein elephantum dūcēns (adverbiale Bestimmung, hier: Wann? oder Wie?). Er hängt über KNG am
           Bezugswort Custōs (Nominativ Singular männlich). Kern des Bausteins ist das PPA dūcēns (magenta, dick
           unterstrichen): aktiv und gleichzeitig; elephantum ist sein Akkusativobjekt. Übersetzungsfächer: wörtlich,
-          mit Relativsatz, mit „wobei“ oder beigeordnet mit „und“.
+          Relativsatz, Adverbialsatz mit „wobei“ oder Beiordnung mit „und“.
       - type: table
         caption: Der Übersetzungsfächer für das PPA
-        header: [Sinn, So kannst du übersetzen]
+        header: [Sinnrichtung, so übersetzt du]
         rows:
           - ["zeitlich (temporal): Wann?", "während, als"]
           - ["Grund (kausal): Warum?", "weil, da"]
@@ -96,7 +96,7 @@ blocks:
           - ["Art und Weise (modal): Wie?", "indem, wobei"]
           - [
               "ohne Sinnrichtung",
-              "wörtlich („der rufende Junge“), mit Relativsatz („der Junge, der ruft“), beigeordnet („Der Junge ruft und …“)",
+              "wörtlich („der rufende Junge“), Relativsatz („der Junge, der ruft“), Beiordnung („Der Junge ruft und …“)",
             ]
       - type: vue-component
         component: ZeitLeiste
@@ -132,8 +132,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Das PPA ist aktiv und gleichzeitig. Steht der Kern im Präsens, steht der Nebensatz im Präsens: „während
-              er führt“, „während sie zuschauen“. Steht der Kern in der Vergangenheit, steht er im Präteritum:
+              Das Partizip Präsens Aktiv (PPA) ist aktiv und gleichzeitig. Steht der Kern im Präsens, steht der Nebensatz im Präsens: „während
+              er führt“, „während sie zuschauen“. Steht der Kern in der Vergangenheit, steht der Nebensatz im Präteritum:
               „während er führte“, „während sie zuschauten“.
   - type: section
     id: woerter
@@ -160,7 +160,7 @@ blocks:
             source: schlafen
           - target: portō
             forms: [portāre, portāvī, portātum]
-            source: tragen
+            source: tragen, bringen
           - target: legō
             forms: [legere, lēgī, lēctum]
             source: lesen
@@ -200,7 +200,7 @@ blocks:
           - target: puer
             forms: [puerī]
             gender: m
-            source: der Junge
+            source: der Junge, der Knabe
           - target: puella
             forms: [puellae]
             gender: f
@@ -300,8 +300,8 @@ blocks:
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
             infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
-            zeit: "Das PPA ist gleichzeitig. Welches Zeitverhältnis passt?"
-            sonst: "Nominativ = Subjekt, Akkusativ = Akkusativobjekt, Personalendung = Kern, Verbform mit Endung wie ein Adjektiv = Partizip. Welche Regel passt zu {w}?"
+            zeit: "Das Partizip Präsens Aktiv (PPA) ist gleichzeitig. Welches Zeitverhältnis passt?"
+            sonst: "Nominativ = Subjekt, Akkusativ ohne Präposition = Akkusativobjekt, Personalendung = Kern, Verbform mit Endung wie ein Adjektiv = Partizip. Welche Regel passt zu {w}?"
         examples:
           accepted:
             - { answer: { rollen: [subjekt, partizip, adverbiale, praedikat] }, seed: 1 }
@@ -348,7 +348,7 @@ blocks:
               left: Custōs puerum vocātum audit.,
               right: "Der Wächter hört den Jungen, nachdem dieser gerufen worden ist.",
             }
-          - { left: Custōs puerum vocāns audit., right: "Während der Wächter ruft, hört er den Jungen." }
+          - { left: Custōs clāmāns puerum audit., right: "Während der Wächter schreit, hört er den Jungen." }
           - { left: Custōs puerum vocantem audīvit., right: "Der Wächter hörte den Jungen, während dieser rief." }
         explanation: "Die Endung zeigt das Bezugswort, die Art des Partizips das Zeitverhältnis und der Kern das Tempus."
       - type: language-task
@@ -359,21 +359,87 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Puer epistulam legēns rīdet.
-            source: "(Während|Als|Weil) der (Junge|Knabe) (den|einen) Brief liest, lacht er."
+            source: "Während der Junge den Brief liest, lacht er."
             accepted:
+              - "Während der Junge einen Brief liest, lacht er."
+              - "Während der Knabe den Brief liest, lacht er."
+              - "Während der Knabe einen Brief liest, lacht er."
+              - "Als der Junge den Brief liest, lacht er."
+              - "Als der Junge einen Brief liest, lacht er."
+              - "Als der Knabe den Brief liest, lacht er."
+              - "Als der Knabe einen Brief liest, lacht er."
+              - "Weil der Junge den Brief liest, lacht er."
+              - "Weil der Junge einen Brief liest, lacht er."
+              - "Weil der Knabe den Brief liest, lacht er."
+              - "Weil der Knabe einen Brief liest, lacht er."
+              - "Da der Junge den Brief liest, lacht er."
+              - "Da der Junge einen Brief liest, lacht er."
+              - "Da der Knabe den Brief liest, lacht er."
+              - "Da der Knabe einen Brief liest, lacht er."
               - "Der Junge lacht, während er den Brief liest."
               - "Der Junge lacht, während er einen Brief liest."
               - "Der Junge lacht, als er den Brief liest."
+              - "Der Junge lacht, als er einen Brief liest."
               - "Der Junge lacht, weil er den Brief liest."
+              - "Der Junge lacht, weil er einen Brief liest."
+              - "Der Junge lacht, da er den Brief liest."
+              - "Der Junge lacht, da er einen Brief liest."
+              - "Der Junge lacht, wobei er den Brief liest."
+              - "Der Junge lacht, wobei er einen Brief liest."
+              - "Der Junge lacht, indem er den Brief liest."
+              - "Der Junge lacht, indem er einen Brief liest."
+              - "Der Knabe lacht, während er den Brief liest."
+              - "Der Knabe lacht, während er einen Brief liest."
+              - "Der Knabe lacht, als er den Brief liest."
+              - "Der Knabe lacht, als er einen Brief liest."
+              - "Der Knabe lacht, weil er den Brief liest."
+              - "Der Knabe lacht, weil er einen Brief liest."
+              - "Der Knabe lacht, da er den Brief liest."
+              - "Der Knabe lacht, da er einen Brief liest."
+              - "Der Knabe lacht, wobei er den Brief liest."
+              - "Der Knabe lacht, wobei er einen Brief liest."
+              - "Der Knabe lacht, indem er den Brief liest."
+              - "Der Knabe lacht, indem er einen Brief liest."
               - "Der Junge, der den Brief liest, lacht."
               - "Der Junge, der einen Brief liest, lacht."
-              - "Der den Brief lesende Junge lacht."
-              - "Den Brief lesend lacht der Junge."
-              - "Der Junge liest den Brief und lacht."
-              - "Der Junge liest einen Brief und lacht."
-              - "Der Junge lacht beim Lesen des Briefes."
-              - "Der Knabe lacht, während er den Brief liest."
               - "Der Knabe, der den Brief liest, lacht."
+              - "Der Knabe, der einen Brief liest, lacht."
+              - "Der den Brief lesende Junge lacht."
+              - "Der den Brief lesende Knabe lacht."
+              - "Der einen Brief lesende Junge lacht."
+              - "Der einen Brief lesende Knabe lacht."
+              - "Den Brief lesend, lacht der Junge."
+              - "Den Brief lesend, lacht der Knabe."
+              - "Den Brief lesend lacht der Junge."
+              - "Den Brief lesend lacht der Knabe."
+              - "Einen Brief lesend, lacht der Junge."
+              - "Einen Brief lesend, lacht der Knabe."
+              - "Einen Brief lesend lacht der Junge."
+              - "Einen Brief lesend lacht der Knabe."
+              - "Der Junge lacht, den Brief lesend."
+              - "Der Junge lacht, einen Brief lesend."
+              - "Der Junge lacht den Brief lesend."
+              - "Der Junge lacht einen Brief lesend."
+              - "Der Knabe lacht, den Brief lesend."
+              - "Der Knabe lacht, einen Brief lesend."
+              - "Der Knabe lacht den Brief lesend."
+              - "Der Knabe lacht einen Brief lesend."
+              - "Der Junge liest den Brief und lacht dabei."
+              - "Der Junge liest den Brief und lacht."
+              - "Der Junge liest einen Brief und lacht dabei."
+              - "Der Junge liest einen Brief und lacht."
+              - "Der Knabe liest den Brief und lacht dabei."
+              - "Der Knabe liest den Brief und lacht."
+              - "Der Knabe liest einen Brief und lacht dabei."
+              - "Der Knabe liest einen Brief und lacht."
+              - "Der Junge lacht beim Lesen des Briefes."
+              - "Der Junge lacht beim Lesen des Briefs."
+              - "Der Knabe lacht beim Lesen des Briefes."
+              - "Der Knabe lacht beim Lesen des Briefs."
+              - "Beim Lesen des Briefes lacht der Junge."
+              - "Beim Lesen des Briefes lacht der Knabe."
+              - "Beim Lesen des Briefs lacht der Junge."
+              - "Beim Lesen des Briefs lacht der Knabe."
             examples:
               accepted: ["weil der Knabe einen Brief liest lacht er", "Der Junge liest den Brief und lacht."]
             mistakes:
@@ -382,22 +448,103 @@ blocks:
               - answer: "Während der Junge den Brief las, lacht er."
                 message: "Der Kern rīdet steht im Präsens. Welches Tempus passt dann im Nebensatz?"
           - target: Hominēs elephantum bibentem spectāvērunt.
-            source: "Die (Leute|Menschen) schauten dem Elefanten zu, (während|als) er trank."
+            source: "Die Leute schauten dem Elefanten zu, während er trank."
             accepted:
-              - "Die Leute schauten den Elefanten an, während er trank."
-              - "Die Menschen schauten den Elefanten an, während er trank."
+              - "Die Leute schauten dem Elefanten zu, als er trank."
               - "Die Leute sahen dem Elefanten zu, während er trank."
-              - "Die Leute schauten dem trinkenden Elefanten zu."
-              - "Die Menschen schauten dem trinkenden Elefanten zu."
-              - "Die Leute schauten den trinkenden Elefanten an."
-              - "Die Leute schauten dem Elefanten beim Trinken zu."
-              - "Die Menschen schauten dem Elefanten beim Trinken zu."
-              - "Die Leute schauten dem Elefanten zu, der trank."
+              - "Die Leute sahen dem Elefanten zu, als er trank."
+              - "Die Menschen schauten dem Elefanten zu, während er trank."
+              - "Die Menschen schauten dem Elefanten zu, als er trank."
+              - "Die Menschen sahen dem Elefanten zu, während er trank."
+              - "Die Menschen sahen dem Elefanten zu, als er trank."
+              - "Die Leute schauten den Elefanten an, während er trank."
+              - "Die Leute schauten den Elefanten an, als er trank."
+              - "Die Leute betrachteten den Elefanten, während er trank."
+              - "Die Leute betrachteten den Elefanten, als er trank."
+              - "Die Leute beobachteten den Elefanten, während er trank."
+              - "Die Leute beobachteten den Elefanten, als er trank."
+              - "Die Menschen schauten den Elefanten an, während er trank."
+              - "Die Menschen schauten den Elefanten an, als er trank."
+              - "Die Menschen betrachteten den Elefanten, während er trank."
+              - "Die Menschen betrachteten den Elefanten, als er trank."
+              - "Die Menschen beobachteten den Elefanten, während er trank."
+              - "Die Menschen beobachteten den Elefanten, als er trank."
               - "Die Leute haben dem Elefanten zugeschaut, während er trank."
+              - "Die Leute haben dem Elefanten zugeschaut, als er trank."
+              - "Die Leute haben dem Elefanten zugesehen, während er trank."
+              - "Die Leute haben dem Elefanten zugesehen, als er trank."
+              - "Die Leute haben den Elefanten angeschaut, während er trank."
+              - "Die Leute haben den Elefanten angeschaut, als er trank."
+              - "Die Leute haben den Elefanten betrachtet, während er trank."
+              - "Die Leute haben den Elefanten betrachtet, als er trank."
+              - "Die Leute haben den Elefanten beobachtet, während er trank."
+              - "Die Leute haben den Elefanten beobachtet, als er trank."
+              - "Die Menschen haben dem Elefanten zugeschaut, während er trank."
+              - "Die Menschen haben dem Elefanten zugeschaut, als er trank."
+              - "Die Menschen haben dem Elefanten zugesehen, während er trank."
+              - "Die Menschen haben dem Elefanten zugesehen, als er trank."
+              - "Die Menschen haben den Elefanten angeschaut, während er trank."
+              - "Die Menschen haben den Elefanten angeschaut, als er trank."
+              - "Die Menschen haben den Elefanten betrachtet, während er trank."
+              - "Die Menschen haben den Elefanten betrachtet, als er trank."
+              - "Die Menschen haben den Elefanten beobachtet, während er trank."
+              - "Die Menschen haben den Elefanten beobachtet, als er trank."
+              - "Die Leute schauten dem trinkenden Elefanten zu."
+              - "Die Leute sahen dem trinkenden Elefanten zu."
+              - "Die Menschen schauten dem trinkenden Elefanten zu."
+              - "Die Menschen sahen dem trinkenden Elefanten zu."
+              - "Die Leute schauten den trinkenden Elefanten an."
+              - "Die Leute betrachteten den trinkenden Elefanten."
+              - "Die Leute beobachteten den trinkenden Elefanten."
+              - "Die Menschen schauten den trinkenden Elefanten an."
+              - "Die Menschen betrachteten den trinkenden Elefanten."
+              - "Die Menschen beobachteten den trinkenden Elefanten."
               - "Die Leute haben dem trinkenden Elefanten zugeschaut."
-              - "Während der Elefant trank, schauten die Leute ihm zu."
+              - "Die Leute haben dem trinkenden Elefanten zugesehen."
+              - "Die Leute haben den trinkenden Elefanten angeschaut."
+              - "Die Leute haben den trinkenden Elefanten betrachtet."
+              - "Die Leute haben den trinkenden Elefanten beobachtet."
+              - "Die Menschen haben dem trinkenden Elefanten zugeschaut."
+              - "Die Menschen haben dem trinkenden Elefanten zugesehen."
+              - "Die Menschen haben den trinkenden Elefanten angeschaut."
+              - "Die Menschen haben den trinkenden Elefanten betrachtet."
+              - "Die Menschen haben den trinkenden Elefanten beobachtet."
+              - "Die Leute schauten dem Elefanten beim Trinken zu."
+              - "Die Leute sahen dem Elefanten beim Trinken zu."
+              - "Die Menschen schauten dem Elefanten beim Trinken zu."
+              - "Die Menschen sahen dem Elefanten beim Trinken zu."
+              - "Die Leute schauten dem Elefanten zu, der gerade trank."
+              - "Die Leute schauten dem Elefanten zu, der trank."
+              - "Die Leute sahen dem Elefanten zu, der gerade trank."
+              - "Die Leute sahen dem Elefanten zu, der trank."
+              - "Die Menschen schauten dem Elefanten zu, der gerade trank."
+              - "Die Menschen schauten dem Elefanten zu, der trank."
+              - "Die Menschen sahen dem Elefanten zu, der gerade trank."
+              - "Die Menschen sahen dem Elefanten zu, der trank."
+              - "Die Leute schauten zu, wie der Elefant trank."
+              - "Die Leute sahen zu, wie der Elefant trank."
+              - "Die Menschen schauten zu, wie der Elefant trank."
+              - "Die Menschen sahen zu, wie der Elefant trank."
               - "Während der Elefant trank, schauten ihm die Leute zu."
-              - "Der Elefant trank und die Leute schauten ihm zu."
+              - "Während der Elefant trank, schauten die Leute ihm zu."
+              - "Während der Elefant trank, schauten die Menschen ihm zu."
+              - "Während der Elefant trank, schauten ihm die Menschen zu."
+              - "Während der Elefant trank, sahen ihm die Leute zu."
+              - "Während der Elefant trank, sahen die Leute ihm zu."
+              - "Während der Elefant trank, sahen die Menschen ihm zu."
+              - "Während der Elefant trank, sahen ihm die Menschen zu."
+              - "Als der Elefant trank, schauten ihm die Leute zu."
+              - "Als der Elefant trank, schauten die Leute ihm zu."
+              - "Als der Elefant trank, schauten die Menschen ihm zu."
+              - "Als der Elefant trank, schauten ihm die Menschen zu."
+              - "Als der Elefant trank, sahen ihm die Leute zu."
+              - "Als der Elefant trank, sahen die Leute ihm zu."
+              - "Als der Elefant trank, sahen die Menschen ihm zu."
+              - "Als der Elefant trank, sahen ihm die Menschen zu."
+              - "Der Elefant trank, und die Leute schauten ihm zu."
+              - "Der Elefant trank, und die Leute sahen ihm zu."
+              - "Der Elefant trank, und die Menschen schauten ihm zu."
+              - "Der Elefant trank, und die Menschen sahen ihm zu."
             examples:
               accepted:
                 [
@@ -417,5 +564,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt übersetzt du ein PPA als Satz im Satz, der zur selben Zeit geschieht wie der Kern. Aulus schreibt weiter:
-          Wie seine Reise mit dem Elefanten weitergeht, liest du im nächsten Kapitel.
+          Jetzt übersetzt du ein Partizip Präsens Aktiv (PPA) als Satz im Satz, der zur selben Zeit geschieht wie der Kern. Im nächsten
+          Kapitel bringt ein Partizip sein Nomen selbst mit: Beide stehen im Ablativ, losgelöst vom übrigen Satz.

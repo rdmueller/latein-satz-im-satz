@@ -35,6 +35,9 @@ blocks:
           **Präsens: konsonantische und i-Konjugation:** Ich kann Verben der konsonantischen und der i-Konjugation im
           Präsens bilden und bestimmen, auch die gemischte wie capere. Zwischen Stamm und Endung steht dort ein
           Bindevokal (*reg-i-t, reg-u-nt*); bei audīre und capere bleibt das *i* in vielen Formen sichtbar.
+          Den **Präsensstamm** findest du, wenn du von der 1. Person Singular das *-ō* wegnimmst: *reg-ō* → *reg-*,
+          *capi-ō* → *capi-*, *audi-ō* → *audi-*; bei der a- und e-Konjugation zeigt ihn der Infinitiv: *laudā-re*,
+          *monē-re*.
       - type: table
         caption: Präsens der konsonantischen, gemischten und i-Konjugation
         header: [Verb, "ich – er/sie/es – sie (Plural)"]
@@ -48,21 +51,21 @@ blocks:
     blocks:
       - type: single-choice
         id: rec3-adjektiv
-        text: "„Custōs elephantum ingentem dūcit.“ Welche Angabe passt zu ingentem?"
+        text: "„Dominus servum ingentem vocat.“ Welche Angabe passt zu ingentem?"
         options:
-          - text: Nominativ Singular, gehört zu custōs
+          - text: Nominativ Singular, gehört zu dominus
             correct: false
-            info: "-em ist keine Endung des Nominativ Singular. Mit welchem Wort stimmt ingentem in Fall, Zahl und Geschlecht (Kasus, Numerus, Genus) überein?"
-          - text: Genitiv Plural, gehört zu custōs
+            info: "-em ist keine Endung des Nominativ Singular. Mit welchem Wort stimmt ingentem in Fall, Zahl und Geschlecht (KNG) überein?"
+          - text: Genitiv Plural, gehört zu dominus
             correct: false
             info: "Der Genitiv Plural endet auf -ium. Welche Endung hat ingentem?"
-          - text: Akkusativ Singular männlich, gehört zu elephantum
+          - text: Akkusativ Singular männlich, gehört zu servum
             correct: true
-            info: "elephantum und ingentem stimmen in Fall, Zahl und Geschlecht (Kasus, Numerus, Genus) überein, auch wenn die Endungen verschieden aussehen."
-        explanation: "ingentem ist Akkusativ Singular wie elephantum: Der Wächter führt den riesigen Elefanten."
+            info: "servum und ingentem stimmen in Fall, Zahl und Geschlecht (KNG) überein, auch wenn die Endungen verschieden aussehen."
+        explanation: "ingentem ist Akkusativ Singular wie servum: Der Herr ruft den riesigen Sklaven."
       - type: single-choice
         id: rec3-praesens
-        text: "Welche Form ist die 3. Person Plural Präsens von regere?"
+        text: "Welche Form ist die 3. Person Plural Präsens Indikativ von regere?"
         options:
           - text: regunt
             correct: true

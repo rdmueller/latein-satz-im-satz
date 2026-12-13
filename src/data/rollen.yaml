@@ -44,7 +44,7 @@
   farbe: rot
   linie: doppelt
 - id: aci
-  name: AcI (Akkusativ mit Infinitiv)
+  name: Akkusativ mit Infinitiv (AcI)
   kurz: AcI
   frage: Wen oder was?
   farbe: grau
@@ -70,7 +70,7 @@
 - id: ablativsubjekt
   name: Nomen im Ablativ
   kurz: Nomen im Ablativ
-  frage: Wer oder was tut es, oder mit wem geschieht es?
+  frage: Von wem oder was handelt der Baustein?
   farbe: blau
   linie: einfach
 - id: praedikatsnomen

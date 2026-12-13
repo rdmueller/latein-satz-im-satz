@@ -37,8 +37,8 @@ blocks:
           der o-Deklination (männlich, sächlich) und der a-Deklination (weiblich).
 
           **KNG-Kongruenz:** Ich kann mit der KNG-Regel erkennen, welches Adjektiv zu welchem Substantiv gehört, auch
-          wenn sie weit auseinander stehen. Ein Adjektiv stimmt mit seinem Bezugswort in **K**asus, **N**umerus und
-          **G**enus überein: *puellam bonam* (Akk. Sg. f.), *servī bonī* (z. B. Nom. Pl. m.). Die Endungen müssen nicht
+          wenn sie weit auseinander stehen. Ein Adjektiv stimmt mit seinem Bezugswort in Fall, Zahl und Geschlecht
+          überein, also in **K**asus, **N**umerus und **G**enus: *puellam bonam* (Akk. Sg. f.), *servī bonī* (z. B. Nom. Pl. m.). Die Endungen müssen nicht
           gleich aussehen: *agricolam bonum* (Akk. Sg. m.).
   - type: section
     id: attribut-adverbialsatz
@@ -62,7 +62,7 @@ blocks:
         options:
           - text: Akkusativ Plural männlich, gehört zu servōs
             correct: true
-            info: "servōs und bonōs stimmen in Kasus, Numerus und Genus überein."
+            info: "servōs und bonōs stimmen in Fall, Zahl und Geschlecht (KNG) überein."
           - text: Nominativ Singular männlich, gehört zu dominus
             correct: false
             info: "-ōs ist keine Endung des Nominativ Singular. Mit welchem Wort stimmt bonōs in allen drei Merkmalen überein?"

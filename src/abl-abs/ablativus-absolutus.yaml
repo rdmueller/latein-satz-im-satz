@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein losgelöster Baustein
-description: "Den losgelösten Ablativ (Ablativus absolutus) mit PPP und PPA erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen."
+description: "Den losgelösten Ablativ (Ablativus absolutus) mit Partizip Perfekt Passiv (PPP) und Partizip Präsens Aktiv (PPA) erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen."
 competencies: [ablativus-absolutus]
 blocks:
   - type: section
@@ -9,64 +9,61 @@ blocks:
     blocks:
       - type: text
         text: |
-          In einem neuen Brief schreibt Aulus vom Abend: „Elephantō vocātō custōs cibum parat.“ Dabei heißt *cibum
-          parat* „er bereitet Futter vor“.
+          In einem neuen Brief schreibt Aulus von der Nacht: „Clāmōre audītō custōs ad elephantum currit.“ Dabei heißt
+          *clāmor, clāmōris* „das Geschrei“, *audīre, audīvī, audītum* „hören“ und *currit* „er läuft“.
 
           Nach dieser Seite kannst du einen Baustein erkennen, der sein Nomen selbst mitbringt, und ihn übersetzen. Du
-          brauchst dafür das Partizip und den Ablativ aus der [Wiederholung](/abl-abs/das-brauchst-du/).
+          brauchst dafür den Ablativ aus der [Wiederholung](/abl-abs/das-brauchst-du/) und das Partizip aus den
+          Kapiteln [Partizip Perfekt Passiv](/ppp-pc/ppp/) und [Partizip Präsens Aktiv](/ppa/partizip-praesens/).
       - type: single-choice
         id: aa-einstieg
-        text: "„Elephantō vocātō custōs cibum parat.“ Wer ist gerufen worden?"
+        text: "„Clāmōre audītō custōs ad elephantum currit.“ Was ist gehört worden?"
         options:
           - text: der Wächter
             correct: false
-            info: "custōs steht im Nominativ. Mit welchem Wort stimmt vocātō in Kasus, Numerus und Genus überein?"
-          - text: das Futter
-            correct: false
-            info: "cibum steht im Akkusativ. Welches Wort steht wie vocātō im Ablativ?"
+            info: "custōs steht im Nominativ. Welches Wort passt in Fall, Zahl und Geschlecht (KNG) zu audītō?"
           - text: der Elefant
+            correct: false
+            info: "ad elephantum ist ein Akkusativ mit Präposition. Welches Wort steht wie audītō im Ablativ?"
+          - text: das Geschrei
             correct: true
-            info: "elephantō und vocātō stehen beide im Ablativ Singular männlich."
-        explanation: "Der Elefant ist gerufen worden; danach bereitet der Wächter Futter vor."
+            info: "clāmōre und audītō stehen beide im Ablativ Singular männlich."
+        explanation: "Das Geschrei ist gehört worden; danach läuft der Wächter zum Elefanten."
   - type: section
     id: erklaerung
     title: Ein Baustein mit eigenem Nomen
     blocks:
       - type: text
         text: |
-          *elephantō vocātō* ist ein Satz im Satz: Der Elefant ist gerufen worden. Das Partizip ist der **Kern** des
+          *clāmōre audītō* ist ein Satz im Satz: Das Geschrei ist gehört worden. Das Partizip ist der **Kern** des
           Bausteins. Sein Bezugswort steht **im Baustein selbst**, als Nomen im Ablativ; im Hauptsatz gibt es dafür
           kein Wort. Darum heißt er **losgelöster Ablativ (Ablativus absolutus)**. Er dockt als adverbiale
-          Bestimmung an den Kern *parat* an.
+          Bestimmung an den Kern *currit* an.
       - type: vue-component
         component: SatzBild
         props:
           rollen: { data: rollen }
           satz:
-            - { text: Elephantō, rolle: ablativsubjekt, imAci: true }
-            - { text: vocātō, rolle: partizip, imAci: true }
+            - { text: Clāmōre, rolle: ablativsubjekt, imAci: true }
+            - { text: audītō, rolle: partizip, imAci: true }
             - { text: custōs, rolle: subjekt }
-            - { text: cibum, rolle: akkobjekt }
-            - { text: parat, rolle: praedikat }
+            - { text: ad elephantum, rolle: adverbiale }
+            - { text: currit, rolle: praedikat }
           aciFrage: "Hier: Wann? (je nach Sinn auch Warum? oder Trotz was?) – ein ganzer Satz als adverbiale Bestimmung"
           baustein:
             kernRolle: partizip
             dockRolle: adverbiale
             dock: kern
-          deutsch: Nachdem der Elefant gerufen worden ist, bereitet der Wächter Futter vor.
+          deutsch: Nachdem das Geschrei gehört worden ist, läuft der Wächter zum Elefanten.
           faecher:
-            - { name: "mit Präposition:", text: "Nach dem Rufen des Elefanten bereitet der Wächter Futter vor." }
-            - { name: "beigeordnet:", text: "Der Elefant ist gerufen worden, und der Wächter bereitet Futter vor." }
-            - {
-                name: "kein Relativsatz:",
-                text: "Im Hauptsatz steht kein Bezugswort, an das ein „der …“ anschließen könnte.",
-              }
+            - { name: "Präpositionalausdruck:", text: "Auf das Geschrei hin läuft der Wächter zum Elefanten." }
+            - { name: "Beiordnung:", text: "Das Geschrei ist gehört worden, und der Wächter läuft zum Elefanten." }
           schritte:
-            - "Der Satz: Elephantō vocātō custōs cibum parat."
-            - "Der Kern ist parat (er bereitet vor)."
-            - "Am Kern docken an: custōs (Wer?), cibum (Wen oder was?) und der Baustein im Ablativ (hier: Wann?; je nach Sinn auch Warum? oder Trotz was?)."
-            - "Im Baustein ist vocātō der Kern: ein Partizip Perfekt Passiv (PPP), also passiv und vorzeitig. Elephantō ist das Nomen im Ablativ, sein Bezugswort im Baustein selbst."
-            - "Übersetzung mit „nachdem“: Das Nomen im Ablativ wird das Subjekt des Nebensatzes (der Elefant), das Partizip sein Prädikat (gerufen worden ist)."
+            - "Der Satz: Clāmōre audītō custōs ad elephantum currit."
+            - "Der Kern ist currit (er läuft)."
+            - "Am Kern docken an: custōs (Wer?), ad elephantum (Wohin?) und der Baustein im Ablativ (hier: Wann?; je nach Sinn auch Warum? oder Trotz was?)."
+            - "Im Baustein ist audītō der Kern: ein Partizip Perfekt Passiv (PPP), also passiv und vorzeitig. Clāmōre ist das Nomen im Ablativ, sein Bezugswort im Baustein selbst."
+            - "Übersetzung mit „nachdem“: Das Nomen im Ablativ wird das Subjekt des Nebensatzes (das Geschrei), das Partizip sein Prädikat (gehört worden ist). Einen Relativsatz gibt es hier nicht: Im Hauptsatz steht kein Bezugswort."
           texte:
             weiter: Nächster Schritt ▶
             vorn: Von vorn
@@ -78,23 +75,23 @@ blocks:
             faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
             legende: "Legende:"
         nojs: |
-          Satzbild zu „Elephantō vocātō custōs cibum parat.“ (Nachdem der Elefant gerufen worden ist, bereitet der
-          Wächter Futter vor.) Kern ist parat. Am Kern docken an: custōs (Subjekt), cibum (Akkusativobjekt) und der
-          Baustein Elephantō vocātō (adverbiale Bestimmung, hier: Wann?). Im Baustein ist das Partizip Perfekt Passiv (PPP) vocātō der Kern
-          (magenta, dick unterstrichen), Elephantō das Nomen im Ablativ (blau): das Bezugswort steht im Baustein selbst.
-          Übersetzungsfächer: mit Präposition „Nach dem Rufen des Elefanten …“, beigeordnet „Der Elefant ist gerufen
-          worden, und …“; kein Relativsatz, weil im Hauptsatz kein Bezugswort steht.
+          Satzbild zu „Clāmōre audītō custōs ad elephantum currit.“ (Nachdem das Geschrei gehört worden ist, läuft der
+          Wächter zum Elefanten.) Kern ist currit. Am Kern docken an: custōs (Subjekt), ad elephantum (adverbiale
+          Bestimmung) und der Baustein Clāmōre audītō (adverbiale Bestimmung, hier: Wann?). Im Baustein ist das Partizip
+          Perfekt Passiv (PPP) audītō der Kern (magenta, dick unterstrichen), Clāmōre das Nomen im Ablativ (blau): das
+          Bezugswort steht im Baustein selbst. Übersetzungsfächer: mit Präposition „Auf das Geschrei hin …“, beigeordnet
+          „Das Geschrei ist gehört worden, und …“; kein Relativsatz, weil im Hauptsatz kein Bezugswort steht.
       - type: definition
-        term: Ablativus absolutus
-        explanation: "„Losgelöster Ablativ“: ein Nomen und ein Partizip im Ablativ, die zusammen einen Satz im Satz bilden; das Nomen kommt im Hauptsatz nicht vor. Der Baustein ist eine adverbiale Bestimmung."
+        term: losgelöster Ablativ (Ablativus absolutus)
+        explanation: "Ein Nomen und ein Partizip im Ablativ, die zusammen einen Satz im Satz bilden; das Nomen kommt im Hauptsatz nicht vor. Der Baustein ist eine adverbiale Bestimmung."
       - type: vue-component
         component: ZeitLeiste
         props:
           leisten:
-            - titel: "Elephantō vocātō custōs cibum parat."
-              kern: parat – er bereitet vor
+            - titel: "Clāmōre audītō custōs ad elephantum currit."
+              kern: currit – er läuft
               handlungen:
-                - { text: "vocātō (PPP): nachdem der Elefant gerufen worden ist", zeit: vorzeitig }
+                - { text: "audītō (PPP): nachdem das Geschrei gehört worden ist", zeit: vorzeitig }
             - titel: "Elephantō dormiente custōs cibum parat."
               kern: parat – er bereitet vor
               handlungen:
@@ -107,49 +104,71 @@ blocks:
             heute: heute
             legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im Baustein. Partizip Perfekt Passiv (PPP) vorzeitig, Partizip Präsens Aktiv (PPA) gleichzeitig."
         nojs: |
-          Zeitleiste mit zwei Zeilen. Oben: „Elephantō vocātō custōs cibum parat.“ Das Gerufen-Werden (PPP vocātō)
-          liegt vor dem Kern parat: vorzeitig, „nachdem der Elefant gerufen worden ist“. Unten: „Elephantō dormiente
-          …“: Das Schlafen (PPA dormiente) geschieht zur selben Zeit: gleichzeitig, „während der Elefant schläft“.
+          Zeitleiste mit zwei Zeilen. Oben: „Clāmōre audītō custōs ad elephantum currit.“ Das Gehört-Werden (PPP audītō)
+          liegt vor dem Kern currit: vorzeitig, „nachdem das Geschrei gehört worden ist“. Unten: „Elephantō dormiente
+          custōs cibum parat.“ Das Schlafen (PPA dormiente) geschieht zur selben Zeit: gleichzeitig, „während der
+          Elefant schläft“.
       - type: table
         caption: Der Übersetzungsfächer beim losgelösten Ablativ
         header: [Weg, Beispiel]
         rows:
-          - ["Nebensatz: nachdem, als, während, weil, obwohl", "Nachdem der Elefant gerufen worden ist, …"]
-          - ["Präposition: nach, bei, wegen, trotz", "Nach dem Rufen des Elefanten …"]
-          - ["Beiordnung: und, und deshalb, aber", "Der Elefant ist gerufen worden, und …"]
+          - ["Adverbialsatz: nachdem, als, während, weil, obwohl", "Nachdem das Geschrei gehört worden ist, …"]
+          - [
+              "Präpositionalausdruck: nach, bei, wegen, trotz, auf … hin",
+              "Servō līberātō – nach der Befreiung des Sklaven …",
+            ]
+          - ["Beiordnung: und, und deshalb, aber", "Das Geschrei ist gehört worden, und …"]
           - ["Relativsatz", "geht nicht: kein Bezugswort im Hauptsatz"]
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Ein Nomen und ein Partizip im Ablativ ohne Präposition, die in Kasus, Numerus und Genus (KNG) zusammenpassen und deren Nomen im
-              Hauptsatz fehlt: Das ist ein losgelöster Ablativ (Ablativus absolutus). Das Nomen wird im Deutschen das Subjekt, das Partizip
-              das Prädikat. Ein Partizip Perfekt Passiv (PPP) übersetzt du passiv und vorzeitig („nachdem … worden ist“, nach einem Kern in der
-              Vergangenheit „… worden war“), ein Partizip Präsens Aktiv (PPA) gleichzeitig. Den Sinn (Zeit, Grund, Gegengrund) wählst du nach
-              dem Zusammenhang.
+              Ein Nomen und ein Partizip im Ablativ ohne Präposition, die in Fall, Zahl und Geschlecht (KNG)
+              zusammenpassen und deren Nomen im Hauptsatz fehlt: Das ist ein losgelöster Ablativ (Ablativus
+              absolutus). Im Nebensatz wird das Nomen das Subjekt, das Partizip das Prädikat. Ein Partizip Perfekt
+              Passiv (PPP) übersetzt du passiv und vorzeitig („nachdem … worden ist“, nach einem Kern in der
+              Vergangenheit „… worden war“), ein Partizip Präsens Aktiv (PPA) gleichzeitig. Den Sinn (Zeit, Grund,
+              Gegengrund) wählst du nach dem Zusammenhang.
+          - type: text
+            text: |
+              Endung des Partizips Präsens Aktiv (PPA) im losgelösten Ablativ: -e (*clāmante*), so steht es in dieser
+              App.
+
+              Daneben gibt es -ī, wenn das PPA wie ein reines Adjektiv gebraucht wird.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k (*clāmante* wie „klamante“), v wie w (*vocātō* wie „wokato“). Das Partizip Präsens Aktiv (PPA) endet im losgelösten Ablativ Singular auf -e (*clāmante*). Daneben gibt es -ī, wenn es wie ein Adjektiv gebraucht wird."
+        text: "Aussprache: c wie k (*clāmante* wie „klamante“), v wie w (*vocātō* wie „wokato“)."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: clāmor
+            forms: [clāmōris]
+            gender: m
+            source: das Geschrei
           - target: clāmō
             forms: [clāmāre, clāmāvī, clāmātum]
             source: rufen, schreien
+          - target: legō
+            forms: [legere, lēgī, lēctum]
+            source: lesen
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: der Brief
           - target: spectō
             forms: [spectāre, spectāvī, spectātum]
-            source: zuschauen, betrachten
+            source: anschauen, zuschauen
           - target: dormiō
-            forms: [dormīre, dormīvī, dormītum]
+            forms: [dormīre, dormīvī]
             source: schlafen
           - target: moneō
             forms: [monēre, monuī, monitum]
-            source: ermahnen
+            source: mahnen, ermahnen
           - target: līberō
             forms: [līberāre, līberāvī, līberātum]
             source: befreien
@@ -186,7 +205,7 @@ blocks:
         options:
           - text: Custōs cum servō līberātō venit.
             correct: false
-            info: "Nach der Präposition cum gehört servō līberātō zum Hauptsatz. Ist es dann losgelöst?"
+            info: "Nach cum gehört servō līberātō zum Hauptsatz. Ist es dann losgelöst?"
           - text: Servō līberātō dominus laetus est.
             correct: true
             info: "Nomen und Partizip im Ablativ, ohne Präposition: losgelöst."
@@ -205,13 +224,13 @@ blocks:
           auswahl: [subjekt, praedikat, akkobjekt, adverbiale, ablativsubjekt, partizip]
           saetze:
             - gruppen:
-                - { text: Puerō, rolle: ablativsubjekt }
-                - { text: monitō, rolle: partizip }
+                - { text: Puellā, rolle: ablativsubjekt }
+                - { text: monitā, rolle: partizip }
                 - { text: custōs, rolle: subjekt }
                 - { text: elephantum, rolle: akkobjekt }
                 - { text: vocat, rolle: praedikat }
               zeit: vorzeitig
-              deutsch: Nachdem der Junge ermahnt worden ist, ruft der Wächter den Elefanten.
+              deutsch: Nachdem das Mädchen ermahnt worden ist, ruft der Wächter den Elefanten.
             - gruppen:
                 - { text: Clāmante, rolle: partizip }
                 - { text: puellā, rolle: ablativsubjekt }
@@ -222,12 +241,12 @@ blocks:
               deutsch: Während das Mädchen schreit, läuft der Wächter zum Stall.
             - gruppen:
                 - { text: Dominus, rolle: subjekt }
-                - { text: servō, rolle: ablativsubjekt }
-                - { text: līberātō, rolle: partizip }
+                - { text: epistulā, rolle: ablativsubjekt }
+                - { text: lēctā, rolle: partizip }
                 - { text: amīcōs, rolle: akkobjekt }
                 - { text: vocat, rolle: praedikat }
               zeit: vorzeitig
-              deutsch: Nachdem der Sklave befreit worden ist, ruft der Herr die Freunde.
+              deutsch: Nachdem der Brief gelesen worden ist, ruft der Herr die Freunde.
             - gruppen:
                 - { text: Puerīs, rolle: ablativsubjekt }
                 - { text: spectantibus, rolle: partizip }
@@ -237,7 +256,7 @@ blocks:
                 - { text: lavat, rolle: praedikat }
               zeit: gleichzeitig
               deutsch: Während die Jungen zuschauen, wäscht der Wächter den Elefanten mit Wasser.
-          aufgabe: "Gib jedem Wort seine Rolle und bestimme das Zeitverhältnis. Im Baustein ist das Partizip der Kern (Rolle „Partizip“), sein Nomen hat die Rolle „Nomen im Ablativ“."
+          aufgabe: "Gib jedem Wort seine Rolle und bestimme das Zeitverhältnis. Im Baustein ist das Partizip der Kern, sein Nomen ist das „Nomen im Ablativ“."
           gruppe: Rolle von {w}
           zeitFrage: "Zeitverhältnis des Bausteins:"
           gleichzeitig: gleichzeitig
@@ -246,12 +265,12 @@ blocks:
             - {
                 soll: ablativsubjekt,
                 ist: adverbiale,
-                text: "Zu {w} passt ein Partizip im Ablativ. Welche Rolle hat das Nomen dann?",
+                text: "Zu {w} passt ein Partizip im Ablativ. Welche Rolle hat {w} dann?",
               }
             - {
                 soll: adverbiale,
                 ist: ablativsubjekt,
-                text: "{w} steht im Ablativ, aber kein Partizip passt dazu. Auf welche Frage antwortet {w} allein?",
+                text: "{w} gehört nicht zum Baustein. Auf welche Frage antwortet {w}?",
               }
             - {
                 soll: ablativsubjekt,
@@ -276,7 +295,7 @@ blocks:
             infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
             zeit: "Die Rollen stimmen. Steht im Baustein ein Partizip Perfekt Passiv (PPP) oder ein Partizip Präsens Aktiv (PPA)?"
-            sonst: "Welchen Kasus hat {w}, und hat es eine Personalendung?"
+            sonst: "Nominativ = Subjekt, Personalendung = Kern, Nomen und Partizip im Ablativ = Baustein. Was passt zu {w}?"
         examples:
           accepted:
             - {
@@ -348,60 +367,449 @@ blocks:
         form: { punctuation: ok, case: hint, accents: ok }
         items:
           - target: Servō līberātō dominus amīcōs vocāvit.
-            source: "(Nachdem|Als|Weil|Da) (der|ein) (Sklave|Diener) befreit worden war, rief der Herr (die|seine) Freunde."
+            source: "Nachdem der Sklave befreit worden war, rief der Herr die Freunde."
             accepted:
+              - "Nachdem der Sklave befreit worden war, rief der Herr seine Freunde."
+              - "Nachdem der Sklave freigelassen worden war, rief der Herr die Freunde."
+              - "Nachdem der Sklave freigelassen worden war, rief der Herr seine Freunde."
+              - "Nachdem der Diener befreit worden war, rief der Herr die Freunde."
+              - "Nachdem der Diener befreit worden war, rief der Herr seine Freunde."
+              - "Nachdem der Diener freigelassen worden war, rief der Herr die Freunde."
+              - "Nachdem der Diener freigelassen worden war, rief der Herr seine Freunde."
+              - "Als der Sklave befreit worden war, rief der Herr die Freunde."
+              - "Als der Sklave befreit worden war, rief der Herr seine Freunde."
+              - "Als der Sklave freigelassen worden war, rief der Herr die Freunde."
+              - "Als der Sklave freigelassen worden war, rief der Herr seine Freunde."
+              - "Als der Diener befreit worden war, rief der Herr die Freunde."
+              - "Als der Diener befreit worden war, rief der Herr seine Freunde."
+              - "Als der Diener freigelassen worden war, rief der Herr die Freunde."
+              - "Als der Diener freigelassen worden war, rief der Herr seine Freunde."
+              - "Weil der Sklave befreit worden war, rief der Herr die Freunde."
+              - "Weil der Sklave befreit worden war, rief der Herr seine Freunde."
+              - "Weil der Sklave freigelassen worden war, rief der Herr die Freunde."
+              - "Weil der Sklave freigelassen worden war, rief der Herr seine Freunde."
+              - "Weil der Diener befreit worden war, rief der Herr die Freunde."
+              - "Weil der Diener befreit worden war, rief der Herr seine Freunde."
+              - "Weil der Diener freigelassen worden war, rief der Herr die Freunde."
+              - "Weil der Diener freigelassen worden war, rief der Herr seine Freunde."
+              - "Da der Sklave befreit worden war, rief der Herr die Freunde."
+              - "Da der Sklave befreit worden war, rief der Herr seine Freunde."
+              - "Da der Sklave freigelassen worden war, rief der Herr die Freunde."
+              - "Da der Sklave freigelassen worden war, rief der Herr seine Freunde."
+              - "Da der Diener befreit worden war, rief der Herr die Freunde."
+              - "Da der Diener befreit worden war, rief der Herr seine Freunde."
+              - "Da der Diener freigelassen worden war, rief der Herr die Freunde."
+              - "Da der Diener freigelassen worden war, rief der Herr seine Freunde."
               - "Der Herr rief die Freunde, nachdem der Sklave befreit worden war."
-              - "Der Herr rief seine Freunde, nachdem der Sklave befreit worden war."
+              - "Der Herr rief die Freunde, nachdem der Sklave freigelassen worden war."
               - "Der Herr rief die Freunde, nachdem der Diener befreit worden war."
+              - "Der Herr rief die Freunde, nachdem der Diener freigelassen worden war."
+              - "Der Herr rief die Freunde, als der Sklave befreit worden war."
+              - "Der Herr rief die Freunde, als der Sklave freigelassen worden war."
+              - "Der Herr rief die Freunde, als der Diener befreit worden war."
+              - "Der Herr rief die Freunde, als der Diener freigelassen worden war."
               - "Der Herr rief die Freunde, weil der Sklave befreit worden war."
-              - "Nachdem der Sklave befreit worden war, hat der Herr die Freunde gerufen."
-              - "Nachdem der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Der Herr rief die Freunde, weil der Sklave freigelassen worden war."
+              - "Der Herr rief die Freunde, weil der Diener befreit worden war."
+              - "Der Herr rief die Freunde, weil der Diener freigelassen worden war."
+              - "Der Herr rief die Freunde, da der Sklave befreit worden war."
+              - "Der Herr rief die Freunde, da der Sklave freigelassen worden war."
+              - "Der Herr rief die Freunde, da der Diener befreit worden war."
+              - "Der Herr rief die Freunde, da der Diener freigelassen worden war."
+              - "Der Herr rief seine Freunde, nachdem der Sklave befreit worden war."
+              - "Der Herr rief seine Freunde, nachdem der Sklave freigelassen worden war."
+              - "Der Herr rief seine Freunde, nachdem der Diener befreit worden war."
+              - "Der Herr rief seine Freunde, nachdem der Diener freigelassen worden war."
+              - "Der Herr rief seine Freunde, als der Sklave befreit worden war."
+              - "Der Herr rief seine Freunde, als der Sklave freigelassen worden war."
+              - "Der Herr rief seine Freunde, als der Diener befreit worden war."
+              - "Der Herr rief seine Freunde, als der Diener freigelassen worden war."
+              - "Der Herr rief seine Freunde, weil der Sklave befreit worden war."
+              - "Der Herr rief seine Freunde, weil der Sklave freigelassen worden war."
+              - "Der Herr rief seine Freunde, weil der Diener befreit worden war."
+              - "Der Herr rief seine Freunde, weil der Diener freigelassen worden war."
+              - "Der Herr rief seine Freunde, da der Sklave befreit worden war."
+              - "Der Herr rief seine Freunde, da der Sklave freigelassen worden war."
+              - "Der Herr rief seine Freunde, da der Diener befreit worden war."
+              - "Der Herr rief seine Freunde, da der Diener freigelassen worden war."
               - "Nach der Befreiung des Sklaven rief der Herr die Freunde."
               - "Nach der Befreiung des Sklaven rief der Herr seine Freunde."
               - "Nach der Befreiung des Dieners rief der Herr die Freunde."
-              - "Wegen der Befreiung des Sklaven rief der Herr die Freunde."
-              - "Der Sklave war befreit worden, und der Herr rief die Freunde."
+              - "Nach der Befreiung des Dieners rief der Herr seine Freunde."
+              - "Nach der Freilassung des Sklaven rief der Herr die Freunde."
+              - "Nach der Freilassung des Sklaven rief der Herr seine Freunde."
+              - "Nach der Freilassung des Dieners rief der Herr die Freunde."
+              - "Nach der Freilassung des Dieners rief der Herr seine Freunde."
+              - "Nachdem der Herr den Sklaven befreit hatte, rief er die Freunde."
+              - "Nachdem der Herr den Sklaven befreit hatte, rief er seine Freunde."
+              - "Nachdem der Herr den Sklaven freigelassen hatte, rief er die Freunde."
+              - "Nachdem der Herr den Sklaven freigelassen hatte, rief er seine Freunde."
+              - "Nachdem der Herr den Diener befreit hatte, rief er die Freunde."
+              - "Nachdem der Herr den Diener befreit hatte, rief er seine Freunde."
+              - "Nachdem der Herr den Diener freigelassen hatte, rief er die Freunde."
+              - "Nachdem der Herr den Diener freigelassen hatte, rief er seine Freunde."
+              - "Als der Herr den Sklaven befreit hatte, rief er die Freunde."
+              - "Als der Herr den Sklaven befreit hatte, rief er seine Freunde."
+              - "Als der Herr den Sklaven freigelassen hatte, rief er die Freunde."
+              - "Als der Herr den Sklaven freigelassen hatte, rief er seine Freunde."
+              - "Als der Herr den Diener befreit hatte, rief er die Freunde."
+              - "Als der Herr den Diener befreit hatte, rief er seine Freunde."
+              - "Als der Herr den Diener freigelassen hatte, rief er die Freunde."
+              - "Als der Herr den Diener freigelassen hatte, rief er seine Freunde."
+              - "Nachdem der Sklave befreit worden war, hat der Herr die Freunde gerufen."
+              - "Nachdem der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Nachdem der Sklave freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Nachdem der Sklave freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Nachdem der Diener befreit worden war, hat der Herr die Freunde gerufen."
+              - "Nachdem der Diener befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Nachdem der Diener freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Nachdem der Diener freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Als der Sklave befreit worden war, hat der Herr die Freunde gerufen."
+              - "Als der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Als der Sklave freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Als der Sklave freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Als der Diener befreit worden war, hat der Herr die Freunde gerufen."
+              - "Als der Diener befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Als der Diener freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Als der Diener freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Weil der Sklave befreit worden war, hat der Herr die Freunde gerufen."
+              - "Weil der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Weil der Sklave freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Weil der Sklave freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Weil der Diener befreit worden war, hat der Herr die Freunde gerufen."
+              - "Weil der Diener befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Weil der Diener freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Weil der Diener freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Da der Sklave befreit worden war, hat der Herr die Freunde gerufen."
+              - "Da der Sklave befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Da der Sklave freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Da der Sklave freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Da der Diener befreit worden war, hat der Herr die Freunde gerufen."
+              - "Da der Diener befreit worden war, hat der Herr seine Freunde gerufen."
+              - "Da der Diener freigelassen worden war, hat der Herr die Freunde gerufen."
+              - "Da der Diener freigelassen worden war, hat der Herr seine Freunde gerufen."
+              - "Der Herr hat die Freunde gerufen, nachdem der Sklave befreit worden war."
+              - "Der Herr hat die Freunde gerufen, nachdem der Sklave freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, nachdem der Diener befreit worden war."
+              - "Der Herr hat die Freunde gerufen, nachdem der Diener freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, als der Sklave befreit worden war."
+              - "Der Herr hat die Freunde gerufen, als der Sklave freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, als der Diener befreit worden war."
+              - "Der Herr hat die Freunde gerufen, als der Diener freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, weil der Sklave befreit worden war."
+              - "Der Herr hat die Freunde gerufen, weil der Sklave freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, weil der Diener befreit worden war."
+              - "Der Herr hat die Freunde gerufen, weil der Diener freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, da der Sklave befreit worden war."
+              - "Der Herr hat die Freunde gerufen, da der Sklave freigelassen worden war."
+              - "Der Herr hat die Freunde gerufen, da der Diener befreit worden war."
+              - "Der Herr hat die Freunde gerufen, da der Diener freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, nachdem der Sklave befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, nachdem der Sklave freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, nachdem der Diener befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, nachdem der Diener freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, als der Sklave befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, als der Sklave freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, als der Diener befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, als der Diener freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, weil der Sklave befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, weil der Sklave freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, weil der Diener befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, weil der Diener freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, da der Sklave befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, da der Sklave freigelassen worden war."
+              - "Der Herr hat seine Freunde gerufen, da der Diener befreit worden war."
+              - "Der Herr hat seine Freunde gerufen, da der Diener freigelassen worden war."
+              - "Nach der Befreiung des Sklaven hat der Herr die Freunde gerufen."
+              - "Nach der Befreiung des Sklaven hat der Herr seine Freunde gerufen."
+              - "Nach der Befreiung des Dieners hat der Herr die Freunde gerufen."
+              - "Nach der Befreiung des Dieners hat der Herr seine Freunde gerufen."
+              - "Nach der Freilassung des Sklaven hat der Herr die Freunde gerufen."
+              - "Nach der Freilassung des Sklaven hat der Herr seine Freunde gerufen."
+              - "Nach der Freilassung des Dieners hat der Herr die Freunde gerufen."
+              - "Nach der Freilassung des Dieners hat der Herr seine Freunde gerufen."
+              - "Nachdem der Herr den Sklaven befreit hatte, hat er die Freunde gerufen."
+              - "Nachdem der Herr den Sklaven befreit hatte, hat er seine Freunde gerufen."
+              - "Nachdem der Herr den Sklaven freigelassen hatte, hat er die Freunde gerufen."
+              - "Nachdem der Herr den Sklaven freigelassen hatte, hat er seine Freunde gerufen."
+              - "Nachdem der Herr den Diener befreit hatte, hat er die Freunde gerufen."
+              - "Nachdem der Herr den Diener befreit hatte, hat er seine Freunde gerufen."
+              - "Nachdem der Herr den Diener freigelassen hatte, hat er die Freunde gerufen."
+              - "Nachdem der Herr den Diener freigelassen hatte, hat er seine Freunde gerufen."
+              - "Als der Herr den Sklaven befreit hatte, hat er die Freunde gerufen."
+              - "Als der Herr den Sklaven befreit hatte, hat er seine Freunde gerufen."
+              - "Als der Herr den Sklaven freigelassen hatte, hat er die Freunde gerufen."
+              - "Als der Herr den Sklaven freigelassen hatte, hat er seine Freunde gerufen."
+              - "Als der Herr den Diener befreit hatte, hat er die Freunde gerufen."
+              - "Als der Herr den Diener befreit hatte, hat er seine Freunde gerufen."
+              - "Als der Herr den Diener freigelassen hatte, hat er die Freunde gerufen."
+              - "Als der Herr den Diener freigelassen hatte, hat er seine Freunde gerufen."
+              - "Als der Sklave befreit wurde, rief der Herr die Freunde."
+              - "Als der Sklave befreit wurde, rief der Herr seine Freunde."
+              - "Als der Sklave freigelassen wurde, rief der Herr die Freunde."
+              - "Als der Sklave freigelassen wurde, rief der Herr seine Freunde."
+              - "Als der Diener befreit wurde, rief der Herr die Freunde."
+              - "Als der Diener befreit wurde, rief der Herr seine Freunde."
+              - "Als der Diener freigelassen wurde, rief der Herr die Freunde."
+              - "Als der Diener freigelassen wurde, rief der Herr seine Freunde."
+              - "Weil der Sklave befreit wurde, rief der Herr die Freunde."
+              - "Weil der Sklave befreit wurde, rief der Herr seine Freunde."
+              - "Weil der Sklave freigelassen wurde, rief der Herr die Freunde."
+              - "Weil der Sklave freigelassen wurde, rief der Herr seine Freunde."
+              - "Weil der Diener befreit wurde, rief der Herr die Freunde."
+              - "Weil der Diener befreit wurde, rief der Herr seine Freunde."
+              - "Weil der Diener freigelassen wurde, rief der Herr die Freunde."
+              - "Weil der Diener freigelassen wurde, rief der Herr seine Freunde."
+              - "Da der Sklave befreit wurde, rief der Herr die Freunde."
+              - "Da der Sklave befreit wurde, rief der Herr seine Freunde."
+              - "Da der Sklave freigelassen wurde, rief der Herr die Freunde."
+              - "Da der Sklave freigelassen wurde, rief der Herr seine Freunde."
+              - "Da der Diener befreit wurde, rief der Herr die Freunde."
+              - "Da der Diener befreit wurde, rief der Herr seine Freunde."
+              - "Da der Diener freigelassen wurde, rief der Herr die Freunde."
+              - "Da der Diener freigelassen wurde, rief der Herr seine Freunde."
               - "Der Sklave war befreit worden, und dann rief der Herr die Freunde."
+              - "Der Sklave war befreit worden, und dann rief der Herr seine Freunde."
               - "Der Sklave war befreit worden, und deshalb rief der Herr die Freunde."
+              - "Der Sklave war befreit worden, und deshalb rief der Herr seine Freunde."
+              - "Der Sklave war freigelassen worden, und dann rief der Herr die Freunde."
+              - "Der Sklave war freigelassen worden, und dann rief der Herr seine Freunde."
+              - "Der Sklave war freigelassen worden, und deshalb rief der Herr die Freunde."
+              - "Der Sklave war freigelassen worden, und deshalb rief der Herr seine Freunde."
+              - "Der Diener war befreit worden, und dann rief der Herr die Freunde."
+              - "Der Diener war befreit worden, und dann rief der Herr seine Freunde."
+              - "Der Diener war befreit worden, und deshalb rief der Herr die Freunde."
+              - "Der Diener war befreit worden, und deshalb rief der Herr seine Freunde."
+              - "Der Diener war freigelassen worden, und dann rief der Herr die Freunde."
+              - "Der Diener war freigelassen worden, und dann rief der Herr seine Freunde."
+              - "Der Diener war freigelassen worden, und deshalb rief der Herr die Freunde."
+              - "Der Diener war freigelassen worden, und deshalb rief der Herr seine Freunde."
+              - "Der Sklave war befreit worden, und der Herr rief die Freunde."
+              - "Der Sklave war befreit worden, und der Herr rief seine Freunde."
+              - "Der Sklave war freigelassen worden, und der Herr rief die Freunde."
+              - "Der Sklave war freigelassen worden, und der Herr rief seine Freunde."
+              - "Der Diener war befreit worden, und der Herr rief die Freunde."
+              - "Der Diener war befreit worden, und der Herr rief seine Freunde."
+              - "Der Diener war freigelassen worden, und der Herr rief die Freunde."
+              - "Der Diener war freigelassen worden, und der Herr rief seine Freunde."
             examples:
               accepted:
                 [
                   "Als der Diener befreit worden war, rief der Herr seine Freunde.",
                   "nach der Befreiung des Sklaven rief der Herr die Freunde",
-                  "Der Sklave war befreit worden und der Herr rief die Freunde.",
+                  "Der Sklave war befreit worden, und der Herr rief die Freunde.",
                 ]
             mistakes:
               - answer: "Nachdem der Sklave befreit hatte, rief der Herr die Freunde."
                 message: "Das Partizip Perfekt Passiv (PPP) ist passiv. Wie heißt das mit „worden“?"
+              - answer: "Nachdem der (Sklave|Diener) (befreit|freigelassen) wurde, rief der Herr (die|seine) Freunde."
+                message: "Der Kern vocāvit ist Vergangenheit: Was davor geschah, steht im Plusquamperfekt. Wie heißt das?"
               - answer: "Nachdem der Sklave befreit worden ist, rief der Herr die Freunde."
                 message: "Im Alltag hört man das oft. Der Kern vocāvit ist Vergangenheit: Wie heißt „vorher“ dann?"
               - answer: "Während der Sklave befreit wurde, rief der Herr die Freunde."
                 message: "Das Partizip Perfekt Passiv (PPP) ist vorzeitig. Welche Subjunktion zeigt „vorher“?"
               - answer: "Der Herr rief die befreiten Freunde."
                 message: "līberātō passt zu servō, nicht zu amīcōs. Wer ist befreit worden?"
-              - answer: "Nachdem der Herr den Sklaven befreit hatte, rief er die Freunde."
-                message: "Der Satz sagt nicht, wer ihn befreit hat. Was ist mit dem Sklaven geschehen?"
           - target: Puerīs clāmantibus elephantus ad stabulum currit.
-            source: "(Während|Weil|Da) die (Jungen|Knaben) (schreien|rufen), (läuft|rennt) der Elefant zum Stall."
+            source: "Während die Jungen schreien, läuft der Elefant zum Stall."
             accepted:
+              - "Während die Jungen schreien, läuft der Elefant in den Stall."
+              - "Während die Jungen schreien, rennt der Elefant zum Stall."
+              - "Während die Jungen schreien, rennt der Elefant in den Stall."
+              - "Während die Jungen rufen, läuft der Elefant zum Stall."
+              - "Während die Jungen rufen, läuft der Elefant in den Stall."
+              - "Während die Jungen rufen, rennt der Elefant zum Stall."
+              - "Während die Jungen rufen, rennt der Elefant in den Stall."
+              - "Während die Knaben schreien, läuft der Elefant zum Stall."
+              - "Während die Knaben schreien, läuft der Elefant in den Stall."
+              - "Während die Knaben schreien, rennt der Elefant zum Stall."
+              - "Während die Knaben schreien, rennt der Elefant in den Stall."
+              - "Während die Knaben rufen, läuft der Elefant zum Stall."
+              - "Während die Knaben rufen, läuft der Elefant in den Stall."
+              - "Während die Knaben rufen, rennt der Elefant zum Stall."
+              - "Während die Knaben rufen, rennt der Elefant in den Stall."
+              - "Weil die Jungen schreien, läuft der Elefant zum Stall."
+              - "Weil die Jungen schreien, läuft der Elefant in den Stall."
+              - "Weil die Jungen schreien, rennt der Elefant zum Stall."
+              - "Weil die Jungen schreien, rennt der Elefant in den Stall."
+              - "Weil die Jungen rufen, läuft der Elefant zum Stall."
+              - "Weil die Jungen rufen, läuft der Elefant in den Stall."
+              - "Weil die Jungen rufen, rennt der Elefant zum Stall."
+              - "Weil die Jungen rufen, rennt der Elefant in den Stall."
+              - "Weil die Knaben schreien, läuft der Elefant zum Stall."
+              - "Weil die Knaben schreien, läuft der Elefant in den Stall."
+              - "Weil die Knaben schreien, rennt der Elefant zum Stall."
+              - "Weil die Knaben schreien, rennt der Elefant in den Stall."
+              - "Weil die Knaben rufen, läuft der Elefant zum Stall."
+              - "Weil die Knaben rufen, läuft der Elefant in den Stall."
+              - "Weil die Knaben rufen, rennt der Elefant zum Stall."
+              - "Weil die Knaben rufen, rennt der Elefant in den Stall."
+              - "Da die Jungen schreien, läuft der Elefant zum Stall."
+              - "Da die Jungen schreien, läuft der Elefant in den Stall."
+              - "Da die Jungen schreien, rennt der Elefant zum Stall."
+              - "Da die Jungen schreien, rennt der Elefant in den Stall."
+              - "Da die Jungen rufen, läuft der Elefant zum Stall."
+              - "Da die Jungen rufen, läuft der Elefant in den Stall."
+              - "Da die Jungen rufen, rennt der Elefant zum Stall."
+              - "Da die Jungen rufen, rennt der Elefant in den Stall."
+              - "Da die Knaben schreien, läuft der Elefant zum Stall."
+              - "Da die Knaben schreien, läuft der Elefant in den Stall."
+              - "Da die Knaben schreien, rennt der Elefant zum Stall."
+              - "Da die Knaben schreien, rennt der Elefant in den Stall."
+              - "Da die Knaben rufen, läuft der Elefant zum Stall."
+              - "Da die Knaben rufen, läuft der Elefant in den Stall."
+              - "Da die Knaben rufen, rennt der Elefant zum Stall."
+              - "Da die Knaben rufen, rennt der Elefant in den Stall."
+              - "Als die Jungen schreien, läuft der Elefant zum Stall."
+              - "Als die Jungen schreien, läuft der Elefant in den Stall."
+              - "Als die Jungen schreien, rennt der Elefant zum Stall."
+              - "Als die Jungen schreien, rennt der Elefant in den Stall."
+              - "Als die Jungen rufen, läuft der Elefant zum Stall."
+              - "Als die Jungen rufen, läuft der Elefant in den Stall."
+              - "Als die Jungen rufen, rennt der Elefant zum Stall."
+              - "Als die Jungen rufen, rennt der Elefant in den Stall."
+              - "Als die Knaben schreien, läuft der Elefant zum Stall."
+              - "Als die Knaben schreien, läuft der Elefant in den Stall."
+              - "Als die Knaben schreien, rennt der Elefant zum Stall."
+              - "Als die Knaben schreien, rennt der Elefant in den Stall."
+              - "Als die Knaben rufen, läuft der Elefant zum Stall."
+              - "Als die Knaben rufen, läuft der Elefant in den Stall."
+              - "Als die Knaben rufen, rennt der Elefant zum Stall."
+              - "Als die Knaben rufen, rennt der Elefant in den Stall."
               - "Der Elefant läuft zum Stall, während die Jungen schreien."
-              - "Der Elefant läuft zum Stall, weil die Jungen schreien."
-              - "Der Elefant rennt zum Stall, während die Jungen schreien."
               - "Der Elefant läuft zum Stall, während die Jungen rufen."
+              - "Der Elefant läuft zum Stall, während die Knaben schreien."
+              - "Der Elefant läuft zum Stall, während die Knaben rufen."
+              - "Der Elefant läuft zum Stall, weil die Jungen schreien."
+              - "Der Elefant läuft zum Stall, weil die Jungen rufen."
+              - "Der Elefant läuft zum Stall, weil die Knaben schreien."
+              - "Der Elefant läuft zum Stall, weil die Knaben rufen."
+              - "Der Elefant läuft zum Stall, da die Jungen schreien."
+              - "Der Elefant läuft zum Stall, da die Jungen rufen."
+              - "Der Elefant läuft zum Stall, da die Knaben schreien."
+              - "Der Elefant läuft zum Stall, da die Knaben rufen."
+              - "Der Elefant läuft zum Stall, als die Jungen schreien."
+              - "Der Elefant läuft zum Stall, als die Jungen rufen."
+              - "Der Elefant läuft zum Stall, als die Knaben schreien."
+              - "Der Elefant läuft zum Stall, als die Knaben rufen."
+              - "Der Elefant läuft in den Stall, während die Jungen schreien."
+              - "Der Elefant läuft in den Stall, während die Jungen rufen."
+              - "Der Elefant läuft in den Stall, während die Knaben schreien."
+              - "Der Elefant läuft in den Stall, während die Knaben rufen."
+              - "Der Elefant läuft in den Stall, weil die Jungen schreien."
+              - "Der Elefant läuft in den Stall, weil die Jungen rufen."
+              - "Der Elefant läuft in den Stall, weil die Knaben schreien."
+              - "Der Elefant läuft in den Stall, weil die Knaben rufen."
+              - "Der Elefant läuft in den Stall, da die Jungen schreien."
+              - "Der Elefant läuft in den Stall, da die Jungen rufen."
+              - "Der Elefant läuft in den Stall, da die Knaben schreien."
+              - "Der Elefant läuft in den Stall, da die Knaben rufen."
+              - "Der Elefant läuft in den Stall, als die Jungen schreien."
+              - "Der Elefant läuft in den Stall, als die Jungen rufen."
+              - "Der Elefant läuft in den Stall, als die Knaben schreien."
+              - "Der Elefant läuft in den Stall, als die Knaben rufen."
+              - "Der Elefant rennt zum Stall, während die Jungen schreien."
+              - "Der Elefant rennt zum Stall, während die Jungen rufen."
+              - "Der Elefant rennt zum Stall, während die Knaben schreien."
+              - "Der Elefant rennt zum Stall, während die Knaben rufen."
+              - "Der Elefant rennt zum Stall, weil die Jungen schreien."
+              - "Der Elefant rennt zum Stall, weil die Jungen rufen."
+              - "Der Elefant rennt zum Stall, weil die Knaben schreien."
+              - "Der Elefant rennt zum Stall, weil die Knaben rufen."
+              - "Der Elefant rennt zum Stall, da die Jungen schreien."
+              - "Der Elefant rennt zum Stall, da die Jungen rufen."
+              - "Der Elefant rennt zum Stall, da die Knaben schreien."
+              - "Der Elefant rennt zum Stall, da die Knaben rufen."
+              - "Der Elefant rennt zum Stall, als die Jungen schreien."
+              - "Der Elefant rennt zum Stall, als die Jungen rufen."
+              - "Der Elefant rennt zum Stall, als die Knaben schreien."
+              - "Der Elefant rennt zum Stall, als die Knaben rufen."
+              - "Der Elefant rennt in den Stall, während die Jungen schreien."
+              - "Der Elefant rennt in den Stall, während die Jungen rufen."
+              - "Der Elefant rennt in den Stall, während die Knaben schreien."
+              - "Der Elefant rennt in den Stall, während die Knaben rufen."
+              - "Der Elefant rennt in den Stall, weil die Jungen schreien."
+              - "Der Elefant rennt in den Stall, weil die Jungen rufen."
+              - "Der Elefant rennt in den Stall, weil die Knaben schreien."
+              - "Der Elefant rennt in den Stall, weil die Knaben rufen."
+              - "Der Elefant rennt in den Stall, da die Jungen schreien."
+              - "Der Elefant rennt in den Stall, da die Jungen rufen."
+              - "Der Elefant rennt in den Stall, da die Knaben schreien."
+              - "Der Elefant rennt in den Stall, da die Knaben rufen."
+              - "Der Elefant rennt in den Stall, als die Jungen schreien."
+              - "Der Elefant rennt in den Stall, als die Jungen rufen."
+              - "Der Elefant rennt in den Stall, als die Knaben schreien."
+              - "Der Elefant rennt in den Stall, als die Knaben rufen."
               - "Beim Geschrei der Jungen läuft der Elefant zum Stall."
-              - "Bei dem Geschrei der Jungen läuft der Elefant zum Stall."
-              - "Wegen des Geschreis der Jungen läuft der Elefant zum Stall."
-              - "Wegen des Geschreis der Jungen rennt der Elefant zum Stall."
+              - "Beim Geschrei der Jungen läuft der Elefant in den Stall."
               - "Beim Geschrei der Jungen rennt der Elefant zum Stall."
-              - "Die Jungen schreien, und der Elefant läuft zum Stall."
+              - "Beim Geschrei der Jungen rennt der Elefant in den Stall."
+              - "Beim Geschrei der Knaben läuft der Elefant zum Stall."
+              - "Beim Geschrei der Knaben läuft der Elefant in den Stall."
+              - "Beim Geschrei der Knaben rennt der Elefant zum Stall."
+              - "Beim Geschrei der Knaben rennt der Elefant in den Stall."
+              - "Wegen des Geschreis der Jungen läuft der Elefant zum Stall."
+              - "Wegen des Geschreis der Jungen läuft der Elefant in den Stall."
+              - "Wegen des Geschreis der Jungen rennt der Elefant zum Stall."
+              - "Wegen des Geschreis der Jungen rennt der Elefant in den Stall."
+              - "Wegen des Geschreis der Knaben läuft der Elefant zum Stall."
+              - "Wegen des Geschreis der Knaben läuft der Elefant in den Stall."
+              - "Wegen des Geschreis der Knaben rennt der Elefant zum Stall."
+              - "Wegen des Geschreis der Knaben rennt der Elefant in den Stall."
               - "Die Jungen schreien, und deshalb läuft der Elefant zum Stall."
+              - "Die Jungen schreien, und deshalb läuft der Elefant in den Stall."
+              - "Die Jungen schreien, und deshalb rennt der Elefant zum Stall."
+              - "Die Jungen schreien, und deshalb rennt der Elefant in den Stall."
+              - "Die Jungen schreien, und da läuft der Elefant zum Stall."
+              - "Die Jungen schreien, und da läuft der Elefant in den Stall."
+              - "Die Jungen schreien, und da rennt der Elefant zum Stall."
+              - "Die Jungen schreien, und da rennt der Elefant in den Stall."
+              - "Die Jungen rufen, und deshalb läuft der Elefant zum Stall."
+              - "Die Jungen rufen, und deshalb läuft der Elefant in den Stall."
+              - "Die Jungen rufen, und deshalb rennt der Elefant zum Stall."
+              - "Die Jungen rufen, und deshalb rennt der Elefant in den Stall."
+              - "Die Jungen rufen, und da läuft der Elefant zum Stall."
+              - "Die Jungen rufen, und da läuft der Elefant in den Stall."
+              - "Die Jungen rufen, und da rennt der Elefant zum Stall."
+              - "Die Jungen rufen, und da rennt der Elefant in den Stall."
+              - "Die Knaben schreien, und deshalb läuft der Elefant zum Stall."
+              - "Die Knaben schreien, und deshalb läuft der Elefant in den Stall."
+              - "Die Knaben schreien, und deshalb rennt der Elefant zum Stall."
+              - "Die Knaben schreien, und deshalb rennt der Elefant in den Stall."
+              - "Die Knaben schreien, und da läuft der Elefant zum Stall."
+              - "Die Knaben schreien, und da läuft der Elefant in den Stall."
+              - "Die Knaben schreien, und da rennt der Elefant zum Stall."
+              - "Die Knaben schreien, und da rennt der Elefant in den Stall."
+              - "Die Knaben rufen, und deshalb läuft der Elefant zum Stall."
+              - "Die Knaben rufen, und deshalb läuft der Elefant in den Stall."
+              - "Die Knaben rufen, und deshalb rennt der Elefant zum Stall."
+              - "Die Knaben rufen, und deshalb rennt der Elefant in den Stall."
+              - "Die Knaben rufen, und da läuft der Elefant zum Stall."
+              - "Die Knaben rufen, und da läuft der Elefant in den Stall."
+              - "Die Knaben rufen, und da rennt der Elefant zum Stall."
+              - "Die Knaben rufen, und da rennt der Elefant in den Stall."
+              - "Die Jungen schreien, und der Elefant läuft zum Stall."
+              - "Die Jungen schreien, und der Elefant läuft in den Stall."
               - "Die Jungen schreien, und der Elefant rennt zum Stall."
+              - "Die Jungen schreien, und der Elefant rennt in den Stall."
+              - "Die Jungen rufen, und der Elefant läuft zum Stall."
+              - "Die Jungen rufen, und der Elefant läuft in den Stall."
+              - "Die Jungen rufen, und der Elefant rennt zum Stall."
+              - "Die Jungen rufen, und der Elefant rennt in den Stall."
+              - "Die Knaben schreien, und der Elefant läuft zum Stall."
+              - "Die Knaben schreien, und der Elefant läuft in den Stall."
+              - "Die Knaben schreien, und der Elefant rennt zum Stall."
+              - "Die Knaben schreien, und der Elefant rennt in den Stall."
+              - "Die Knaben rufen, und der Elefant läuft zum Stall."
+              - "Die Knaben rufen, und der Elefant läuft in den Stall."
+              - "Die Knaben rufen, und der Elefant rennt zum Stall."
+              - "Die Knaben rufen, und der Elefant rennt in den Stall."
             examples:
               accepted:
                 [
                   "Weil die Knaben rufen, rennt der Elefant zum Stall.",
                   "wegen des Geschreis der Jungen läuft der Elefant zum Stall",
-                  "Die Jungen schreien und der Elefant läuft zum Stall.",
+                  "Die Jungen schreien, und der Elefant läuft zum Stall.",
                 ]
             mistakes:
               - answer: "Nachdem die Jungen geschrien haben, läuft der Elefant zum Stall."

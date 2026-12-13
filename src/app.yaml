@@ -6,13 +6,15 @@ title: "Satz im Satz: AcI und Partizipien"
 intro: |
   Im Lateinischen passt manchmal ein ganzer Satz in zwei, drei Wörter. Im Satzbild siehst du so einen Satz im Satz
   als einen Baustein mit eigenem Kern, der am Kern des großen Satzes andockt. Später zeigt dir eine Zeitleiste, ob
-  etwas zur selben Zeit oder vorher geschieht. Den Anfang macht der Akkusativ mit Infinitiv (AcI); Partizipien
-  und nd-Formen kommen später dazu.
+  etwas zur selben Zeit oder vorher geschieht. Den Anfang macht der Akkusativ mit Infinitiv (AcI). Danach kommen
+  die Partizipien: als verbundenes Partizip (Participium coniunctum) und im losgelösten Ablativ (Ablativus
+  absolutus).
 
   Die Beispiele spielen in Rom vor fast 2000 Jahren: Flavia (11) und ihr Cousin Aulus (12) hören ein Gerücht. Ein
-  Elefant soll aus einem Gehege für die Spiele entlaufen sein. Flavia, Aulus und ihre Geschichte sind erfunden.
+  Elefant soll aus einem Gehege für die Spiele entlaufen sein. Ein Jahr später schreibt Aulus Flavia Briefe von
+  seiner Arbeit mit einem Elefanten. Flavia, Aulus und ihre Geschichte sind erfunden.
 
-  Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+  Für Latein als zweite Fremdsprache, erstes bis drittes Lernjahr.
 languages: [de]
 chapters: [aci, ppp-pc, ppa, abl-abs]
 tasks: { start: first }

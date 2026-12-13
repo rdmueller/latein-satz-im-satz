@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ein losgelöster Baustein
-description: "Den Ablativus absolutus mit PPP und PPA erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen."
+description: "Den losgelösten Ablativ (Ablativus absolutus) mit PPP und PPA erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen."
 competencies: [ablativus-absolutus]
 blocks:
   - type: section
@@ -20,7 +20,7 @@ blocks:
         options:
           - text: der Wächter
             correct: false
-            info: "custōs steht im Nominativ. Mit welchem Wort stimmt vocātō in KNG überein?"
+            info: "custōs steht im Nominativ. Mit welchem Wort stimmt vocātō in Kasus, Numerus und Genus überein?"
           - text: das Futter
             correct: false
             info: "cibum steht im Akkusativ. Welches Wort steht wie vocātō im Ablativ?"
@@ -36,7 +36,7 @@ blocks:
         text: |
           *elephantō vocātō* ist ein Satz im Satz: Der Elefant ist gerufen worden. Das Partizip ist der **Kern** des
           Bausteins. Sein Bezugswort steht **im Baustein selbst**, als Nomen im Ablativ; im Hauptsatz gibt es dafür
-          kein Wort. Darum heißt er **Ablativus absolutus**, „losgelöster Ablativ“. Er dockt als adverbiale
+          kein Wort. Darum heißt er **losgelöster Ablativ (Ablativus absolutus)**. Er dockt als adverbiale
           Bestimmung an den Kern *parat* an.
       - type: vue-component
         component: SatzBild
@@ -65,14 +65,14 @@ blocks:
             - "Der Satz: Elephantō vocātō custōs cibum parat."
             - "Der Kern ist parat (er bereitet vor)."
             - "Am Kern docken an: custōs (Wer?), cibum (Wen oder was?) und der Baustein im Ablativ (hier: Wann?; je nach Sinn auch Warum? oder Trotz was?)."
-            - "Im Baustein ist vocātō der Kern: ein PPP, also passiv und vorzeitig. Elephantō ist das Nomen im Ablativ, sein Bezugswort im Baustein selbst."
+            - "Im Baustein ist vocātō der Kern: ein Partizip Perfekt Passiv (PPP), also passiv und vorzeitig. Elephantō ist das Nomen im Ablativ, sein Bezugswort im Baustein selbst."
             - "Übersetzung mit „nachdem“: Das Nomen im Ablativ wird das Subjekt des Nebensatzes (der Elefant), das Partizip sein Prädikat (gerufen worden ist)."
           texte:
             weiter: Nächster Schritt ▶
             vorn: Von vorn
             schritt: Schritt {n} von {m}
             kern: Kern
-            aci: "Ablativus absolutus – ein Satz im Satz"
+            aci: "losgelöster Ablativ – ein Satz im Satz"
             aciKern: Kern des Bausteins
             deutsch: "Deutsch:"
             faecher: "Übersetzungsfächer – so kannst du auch übersetzen:"
@@ -80,7 +80,7 @@ blocks:
         nojs: |
           Satzbild zu „Elephantō vocātō custōs cibum parat.“ (Nachdem der Elefant gerufen worden ist, bereitet der
           Wächter Futter vor.) Kern ist parat. Am Kern docken an: custōs (Subjekt), cibum (Akkusativobjekt) und der
-          Baustein Elephantō vocātō (adverbiale Bestimmung, hier: Wann?). Im Baustein ist das PPP vocātō der Kern
+          Baustein Elephantō vocātō (adverbiale Bestimmung, hier: Wann?). Im Baustein ist das Partizip Perfekt Passiv (PPP) vocātō der Kern
           (magenta, dick unterstrichen), Elephantō das Nomen im Ablativ (blau): das Bezugswort steht im Baustein selbst.
           Übersetzungsfächer: mit Präposition „Nach dem Rufen des Elefanten …“, beigeordnet „Der Elefant ist gerufen
           worden, und …“; kein Relativsatz, weil im Hauptsatz kein Bezugswort steht.
@@ -105,13 +105,13 @@ blocks:
             nachher: nachher
             nachherLeer: dafür lernst du später eine eigene Form
             heute: heute
-            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im Baustein. PPP vorzeitig, PPA gleichzeitig."
+            legende: "Rote Marke ▮: Zeit des Kerns. Blauer Punkt ●: die Handlung im Baustein. Partizip Perfekt Passiv (PPP) vorzeitig, Partizip Präsens Aktiv (PPA) gleichzeitig."
         nojs: |
           Zeitleiste mit zwei Zeilen. Oben: „Elephantō vocātō custōs cibum parat.“ Das Gerufen-Werden (PPP vocātō)
           liegt vor dem Kern parat: vorzeitig, „nachdem der Elefant gerufen worden ist“. Unten: „Elephantō dormiente
           …“: Das Schlafen (PPA dormiente) geschieht zur selben Zeit: gleichzeitig, „während der Elefant schläft“.
       - type: table
-        caption: Der Übersetzungsfächer beim Ablativus absolutus
+        caption: Der Übersetzungsfächer beim losgelösten Ablativ
         header: [Weg, Beispiel]
         rows:
           - ["Nebensatz: nachdem, als, während, weil, obwohl", "Nachdem der Elefant gerufen worden ist, …"]
@@ -123,17 +123,17 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Nomen und ein Partizip im Ablativ ohne Präposition, die nach KNG zusammenpassen und deren Nomen im
-              Hauptsatz fehlt: Das ist ein Ablativus absolutus. Das Nomen wird im Deutschen das Subjekt, das Partizip
-              das Prädikat. Ein PPP übersetzt du passiv und vorzeitig („nachdem … worden ist“, nach einem Kern in der
-              Vergangenheit „… worden war“), ein PPA gleichzeitig. Den Sinn (Zeit, Grund, Gegengrund) wählst du nach
+              Ein Nomen und ein Partizip im Ablativ ohne Präposition, die in Kasus, Numerus und Genus (KNG) zusammenpassen und deren Nomen im
+              Hauptsatz fehlt: Das ist ein losgelöster Ablativ (Ablativus absolutus). Das Nomen wird im Deutschen das Subjekt, das Partizip
+              das Prädikat. Ein Partizip Perfekt Passiv (PPP) übersetzt du passiv und vorzeitig („nachdem … worden ist“, nach einem Kern in der
+              Vergangenheit „… worden war“), ein Partizip Präsens Aktiv (PPA) gleichzeitig. Den Sinn (Zeit, Grund, Gegengrund) wählst du nach
               dem Zusammenhang.
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: "Aussprache: c wie k (*clāmante* wie „klamante“), v wie w (*vocātō* wie „wokato“). Das Partizip im Ablativ Singular endet beim PPA auf -e."
+        text: "Aussprache: c wie k (*clāmante* wie „klamante“), v wie w (*vocātō* wie „wokato“). Das Partizip Präsens Aktiv (PPA) endet im losgelösten Ablativ Singular auf -e (*clāmante*). Daneben gibt es -ī, wenn es wie ein Adjektiv gebraucht wird."
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -182,20 +182,20 @@ blocks:
     blocks:
       - type: multiple-choice
         id: aa-erkennen
-        text: In welchen Sätzen steht ein Ablativus absolutus?
+        text: In welchen Sätzen steht ein losgelöster Ablativ (Ablativus absolutus)?
         options:
           - text: Custōs cum servō līberātō venit.
             correct: false
             info: "Nach der Präposition cum gehört servō līberātō zum Hauptsatz. Ist es dann losgelöst?"
           - text: Servō līberātō dominus laetus est.
             correct: true
-            info: "Nomen und PPP im Ablativ, ohne Präposition, losgelöst vom Hauptsatz."
+            info: "Nomen und Partizip im Ablativ, ohne Präposition: losgelöst."
           - text: Custōs elephantum aquā lavat.
             correct: false
             info: "aquā steht allein im Ablativ. Welche Frage beantwortet es?"
           - text: Puellā clāmante custōs venit.
             correct: true
-            info: "Nomen und PPA im Ablativ, ohne Präposition, losgelöst vom Hauptsatz."
+            info: "Nomen und Partizip im Ablativ, ohne Präposition: losgelöst."
         explanation: "Nomen und Partizip im Ablativ ohne Präposition bilden den losgelösten Baustein."
       - type: vue-component
         component: SatzRollen
@@ -275,7 +275,7 @@ blocks:
             akkSubjekt: "{w} steht im Akkusativ, das Subjekt im Nominativ. Welche Rolle hat {w}?"
             infinitivKern: "{w} hat keine Personalendung. Welches Wort ist der Kern?"
             kernInfinitiv: "{w} hat eine Personalendung, also ist es der Kern. Welche Rolle hat es?"
-            zeit: "Die Rollen stimmen. Welches Partizip steht im Baustein, PPP oder PPA?"
+            zeit: "Die Rollen stimmen. Steht im Baustein ein Partizip Perfekt Passiv (PPP) oder ein Partizip Präsens Aktiv (PPA)?"
             sonst: "Welchen Kasus hat {w}, und hat es eine Personalendung?"
         examples:
           accepted:
@@ -325,14 +325,14 @@ blocks:
                 message: "missās ist Akkusativ. Welchen Kasus hat epistulīs?"
       - type: single-choice
         id: aa-sinn
-        text: "Aulus schreibt: Der Elefant tobt, alle laufen weg. Aber: „Elephantō territō custōs nōn fugit.“ Welche Übersetzung passt am besten zum Zusammenhang?"
+        text: "Aulus schreibt: Der Elefant tobt, alle laufen weg. Aber: „Elephantō territō custōs nōn fugit.“ Welche Übersetzung passt zum Zusammenhang?"
         options:
           - text: Weil der Elefant erschreckt worden ist, flieht der Wächter nicht.
             correct: false
             info: "Ein erschreckter Elefant ist eher ein Grund zu fliehen. Was zeigt einen Gegensatz?"
           - text: Während der Elefant erschreckt wird, flieht der Wächter nicht.
             correct: false
-            info: "territō ist ein PPP, also vorzeitig. Passt „während“ dazu?"
+            info: "territō ist ein Partizip Perfekt Passiv (PPP), also vorzeitig. Passt „während“ dazu?"
           - text: Obwohl der Elefant erschreckt worden ist, flieht der Wächter nicht.
             correct: true
             info: "Alle fliehen, der Wächter nicht: ein Gegengrund."
@@ -372,11 +372,11 @@ blocks:
                 ]
             mistakes:
               - answer: "Nachdem der Sklave befreit hatte, rief der Herr die Freunde."
-                message: "Das PPP ist passiv. Wie heißt das mit „worden“?"
+                message: "Das Partizip Perfekt Passiv (PPP) ist passiv. Wie heißt das mit „worden“?"
               - answer: "Nachdem der Sklave befreit worden ist, rief der Herr die Freunde."
                 message: "Im Alltag hört man das oft. Der Kern vocāvit ist Vergangenheit: Wie heißt „vorher“ dann?"
               - answer: "Während der Sklave befreit wurde, rief der Herr die Freunde."
-                message: "Das PPP ist vorzeitig. Welche Subjunktion zeigt „vorher“?"
+                message: "Das Partizip Perfekt Passiv (PPP) ist vorzeitig. Welche Subjunktion zeigt „vorher“?"
               - answer: "Der Herr rief die befreiten Freunde."
                 message: "līberātō passt zu servō, nicht zu amīcōs. Wer ist befreit worden?"
               - answer: "Nachdem der Herr den Sklaven befreit hatte, rief er die Freunde."
@@ -405,7 +405,7 @@ blocks:
                 ]
             mistakes:
               - answer: "Nachdem die Jungen geschrien haben, läuft der Elefant zum Stall."
-                message: "Das PPA ist gleichzeitig. Welche Subjunktion zeigt das?"
+                message: "Das Partizip Präsens Aktiv (PPA) ist gleichzeitig. Welche Subjunktion zeigt das?"
               - answer: "Der schreiende Elefant läuft zum Stall."
                 message: "clāmantibus passt zu puerīs, nicht zu elephantus. Wer schreit?"
               - answer: "Die Jungen, die schreien, laufen zum Stall."
@@ -416,5 +416,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jetzt erkennst du einen Ablativus absolutus und übersetzt ihn passend. Im nächsten Brief schreibt Aulus von
+          Jetzt erkennst du einen losgelösten Ablativ (Ablativus absolutus) und übersetzt ihn passend. Im nächsten Brief schreibt Aulus von
           einem Baustein im Ablativ, in dem gar kein Partizip steht.

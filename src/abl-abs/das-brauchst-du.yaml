@@ -21,7 +21,10 @@ blocks:
           - ["Mittel – Womit?", "*aquā lavat* – er wäscht mit Wasser"]
           - ["Grund – Warum?", "*timōre fugit* – er flieht aus Angst"]
           - ["Trennung – Wovon?", "*cūrīs līberat* – er befreit von Sorgen"]
-          - ["Ort – Wo?", "*locō tūtō* – an einem sicheren Ort"]
+          - [
+              "Ort – Wo?",
+              "*locō tūtō* – an einem sicheren Ort (so vor allem mit locus; sonst *in* + Ablativ: *in viā* – auf dem Weg)",
+            ]
           - ["Zeit – Wann?", "*nocte* – in der Nacht"]
       - type: text
         text: |

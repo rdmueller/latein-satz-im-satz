@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: der Ablativ ohne Präposition als Mittel, Grund, Trennung, Ort oder Zeit."
+recap: latein/ablativ-funktionen
+blocks:
+  - type: section
+    id: ablativ
+    title: Der Ablativ ohne Präposition
+    blocks:
+      - type: text
+        text: |
+          **Ablativ: Grundfunktionen:** Ich kann den Ablativ ohne Präposition als Mittel, Grund, Trennung, Ort oder Zeit
+          erkennen und passend übersetzen.
+
+          Ein Ablativ ohne Präposition ist meist eine adverbiale Bestimmung. Welche Frage er beantwortet, zeigt der Sinn
+          des Satzes. Im Deutschen brauchst du dafür oft eine Präposition: mit, aus, von, an, in.
+      - type: table
+        caption: Wozu der Ablativ dient
+        header: [Funktion und Frage, Beispiel]
+        rows:
+          - ["Mittel – Womit?", "*aquā lavat* – er wäscht mit Wasser"]
+          - ["Grund – Warum?", "*timōre fugit* – er flieht aus Angst"]
+          - ["Trennung – Wovon?", "*cūrīs līberat* – er befreit von Sorgen"]
+          - [
+              "Ort – Wo?",
+              "*locō tūtō* – an einem sicheren Ort (so vor allem mit locus; sonst *in* + Ablativ: *in viā* – auf dem Weg)",
+            ]
+          - ["Zeit – Wann?", "*nocte* – in der Nacht"]
+      - type: text
+        text: |
+          Steht eine Präposition davor (*cum*, *ab*, *ex*, *in* …), bestimmt sie die Bedeutung: *cum servō* – mit dem
+          Sklaven.
+  - type: section
+    id: selbstcheck
+    title: Kannst du das noch?
+    blocks:
+      - type: single-choice
+        id: rec4-funktion
+        text: "„Custōs elephantum aquā lavat.“ Welche Aufgabe hat aquā?"
+        options:
+          - text: Ort – Wo wäscht er ihn?
+            correct: false
+            info: "Ein Ort im Ablativ steht meist mit locō oder einer Präposition. Ist das Wasser hier der Ort oder das, womit gewaschen wird?"
+          - text: Zeit – Wann wäscht er ihn?
+            correct: false
+            info: "Ein Zeit-Ablativ nennt eine Zeit wie nocte. Ist Wasser eine Zeit?"
+          - text: Mittel – Womit wäscht er ihn?
+            correct: true
+            info: "Das Wasser ist das Mittel: Der Wächter wäscht den Elefanten mit Wasser."
+        explanation: "aquā ist ein Ablativ ohne Präposition und nennt das Mittel: Der Wächter wäscht den Elefanten mit Wasser."
+      - type: single-choice
+        id: rec4-grund
+        text: "„Puer timōre ad dominum currit.“ Welche Aufgabe hat timōre (timor, timōris – die Angst)?"
+        options:
+          - text: Grund – Warum läuft er?
+            correct: true
+            info: "Die Angst ist der Grund: Der Junge läuft aus Angst zum Herrn."
+          - text: Trennung – Wovon läuft er weg?
+            correct: false
+            info: "Der Junge läuft zum Herrn, nicht von etwas weg. Was sagt die Angst über sein Laufen?"
+          - text: Mittel – Womit läuft er?
+            correct: false
+            info: "Ein Mittel ist ein Werkzeug oder Ding, mit dem man etwas tut. Läuft man mit der Angst wie mit einem Werkzeug?"
+        explanation: "timōre nennt den Grund: Der Junge läuft aus Angst zum Herrn."

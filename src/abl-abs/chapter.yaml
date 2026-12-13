@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Ablativus absolutus
+summary: "Den losgelösten Ablativ (Ablativus absolutus) mit Partizip Perfekt Passiv (PPP) und Partizip Präsens Aktiv (PPA) als losgelösten Baustein erkennen, das Zeitverhältnis bestimmen und mit Nebensatz, Präposition oder Beiordnung übersetzen; auch den losgelösten Ablativ ohne Partizip (nominaler Ablativus absolutus) wie Cicerōne cōnsule."
+pages: [das-brauchst-du, ablativus-absolutus, nominaler-ablativus-absolutus]

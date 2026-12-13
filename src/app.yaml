@@ -14,7 +14,7 @@ intro: |
 
   Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
-chapters: [aci, ppp-pc, abl-abs]
+chapters: [aci, ppp-pc, ppa, abl-abs]
 tasks: { start: first }
 sources:
   - title: Accusativus cum infinitivo (Wikipedia)
